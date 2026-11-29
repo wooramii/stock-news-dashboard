@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:48+09:00",
+  "updatedAt": "2026-11-29T11:08+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -4843,7 +4843,7 @@
     "SHANGHAI": {
       "name": "상하이종합",
       "market": "INDEX",
-      "price": 3606.487,
+      "price": 3606.4868,
       "prevClose": 3476.88,
       "chg": 3.73,
       "currency": "CNY",
