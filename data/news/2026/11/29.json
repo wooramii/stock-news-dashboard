@@ -1,0 +1,261 @@
+[
+  {
+    "id": "f579f97c42",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
+    "link": "https://www.hankyung.com/article/2026112965247",
+    "time": "09:06",
+    "summary": "정부가 증안펀드(증권시장안정펀드)를 현재 규모에서 40조 원까지 확대할 수 있는 방안을 검토 중이다. 이르면 12월에 1~2조 원을 투입할 계획이다.",
+    "stocks": []
+  },
+  {
+    "id": "9eced9b30c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
+    "link": "https://www.hankyung.com/article/202611274833i",
+    "time": "09:00",
+    "summary": "반도체 산업의 메모리 사이클이 과거보다 더 가파르고 길어질 것으로 전망되고 있습니다. PER이 3배 수준인 반도체 기업들의 2027년 대전망을 다루고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "7fb6199c9a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
+    "link": "https://www.hankyung.com/article/2026112964527",
+    "time": "08:23",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다. 구체적인 뉴스 내용을 제시해주시면 분석하겠습니다.",
+    "stocks": []
+  },
+  {
+    "id": "ad9d95df1a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+    "link": "https://www.hankyung.com/article/2026112964327",
+    "time": "07:35",
+    "summary": "정부가 코스피 지지를 위해 10조원대 규모의 증안펀드 운용을 준비 중이다. 이는 주식시장 안정화를 위한 구조적 대응 방안으로 추진되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "b59e9c0527",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "예고된 '주가누르기 방지법안'…타깃될 종목 골라보니",
+    "link": "https://www.hankyung.com/article/202611275103i",
+    "time": "07:20",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "15aae18199",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+    "time": "10:00",
+    "summary": "인도의 주식시장이 강세를 보이고 있으나, 시장 내부에서는 트레이더들이 신중한 태도를 보이고 있다. 옵션 시장의 변화를 통해 투자자들의 불안감이 감지되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "1f695d6e21",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+    "time": "09:00",
+    "summary": "2026년 코스피 지수가 한 해 동안 116% 상승했다가 급락하는 급변동을 경험하고 있다. 주식시장 역사에서도 보기 드문 수준의 급상승과 급락이 동시에 일어나고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "4f6b4a5bad",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+    "time": "08:40",
+    "summary": "브라질 연방경찰이 준법감시 제로 프로브(Compliance Zero probe) 수사의 일환으로 Banco Master SA의 전직 파트너를 체포했다. 이는 Banco Master 사건과 관련된 수사의 진전을 보여주는 사건이다.",
+    "stocks": []
+  },
+  {
+    "id": "fb048d51bc",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Busiest Weekend For Holiday Shopping",
+    "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+    "time": "01:16",
+    "summary": "주말 휴일 쇼핑 시즌이 절정으로 월마트 최고 상품 담당자 등 주요 인물들이 참여하여 주말 주요 뉴스를 분석한다. 시장 폐장 후에도 계속되는 뉴스를 명확한 맥락과 정보로 제공한다.",
+    "stocks": [
+      {
+        "code": "WMT",
+        "name": "Walmart",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "72ca1e6c8a",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+    "link": "https://www.nasdaq.com/articles/microns-dec-17-report-matters-less-its-forecast-next-quarter",
+    "time": "09:57",
+    "summary": "마이크론이 12월 17일 회계연도 1분기 실적을 발표할 예정이며, 61.5억 달러의 매출을 가이던스했다. 현재 분기 실적 보고보다는 다음 분기에 대한 전망이 더 중요한 의미를 가질 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "MU",
+        "name": "Micron Technology",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "75ad526be0",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
+    "link": "https://www.nasdaq.com/articles/bear-market-coming-eventually-warren-buffett-says-smartest-move-investors-can-make-right",
+    "time": "09:20",
+    "summary": "최근 기술주의 변동성으로 인해 주요 시장 지수가 조정장에 진입했습니다. 워렌 버핏은 약세장이 결국 올 것이라고 경고하며 현재 투자자들이 취할 수 있는 현명한 조치를 제시하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "d3fa0157c5",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
+    "link": "https://www.nasdaq.com/articles/nvidia-headed-its-worst-month-april-2022-history-says-what-stock-usually-did-next",
+    "time": "09:07",
+    "summary": "엔비디아 주가가 11월 27일 기준으로 11월 한 달간 약 26% 하락하여 2022년 4월 이후 최악의 월간 낙폭을 기록했다. 역사적 데이터가 이후 주가 흐름이 어떻게 될지를 시사하고 있다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": -26.0
+      }
+    ]
+  },
+  {
+    "id": "100d0487f4",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+    "link": "https://www.nasdaq.com/articles/stock-market-just-flashed-warning-only-6th-time-156-years-and-history-clear-about-what",
+    "time": "08:53",
+    "summary": "CAPE 지수가 156년 역사 중 6번째로 경고 신호를 발생했으며, 현재 역사적 평균의 2배 이상으로 거래되고 있습니다. 이는 주식시장의 과열 상태를 나타내며, 역사적 선례에 따르면 향후 주식시장에 조정이 올 수 있음을 시사합니다.",
+    "stocks": []
+  },
+  {
+    "id": "d6a29f9917",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Target Stock Has Gained 92% Over the Past Year. Here's Why It Could Keep Climbing.",
+    "link": "https://www.nasdaq.com/articles/target-stock-has-gained-92-over-past-year-heres-why-it-could-keep-climbing",
+    "time": "08:50",
+    "summary": "Target의 주가가 지난 1년간 92% 상승했으며, 3분기 연속 긍정적인 판매 성장을 기록했습니다. 이러한 실적 개선으로 인해 추가 상승이 가능할 것으로 전망됩니다.",
+    "stocks": [
+      {
+        "code": "TGT",
+        "name": "Target",
+        "market": "us",
+        "chg": 92.0
+      }
+    ]
+  },
+  {
+    "id": "25c6475e40",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Chipotle Is Growing Revenue 4 Times Faster Than Lululemon. But Which Stock Is the Better Buy for 2027?",
+    "link": "https://www.nasdaq.com/articles/chipotle-growing-revenue-4-times-faster-lululemon-which-stock-better-buy-2027",
+    "time": "08:21",
+    "summary": "Chipotle가 Lululemon보다 4배 빠른 속도로 매출을 성장시키고 있으며, 디지털 플랫폼과 국제 시장 확대를 통해 사업을 확장하고 있다. 2027년 기준 두 종목 중 어느 것이 더 나은 투자 대상인지를 비교 분석하는 내용이다.",
+    "stocks": [
+      {
+        "code": "CMG",
+        "name": "Chipotle",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "LULU",
+        "name": "Lululemon",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6d355b24d6",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Why Tecnoglass Stock Surged 24.4% This Week",
+    "link": "https://www.nasdaq.com/articles/why-tecnoglass-stock-surged-244-week",
+    "time": "07:09",
+    "summary": "건축용 유리 제조업체인 테크노글래스가 S&P SmallCap 600 지수에 편입되면서 주가가 24.4% 상승했다. 이는 S&P 다우 존스 지수 편입에 따른 긍정적 반응으로 평가된다.",
+    "stocks": [
+      {
+        "code": "TGLS",
+        "name": "Tecnoglass",
+        "market": "us",
+        "chg": 24.4
+      }
+    ]
+  },
+  {
+    "id": "74f123e1f0",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King Is Quietly Paying Investors More Every Year?",
+    "link": "https://www.nasdaq.com/articles/why-buy-growth-stocks-during-nasdaq-correction-when-dividend-king-quietly-paying-investors",
+    "time": "07:07",
+    "summary": "펩시코가 건강한 제품 개발에 힘쓴 결과 매출이 증가하고 있다. 나스닥 조정장에서도 꾸준히 배당금을 인상하는 배당귀족주(Dividend King)로 주목받고 있다.",
+    "stocks": [
+      {
+        "code": "PEP",
+        "name": "PepsiCo",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "806544cdb5",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Is Palantir Stock a Buy After Poland Signed a Deal to Use Its AI Software Across Its Military?",
+    "link": "https://www.nasdaq.com/articles/palantir-stock-buy-after-poland-signed-deal-use-its-ai-software-across-its-military",
+    "time": "06:41",
+    "summary": "폴란드 국방부가 11월 27일 팔란티르의 AI 의사결정 지원 소프트웨어를 군 전체 부대에 사용하기로 계약했다. 이는 팔란티르가 유럽에서 국방 부문 계약을 확대하는 중요한 사례다.",
+    "stocks": [
+      {
+        "code": "PLTR",
+        "name": "Palantir Technologies",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ff3e6bf838",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Is This the End of the AI Bubble? Here's Why I'm Not Worried, and How I'm Investing Now.",
+    "link": "https://www.nasdaq.com/articles/end-ai-bubble-heres-why-im-not-worried-and-how-im-investing-now",
+    "time": "06:23",
+    "summary": "기술주 중심의 나스닥-100이 10월 6일 이후 15% 하락했으며, 이는 AI 주식에 대한 투자자들의 우려가 원인이다. AI 버블 종료 가능성에 대한 우려가 증가하고 있다.",
+    "stocks": [
+      {
+        "code": "NDX",
+        "name": "Nasdaq-100",
+        "market": "us",
+        "chg": -15.0
+      }
+    ]
+  }
+]
