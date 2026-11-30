@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:44+09:00",
+  "updatedAt": "2026-11-30T11:18+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -1140,11 +1140,6 @@
     {
       "code": "225570",
       "name": "넥슨게임즈",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "205500",
-      "name": "넥써쓰",
       "market": "KOSDAQ"
     },
     {
@@ -5803,6 +5798,11 @@
       "market": "KOSDAQ"
     },
     {
+      "code": "205500",
+      "name": "원",
+      "market": "KOSDAQ"
+    },
+    {
       "code": "307280",
       "name": "원바이오젠",
       "market": "KOSDAQ"
@@ -6150,6 +6150,11 @@
     {
       "code": "240600",
       "name": "유진테크놀로지",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "0175C0",
+      "name": "유캐스트",
       "market": "KOSDAQ"
     },
     {

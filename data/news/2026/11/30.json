@@ -1,0 +1,229 @@
+[
+  {
+    "id": "b34190e9bf",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"한국 증시 끔찍한 도박판 전락\"…외국인 200조 내던졌다 [분석+]",
+    "link": "https://www.hankyung.com/article/2026113081256",
+    "time": "10:12",
+    "summary": "한국 증시가 외국인 투자자들의 대규모 자금 이탈로 도박판처럼 변했다는 지적이 나왔다. 외국인들이 약 200조 원대의 자금을 빼내가면서 증시 변동성이 심해지고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "3de9ca4364",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'공격형 보안' 엔키화이트햇, 침해 사고 증가·규제 확대 타고 외형 성장 [공모주 분석]",
+    "link": "https://www.hankyung.com/article/202611275092i",
+    "time": "09:30",
+    "summary": "엔키화이트햇은 공격형 보안 솔루션 제공 업체로, 증가하는 침해 사고와 보안 규제 확대에 힘입어 외형 성장을 이루고 있다. 기업의 사이버 보안 투자 증가로 인해 성장 가능성이 높은 것으로 평가된다.",
+    "stocks": []
+  },
+  {
+    "id": "8b6b66e198",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'18만전자·117만닉스' 달린다…증안펀드 기대에 반도체주 '훨훨'",
+    "link": "https://www.hankyung.com/article/2026113080466",
+    "time": "09:22",
+    "summary": "증권사 애널리스트들이 반도체주에 대해 긍정적 평가를 내리며 투자 기대가 높아지고 있습니다. 18만전자와 117만닉스 등의 목표주가가 제시되면서 반도체주들이 강세를 보이고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "53c165af00",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "증안펀드 확대 가동 기대감…증권주 동반 급등",
+    "link": "https://www.hankyung.com/article/2026113080246",
+    "time": "09:21",
+    "summary": "원문이 제공되지 않아 뉴스 내용을 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "89bbff5736",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장시황] 코스피 5050선 넘겼다...반도체·증권·보험주 동반 강세",
+    "link": "https://www.hankyung.com/article/202611307994i",
+    "time": "09:19",
+    "summary": "코스피가 5050선을 넘으며 상승 마감했습니다. 반도체, 증권, 보험주가 동반 강세를 보이며 시장을 주도했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "1d48992a0c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "유캐스트, 코스닥 상장 첫날 장 초반 20% 넘게 하락",
+    "link": "https://www.hankyung.com/article/2026113080106",
+    "time": "09:14",
+    "summary": "유캐스트가 코스닥 상장 첫날 장 초반에 20% 이상 하락했다. 상장 초기 주가가 큰 낙폭을 기록하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "5b9d978431",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 2%대 급등해 '오천피' 회복…삼성전자·SK하이닉스 강세",
+    "link": "https://www.hankyung.com/article/2026113080176",
+    "time": "09:14",
+    "summary": "코스피가 2%대 급등하며 5000포인트 선을 회복했다. 삼성전자와 SK하이닉스 등 주요 종목들이 강세를 보이며 지수 상승을 주도했다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "19ea910a9c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[속보] 코스피, 2%대 오르며 '5천피' 탈환 출발",
+    "link": "https://www.hankyung.com/article/2026113079987",
+    "time": "09:09",
+    "summary": "코스피가 2%대 상승률을 기록하며 5천 포인트 회복을 위한 출발을 시작했다. 지수가 중요한 심리 저항선인 5천 피를 탈환하려는 움직임을 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "7663b41974",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"닷컴버블 붕괴보다 심하다\"…외신도 코스피 폭등락 조명",
+    "link": "https://www.hankyung.com/article/2026113078767",
+    "time": "08:52",
+    "summary": "코스피가 닷컴버블 붕괴보다 심한 수준의 변동성을 보이고 있으며, 이러한 현상이 국제 언론의 주목을 받고 있다. 한국 증시의 급등락이 글로벌 시장에 미치는 영향을 조명하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "50caf5b0ad",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오늘의 증권가 콜] \"실적보다 밸류에이션이 문제\"…증권가, 반도체 소재·부품 목표주가 일제히 낮춰",
+    "link": "https://www.hankyung.com/article/202611307733i",
+    "time": "08:29",
+    "summary": "증권가가 반도체 소재·부품 업체들의 목표주가를 일제히 낮추고 있습니다. 실적 개선보다 높아진 밸류에이션이 주요 조정 이유로 지적되고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "ef620cb91d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+    "time": "07:03",
+    "summary": "인공지능 거래의 반등이 모멘텀을 얻으면서 아시아 주식과 미국 나스닥 선물이 상승했다. 글로벌 주식시장은 3년 만에 최고의 주간 성과를 기록하며 상승세를 이어가고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "243b480c38",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "China’s Factory Activity Extends Decline as Economic Woes Mount",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount",
+    "time": "10:34",
+    "summary": "중국의 공장 활동이 2개월 연속 위축되며 경제 둔화가 심화되고 있다. 이는 중국 경제 전반의 광범위한 약세가 고착화되는 신호이다.",
+    "stocks": []
+  },
+  {
+    "id": "f26d7f4cbd",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
+    "time": "10:00",
+    "summary": "인도의 경제가 8% 근처의 성장률을 다시 달성할 것으로 예상되며, 강한 확장세를 이어가고 있습니다. 다만 금리 인상과 지속되는 인플레이션이 성장에 대한 시험이 될 것으로 보입니다.",
+    "stocks": []
+  },
+  {
+    "id": "fc23498fb7",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
+    "time": "09:09",
+    "summary": "한국 정부가 시장 안정화 기금을 현재의 약 2배인 150억 달러 규모로 확대할 계획이라는 보도에 따라 한국 주식시장이 상승했다. 수개월간 지속된 변동성 심화 속에서 정부의 시장 안정화 조치가 투자심리를 개선하는 것으로 보인다.",
+    "stocks": []
+  },
+  {
+    "id": "ed2749cf9e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Nov. 30",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+    "time": "08:08",
+    "summary": "11월 30일 유가는 6월 이후 처음으로 월간 하락을 기록했다. 중동 석유 수출 회복이 지속되면서 글로벌 공급 과잉 가능성이 높아졌다.",
+    "stocks": []
+  },
+  {
+    "id": "b76d7fadae",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+    "time": "08:58",
+    "summary": "위험자산 선호도 회복으로 금값이 상승세를 이어가고 있습니다. 미국 고용지표 발표를 앞두고 유동성 압박이 완화되면서 금리 기대치에 영향을 미칠 것으로 예상됩니다.",
+    "stocks": []
+  },
+  {
+    "id": "4a8c34c2b3",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
+    "time": "08:00",
+    "summary": "필리핀 페소가 경제 둔화로 중앙은행의 금리 인상 여력이 제한되면서 향후 몇 개월간 사상 최저치를 넘어 약세를 보일 수 있다고 분석가들이 전망하고 있습니다. 금리 인상의 뒷받침이 약해지면서 페소 약세가 심화될 가능성이 높아지고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "ff87b13c15",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+    "time": "08:00",
+    "summary": "태국 중앙은행이 내년에 일부 대출 상품의 금리 상한선을 인하할 계획을 발표했다. 이는 가계 부채 부담을 완화하고 비은행 대출기관에 대한 감시를 강화하기 위한 정책의 일환이다.",
+    "stocks": []
+  },
+  {
+    "id": "43daa966c6",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+    "time": "07:01",
+    "summary": "마이크로칩 테크놀로지가 데이터센터 사업부를 별도의 상장회사로 분사할 계획을 발표했습니다. 이를 통해 데이터센터 사업에 집중하는 독립적인 기업을 만들 예정입니다.",
+    "stocks": [
+      {
+        "code": "MCHP",
+        "name": "Microchip Technology",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "217cfadd5e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+    "time": "06:00",
+    "summary": "BlackRock의 일본 팀은 일본 국채(JGB) 수익률 상승이 글로벌 투자자들의 관심을 증대시킬 것으로 전망하고 있습니다. 세계 최대 규모의 국채 시장 중 하나인 일본의 채권 시장에 더 많은 글로벌 자본 유입이 예상되고 있습니다.",
+    "stocks": [
+      {
+        "code": "BLK",
+        "name": "BlackRock Inc.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
