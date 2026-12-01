@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:18+09:00",
+  "updatedAt": "2026-12-01T18:39+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -8575,11 +8575,6 @@
     {
       "code": "417180",
       "name": "핑거스토리",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "475250",
-      "name": "하나33호스팩",
       "market": "KOSDAQ"
     },
     {
