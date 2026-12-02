@@ -1,0 +1,363 @@
+[
+  {
+    "id": "6f3feb0086",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Warren Buffett Chose To Live in Omaha. Did That Matter?",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-chose-to-live-in-omaha-did-that-matter-video",
+    "time": "01:23",
+    "summary": "Warren Buffett이 뉴욕이 아닌 오마하에서 생활하기로 선택한 것이 월스트리트와의 관계와 투자 성과에 미친 영향에 대한 분석이다. David Rubenstein이 Bloomberg Television에서 Buffett의 지리적 선택이 그의 투자 능력 향상에 미친 영향에 대해 논의한다.",
+    "stocks": []
+  },
+  {
+    "id": "40cabf99b8",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "New Opportunities in Private Equity",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/new-opportunities-in-private-equity-video",
+    "time": "01:14",
+    "summary": "GTCR의 콜린 로시 공동최고경영자가 블룸버그에 출연하여 높아진 금리와 둔화된 딜 시장에 적응하는 사모펀드 업계의 변화를 논의했다. 소프트웨어의 AI 기반 재가격책정이 새로운 투자 기회를 창출할 수 있다고 설명했다.",
+    "stocks": []
+  },
+  {
+    "id": "975ed21bc0",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Warren Buffett Made Investing Look Easy, Micklethwait Says",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-secret-to-investing-success-video",
+    "time": "00:37",
+    "summary": "블룸버그 뉴스 편집국장 존 미클스웨이트는 워렌 버핏의 투자 성공 비결을 분석하면서 그의 원칙 준수와 겸손함이 핵심이었다고 설명합니다. 버핏과 같은 투자자가 다시 나타날 수 있을지에 대한 의문을 제기하며 그의 독특한 투자 철학을 조명합니다.",
+    "stocks": []
+  },
+  {
+    "id": "af21bd0fb2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Big Take: How All-Night US Stock Trading Will Change Global Markets",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/big-take-how-all-night-us-stock-trading-will-change-global-markets",
+    "time": "00:31",
+    "summary": "미국 나스닥, NYSE Arca 등 주요 거래소가 이번 주일부터 23시간 연중무휴 거래를 시작한다. 아시아 트레이더들은 이 발전을 환영하고 있으며, 미국 시장의 글로벌 리더십을 강화할 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "64c5f920ba",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Money-Market Assets Rise to Record $8.52 Trillion, Crane Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
+    "time": "00:30",
+    "summary": "미국 머니마켓펀드의 운용자산이 사상 최고인 8.52조 달러를 기록했다. 이 업계는 최근 몇 개월간 눈에 띄던 성장 속도가 둔화되기 시작했다.",
+    "stocks": []
+  },
+  {
+    "id": "c96296b4c0",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake.",
+    "link": "https://www.nasdaq.com/articles/president-trump-held-58-million-nvidia-stock-now-he-has-floated-government-stake",
+    "time": "01:02",
+    "summary": "트럼프 전 대통령이 2025년 말 기준으로 1,300만~5,800만 달러 규모의 엔비디아 주식을 보유하고 있는 것으로 연방 재정 공시에서 드러났다. 트럼프는 정부 차원의 엔비디아 지분 보유를 제안한 것으로 알려졌다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "d9c140be5b",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974.",
+    "link": "https://www.nasdaq.com/articles/warren-buffett-said-games-are-won-playing-field-not-scoreboard-sp-500-came-back-all-28-its",
+    "time": "01:00",
+    "summary": "워런 버핏의 명언을 인용하며 장기적으로 주식의 성과는 기초가 되는 기업의 성장에 의해 주도된다는 점을 강조한다. S&P 500은 1974년 이후 28번의 10% 하락 국면을 모두 회복했다는 역사적 사례를 제시한다.",
+    "stocks": [
+      {
+        "code": "^GSPC",
+        "name": "S&P 500",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7186877156",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Notable ETF Outflow Detected - XLU, SO, DUK, CEG",
+    "link": "https://www.nasdaq.com/articles/notable-etf-outflow-detected-xlu-so-duk-ceg",
+    "time": "00:52",
+    "summary": "State Street Utilities Select Sector SPDR ETF(XLU)에서 약 2억 4,580만 달러의 주목할 만한 순유출이 감지되었으며, 이는 전주 대비 1.0% 감소한 것으로 나타났습니다. 유틸리티 섹터 관련 ETF에서 자금이 빠져나가는 추세를 보이고 있습니다.",
+    "stocks": [
+      {
+        "code": "XLU",
+        "name": "State Street Utilities Select Sector SPDR ETF",
+        "market": "us",
+        "chg": -1.0
+      },
+      {
+        "code": "SO",
+        "name": "Southern Company",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "DUK",
+        "name": "Duke Energy",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "CEG",
+        "name": "Constellation Energy",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "de410f85ab",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Notable ETF Outflow Detected - PTNQ, ADI, TMUS, SBUX",
+    "link": "https://www.nasdaq.com/articles/notable-etf-outflow-detected-ptnq-adi-tmus-sbux",
+    "time": "00:52",
+    "summary": "Pacer Trendpilot 100 ETF(PTNQ)에서 주간 기준 약 2억 9,680만 달러의 순유출이 감지되었으며, 이는 주간 기준 21.6% 감소한 것으로 나타났다. 뉴스에서는 ADI, TMUS, SBUX 종목도 함께 언급되고 있다.",
+    "stocks": [
+      {
+        "code": "PTNQ",
+        "name": "Pacer Trendpilot 100 ETF",
+        "market": "us",
+        "chg": -21.6
+      },
+      {
+        "code": "ADI",
+        "name": "Analog Devices",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "TMUS",
+        "name": "T-Mobile US",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "SBUX",
+        "name": "Starbucks",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7a625f2b7c",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Avantis U.S. Small Cap Value ETF Experiences Big Inflow",
+    "link": "https://www.nasdaq.com/articles/avantis-us-small-cap-value-etf-experiences-big-inflow",
+    "time": "00:52",
+    "summary": "Avantis U.S. Small Cap Value ETF(AVUV)에 약 3억 4,610만 달러의 자금이 유입되었습니다. 이는 주간 기준으로 1.1%의 순자산 증가에 해당합니다.",
+    "stocks": [
+      {
+        "code": "AVUV",
+        "name": "Avantis U.S. Small Cap Value ETF",
+        "market": "us",
+        "chg": 1.1
+      }
+    ]
+  },
+  {
+    "id": "7aab0933a7",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "State Street SPDR Bloomberg High Yield Bond ETF Experiences Big Outflow",
+    "link": "https://www.nasdaq.com/articles/state-street-spdr-bloomberg-high-yield-bond-etf-experiences-big-outflow",
+    "time": "00:52",
+    "summary": "State Street SPDR Bloomberg High Yield Bond ETF(JNK)에서 약 2억 1,940만 달러의 큰 유출이 발생했으며, 이는 순환하는 주식의 약 3.5% 감소에 해당한다. 고수익 채권 ETF에서의 대규모 자금 이탈이 주목된다.",
+    "stocks": [
+      {
+        "code": "JNK",
+        "name": "State Street SPDR Bloomberg High Yield Bond ETF",
+        "market": "us",
+        "chg": -3.5
+      }
+    ]
+  },
+  {
+    "id": "47930e5b5f",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Invesco S&P 500 Low Volatility ETF Experiences Big Outflow",
+    "link": "https://www.nasdaq.com/articles/invesco-sp-500-low-volatility-etf-experiences-big-outflow",
+    "time": "00:51",
+    "summary": "Invesco S&P 500 Low Volatility ETF(SPLV)에서 약 6억 1,700만 달러 규모의 대규모 순유출이 발생했다. 이는 지난주 대비 7.5% 감소한 수치이다.",
+    "stocks": [
+      {
+        "code": "SPLV",
+        "name": "Invesco S&P 500 Low Volatility ETF",
+        "market": "us",
+        "chg": -7.5
+      }
+    ]
+  },
+  {
+    "id": "a7ecfa081e",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "IBIT, GNOV: Big ETF Outflows",
+    "link": "https://www.nasdaq.com/articles/ibit-gnov-big-etf-outflows",
+    "time": "00:51",
+    "summary": "iShares Bitcoin Trust(IBIT)에서 지난 주 대비 5,580만 개 유닛이 소각되어 4.1% 감소했으며, 이는 추적 중인 ETF 중 가장 큰 순유출을 기록했다. ETF 채널에서 커버하는 ETF 유니버스 내에서 주요 자금 이동이 발생하고 있다.",
+    "stocks": [
+      {
+        "code": "IBIT",
+        "name": "iShares Bitcoin Trust",
+        "market": "us",
+        "chg": -4.1
+      }
+    ]
+  },
+  {
+    "id": "74936dfd17",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Noteworthy ETF Outflows: IGV, ADBE, NOW, CDNS",
+    "link": "https://www.nasdaq.com/articles/noteworthy-etf-outflows-igv-adbe-now-cdns",
+    "time": "00:51",
+    "summary": "iShares Expanded Tech-Software Sector ETF(IGV)에서 약 2억 1,460만 달러 규모의 자금 유출이 감지되었으며, 이는 주식 발행량 기준 1.7% 감소를 나타냅니다. 뉴스는 IGV, ADBE, NOW, CDNS 등 주목할 만한 ETF 자금 유출 사례들을 다루고 있습니다.",
+    "stocks": [
+      {
+        "code": "IGV",
+        "name": "iShares Expanded Tech-Software Sector ETF",
+        "market": "us",
+        "chg": -1.7
+      },
+      {
+        "code": "ADBE",
+        "name": "Adobe",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "NOW",
+        "name": "ServiceNow",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "CDNS",
+        "name": "Cadence Design Systems",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7f791b3aac",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Notable ETF Inflow Detected - DFAX, NVS, SHEL, BP",
+    "link": "https://www.nasdaq.com/articles/notable-etf-inflow-detected-dfax-nvs-shel-bp",
+    "time": "00:51",
+    "summary": "DFAX(Dimensional World ex U.S. Core Equity 2 ETF)에서 약 3억 2,140만 달러의 순유입이 감지되어 주간 순자산이 2.7% 증가했다. 이는 해당 ETF에 상당한 자금이 유입되고 있음을 보여준다.",
+    "stocks": [
+      {
+        "code": "DFAX",
+        "name": "Dimensional World ex U.S. Core Equity 2 ETF",
+        "market": "us",
+        "chg": 2.7
+      },
+      {
+        "code": "NVS",
+        "name": "Novartis",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "SHEL",
+        "name": "Shell",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "BP",
+        "name": "BP",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "f5f67b0e53",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Notable ETF Outflow Detected - DIA, TRV, SHW, AXP",
+    "link": "https://www.nasdaq.com/articles/notable-etf-outflow-detected-dia-trv-shw-axp",
+    "time": "00:51",
+    "summary": "SPDR Dow Jones Industrial Average ETF Trust(DIA)에서 약 5억 8,550만 달러의 자금 유출이 감지되었으며, 이는 1.3% 감소에 해당한다. DIA, TRV, SHW, AXP 등 여러 ETF에서 주목할 만한 자금 흐름 변화가 나타났다.",
+    "stocks": [
+      {
+        "code": "DIA",
+        "name": "SPDR Dow Jones Industrial Average ETF Trust",
+        "market": "us",
+        "chg": -1.3
+      },
+      {
+        "code": "TRV",
+        "name": "The Travelers Companies",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "SHW",
+        "name": "Sherwin-Williams",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "AXP",
+        "name": "American Express",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6433952c5c",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Notable ETF Inflow Detected - USHY",
+    "link": "https://www.nasdaq.com/articles/notable-etf-inflow-detected-ushy-0",
+    "time": "00:51",
+    "summary": "iShares Broad USD High Yield Corporate Bond ETF(USHY)에서 약 2억 6,550만 달러의 자금 유입이 감지되었습니다. 이는 주간 기준 약 1.0%의 증가에 해당합니다.",
+    "stocks": [
+      {
+        "code": "USHY",
+        "name": "iShares Broad USD High Yield Corporate Bond ETF",
+        "market": "us",
+        "chg": 1.0
+      }
+    ]
+  },
+  {
+    "id": "3ff60a2d06",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Notable ETF Inflow Detected - IEMG, SCCO, HTHT, YMM",
+    "link": "https://www.nasdaq.com/articles/notable-etf-inflow-detected-iemg-scco-htht-ymm",
+    "time": "00:51",
+    "summary": "이머징마켓 ETF인 IEMG에서 약 6억 1,820만 달러 규모의 자금 유입이 감지되었으며, 이는 0.4% 증가를 나타낸다. SCCO, HTHT, YMM 등 여러 ETF에서도 주목할 만한 자금 움직임이 포착되었다.",
+    "stocks": [
+      {
+        "code": "IEMG",
+        "name": "iShares Core MSCI Emerging Markets ETF",
+        "market": "us",
+        "chg": 0.4
+      }
+    ]
+  }
+]

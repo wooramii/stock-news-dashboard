@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:39+09:00",
+  "updatedAt": "2026-12-03T01:30+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -3760,6 +3760,11 @@
     {
       "code": "0091W0",
       "name": "신영스팩11호",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "0231Y0",
+      "name": "신영스팩12호",
       "market": "KOSDAQ"
     },
     {
