@@ -1,0 +1,279 @@
+[
+  {
+    "id": "ab925fc758",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“대량 매도하니 연 30%씩 급등” … ‘버핏의 착오’에서 찾은 투자 공식",
+    "link": "https://www.mk.co.kr/news/it/12225604",
+    "time": "05:00",
+    "summary": "워런 버핏의 60년 주식 포트폴리오 수익률은 연평균 19.7%로, 평범한 종목에서 비범한 수익을 얻은 사례를 분석한 기사다. 대량 매도 후 연 30% 이상 급등한 종목들에서 투자 공식을 찾고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "6934a169dc",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "1000조원 팔면 200조원은 “반품” … 美 그 많은 물건들 다 어디로 갈까?",
+    "link": "https://www.mk.co.kr/news/world/12225253",
+    "time": "05:00",
+    "summary": "미국에서 올 연말 판매액의 약 19%가 반품될 것으로 예상되며, 온라인 판매는 18%가 반품될 것으로 전망된다. 증가하는 반품 물품을 처리하는 역물류 시장이 급성장하고 있으며, UPS와 나스닥 상장사들이 이 시장에 참여하고 있다.",
+    "stocks": [
+      {
+        "code": "UPS",
+        "name": "United Parcel Service",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "a76a3af988",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "버핏도 처음엔 ‘싼 주식’만 찾았다 … 우리가 몰랐던 ‘투자의 전설’ [버핏100]",
+    "link": "https://www.mk.co.kr/news/stock/12225343",
+    "time": "04:30",
+    "summary": "세계 금융시장의 전설로 불린 워런 버핏이 96세로 세상을 떠났다. 투자자로서의 성장과 성공 사례를 다루는 '버핏100' 시리즈의 첫 편으로, 버핏이 초기에 저평가 주식을 찾는 것에 집중했던 투자 철학을 소개한다.",
+    "stocks": []
+  },
+  {
+    "id": "d88a0cacf2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Lula’s Team Readies Additional Fiscal Package Worth $12 Billion",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/lula-s-team-readies-additional-fiscal-package-worth-12-billion",
+    "time": "05:10",
+    "summary": "룰라 브라질 대통령의 경제팀이 공적자금 건전성 강화를 위해 약 50억 레알(88억 달러)의 지출 감축과 200억 레알의 세수 증대 방안을 포함한 두 번째 재정 패키지를 준비 중이다. 이는 브라질의 재정 상황 개선을 위한 추가 조치이다.",
+    "stocks": []
+  },
+  {
+    "id": "9b88868740",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-delays-cpi-futures-launch-as-it-seeks-more-institutions",
+    "time": "04:33",
+    "summary": "Kalshi Inc.는 미국 인플레이션 연동 선물 상품의 출시를 연기하고 있습니다. 회사는 출시 전에 더 많은 기관 투자자를 확보하려고 노력 중입니다.",
+    "stocks": []
+  },
+  {
+    "id": "5810c6c90f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Goldman’s Flood Says Stock Investors Are Ready to Reload on Risk",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/goldman-s-flood-says-stock-investors-are-ready-to-reload-on-risk",
+    "time": "04:11",
+    "summary": "골드만삭스의 존 플러드 애널리스트에 따르면 미국 주식 투자자들은 2026년 하반기 동안 시장 충격에 대비하며 보유하고 있던 자금을 다시 시장에 투입할 준비가 되어 있는 상태다. 수익률이 감소하면서 조심스러운 태도를 보였던 투자자들이 이제 위험자산에 다시 투자하려는 의향을 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "efa915342c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "CFTC Moves to Add Stronger Prediction Market Advertising Rules",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/cftc-moves-to-add-stronger-prediction-market-advertising-rules",
+    "time": "03:30",
+    "summary": "미국 상품선물거래위원회(CFTC)가 예측시장 산업에 대한 마케팅 및 소비자 보호 규칙을 강화하는 방안을 제안했습니다. 이는 미국 규제 당국으로부터 호의적인 평가를 받아온 급성장하는 예측시장 산업에 대한 규제 강화 움직임입니다.",
+    "stocks": []
+  },
+  {
+    "id": "e05d6bac6e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Berkshire After Buffett",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-03/berkshire-after-buffett-video",
+    "time": "03:26",
+    "summary": "Warren Buffett의 유산과 Berkshire Hathaway의 미래에 대해 논의하는 기사로, CFRA의 Cathy Seifert 분석가가 경영진 승계 전망, 배당금 및 자사주 매입 변화 가능성, 그리고 Buffett이 추구한 인내심 있고 규율 있는 가치 투자 원칙을 분석했다.",
+    "stocks": [
+      {
+        "code": "BRK.B",
+        "name": "Berkshire Hathaway",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "f793314911",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes",
+    "time": "03:12",
+    "summary": "월스트리트의 주요 은행들은 연방준비제도의 금리 인상이 종료됨에 따라 2027년에 미국 국채 시장이 회복될 것으로 예상하고 있습니다. 올해 초 금리가 수십 년 만에 최고치까지 급등한 이후 국채 시장의 반등을 기대하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "ca0f17ab20",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Yields Climb With Technology Shares as Haven Demand Subsides",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-yields-climb-with-technology-shares-as-haven-demand-subsides",
+    "time": "02:25",
+    "summary": "미국 기술주가 반등하면서 안전자산으로서의 미국 국채 수요가 감소하여 채권 수익률이 상승했다. 투자자들은 연방준비제도의 정책 기대치를 바꿀 수 있는 미국 경제 데이터에 주목하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "d41d36ceb5",
+    "market": "us",
+    "source": "CNBC",
+    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+    "time": "04:08",
+    "summary": "미국 상품선물거래위원회(CFTC)가 예측 시장의 인센티브 프로그램과 마케팅 관행을 규제하려는 움직임을 보이고 있다. 이는 업계 성장을 지원하면서도 과도한 관행을 제한하려는 규제당국의 균형잡힌 입장을 반영한다.",
+    "stocks": []
+  },
+  {
+    "id": "c7f87358db",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "MYR Group: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/myr-group-3-key-takeaways-long-term-investors",
+    "time": "05:21",
+    "summary": "MYR Group의 3분기 매출이 전년 동기 대비 32% 증가하여 12.6억 달러를 기록했습니다. 장기 투자자를 위한 핵심 포인트들을 제시하고 있습니다.",
+    "stocks": [
+      {
+        "code": "MYRI",
+        "name": "MYR Group",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "a90ea27bcc",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Kroger: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/kroger-3-key-takeaways-long-term-investors",
+    "time": "05:21",
+    "summary": "Kroger는 3분기에 전년 대비 조정된 전자상거래 판매가 16% 증가했다. 장기 투자자를 위한 3가지 핵심 포인트를 제시하는 뉴스이다.",
+    "stocks": [
+      {
+        "code": "KR",
+        "name": "Kroger",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "a29768299e",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
+    "link": "https://www.nasdaq.com/articles/stock-market-sell-1-unstoppable-sp-500-stock-down-60-buy-end-2026",
+    "time": "05:15",
+    "summary": "S&P 500 지수 하락장에서 Axon Enterprise가 60% 하락했다는 뉴스이며, 경찰 기관을 대상으로 한 Axon의 소프트웨어는 높은 고착성을 가지고 있고 기존 고객들의 지출이 증가하고 있는 특성을 보유하고 있다.",
+    "stocks": [
+      {
+        "code": "AXON",
+        "name": "Axon Enterprise",
+        "market": "us",
+        "chg": -60.0
+      }
+    ]
+  },
+  {
+    "id": "03aa3e9f56",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Leonardo DRS: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/leonardo-drs-3-key-takeaways-long-term-investors",
+    "time": "05:13",
+    "summary": "Leonardo DRS가 연간 매출 가이던스를 39.5억~39.85억 달러로 상향 조정했다. 이는 장기 투자자들을 위한 긍정적인 신호로 평가된다.",
+    "stocks": [
+      {
+        "code": "DRS",
+        "name": "Leonardo DRS",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "a5b7716391",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028",
+    "link": "https://www.nasdaq.com/articles/prediction-nvidia-stock-will-be-worth-much-end-2028",
+    "time": "05:12",
+    "summary": "엔비디아 주가가 2028년 말까지 특정 수준에 도달할 것으로 예측되고 있다. 2030년까지 데이터센터 용량이 큰 폭으로 증가할 것으로 예상되어 엔비디아에 긍정적인 뉴스다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6623c0376c",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
+    "link": "https://www.nasdaq.com/articles/got-1000-heres-how-many-big-macs-you-can-buy-mcdonalds-dividend-each-year",
+    "time": "05:05",
+    "summary": "맥도날드가 연배당금을 4% 인상하여 주당 연 $7.72로 조정했다. 이는 50년 연속 배당금 인상이라는 기록을 달성한 것으로, 맥도날드의 안정적인 배당 정책을 보여준다.",
+    "stocks": [
+      {
+        "code": "MCD",
+        "name": "McDonald's",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "97c7505d7a",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "The Cooper Companies Q4 26 Earnings Conference Call At 5:00 PM ET",
+    "link": "https://www.nasdaq.com/articles/cooper-companies-q4-26-earnings-conference-call-5-00-pm-et",
+    "time": "05:04",
+    "summary": "Cooper Companies(COO)가 2026년 12월 3일 오후 5시 ET에 4분기 실적 설명회를 개최한다. 이 자리에서 Q4 26 실적 결과를 논의할 예정이다.",
+    "stocks": [
+      {
+        "code": "COO",
+        "name": "The Cooper Companies, Inc.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "8da8326459",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Docusign Q3 27 Earnings Conference Call At 5:00 PM ET",
+    "link": "https://www.nasdaq.com/articles/docusign-q3-27-earnings-conference-call-5-00-pm-et",
+    "time": "05:04",
+    "summary": "DocuSign이 2026년 12월 3일 오후 5시(ET)에 Q3 27 실적 컨퍼런스 콜을 개최한다. 회사는 3분기 실적 결과를 논의할 예정이다.",
+    "stocks": [
+      {
+        "code": "DOCU",
+        "name": "Docusign",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "f976826ebc",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "PagerDuty Q3 27 Earnings Conference Call At 5:00 PM ET",
+    "link": "https://www.nasdaq.com/articles/pagerduty-q3-27-earnings-conference-call-5-00-pm-et",
+    "time": "05:04",
+    "summary": "PagerDuty는 2026년 12월 3일 미국 동부시간 오후 5시에 Q3 27 실적 결과를 논의하기 위한 컨퍼런스콜을 개최한다. 이 콜을 통해 회사의 분기별 실적 현황을 발표하고 투자자들과 소통할 예정이다.",
+    "stocks": [
+      {
+        "code": "PD",
+        "name": "PagerDuty, Inc.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
