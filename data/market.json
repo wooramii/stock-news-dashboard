@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:57+09:00",
+  "updatedAt": "2026-12-04T19:31+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -4506,9 +4506,9 @@
     "HANGSENG": {
       "name": "항셍",
       "market": "INDEX",
-      "price": 22285.33,
+      "price": 22272.52,
       "prevClose": 22536.62,
-      "chg": -1.12,
+      "chg": -1.17,
       "currency": "HKD",
       "fundamentals": {},
       "chart": {
@@ -4631,7 +4631,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 22285.33
+            "close": 22272.52
           }
         ],
         "weekly": [
@@ -4737,7 +4737,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 22285.33
+            "close": 22272.52
           }
         ],
         "monthly": [
@@ -4835,7 +4835,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 22285.33
+            "close": 22272.52
           }
         ]
       }
@@ -4843,9 +4843,9 @@
     "SHANGHAI": {
       "name": "상하이종합",
       "market": "INDEX",
-      "price": 3616.705,
+      "price": 3618.689,
       "prevClose": 3664.02,
-      "chg": -1.29,
+      "chg": -1.24,
       "currency": "CNY",
       "fundamentals": {},
       "chart": {
@@ -4968,7 +4968,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 3616.7
+            "close": 3618.69
           }
         ],
         "weekly": [
@@ -5074,7 +5074,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 3616.7
+            "close": 3618.69
           }
         ],
         "monthly": [
@@ -5172,7 +5172,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 3616.7
+            "close": 3618.69
           }
         ]
       }
