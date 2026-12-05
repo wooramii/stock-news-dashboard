@@ -1,0 +1,297 @@
+[
+  {
+    "id": "a513a05ddc",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+    "link": "https://www.hankyung.com/article/202612040847i",
+    "time": "11:00",
+    "summary": "다음주 미국 금리 결정과 10월 31일 '네마녀의 날' 옵션 만기가 증시 방향을 결정할 주요 변수로 작용할 전망이다. 이러한 경제 지표들이 글로벌 증시 반등을 가늠하는 핵심 요소가 될 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "de026e9b20",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+    "link": "https://www.hankyung.com/article/2026120510407",
+    "time": "08:15",
+    "summary": "SK하이닉스가 미국 뉴욕에 공장을 지으려던 계획이 중국의 허가 문제로 막혔다. 중국의 규제로 인해 뉴욕 투자를 철회하게 된 것으로 보도되었다.",
+    "stocks": [
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "e54ac661e9",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
+    "link": "https://www.hankyung.com/article/2026120510077",
+    "time": "08:01",
+    "summary": "연말 '산타 랠리' 현상으로 코스피 상승을 기대하는 가운데, 역사적 데이터상 26번의 연말 중 14번만 상승했다. 급락한 코스피가 연말 반등에 성공할지 불확실한 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "0abb37d905",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+    "link": "https://www.hankyung.com/article/2026120509717",
+    "time": "07:08",
+    "summary": "엔비디아가 7.8% 급락하며 뉴욕증시에서 큰 낙폭을 보였다. 오픈AI의 매출 우려가 추가적으로 시장에 부정적인 영향을 미쳤다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": -7.8
+      }
+    ]
+  },
+  {
+    "id": "6a45fc5339",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
+    "link": "https://www.hankyung.com/article/202612050956i",
+    "time": "06:23",
+    "summary": "엔비디아 주가가 8% 급락하며 AI 산업의 수익성에 대한 우려가 확산되고 있다. 이로 인해 나스닥 지수가 2.3% 하락했으며, 시장 전반적으로 AI 기업들의 실적 전망에 대한 재평가가 이루어지고 있다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": -8.0
+      },
+      {
+        "code": "CCMP",
+        "name": "나스닥",
+        "market": "us",
+        "chg": -2.3
+      }
+    ]
+  },
+  {
+    "id": "843a9a7080",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
+    "link": "https://www.hankyung.com/article/202612050906i",
+    "time": "01:04",
+    "summary": "미국 연방준비제도(Fed)가 12월 연방공개시장위원회(FOMC)에서 기준금리를 인상할 가능성이 높으나, 고용 감소 등의 경제 지표로 인해 이후 추가 인상 가능성은 약화되었다. 현재 시장은 12월 인상을 거의 확정으로 보고 있으며, 내년 추가 인상 횟수는 감소할 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "560826004a",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+    "link": "https://www.mk.co.kr/news/stock/12226831",
+    "time": "11:30",
+    "summary": "미국 주요 증권거래소가 6일부터 야간거래를 도입해 미국 주식시장의 거래 시간이 하루 23시간으로 확대된다. 이로 인해 한국 투자자들도 미국 증시에 더 많은 시간대에 접근할 수 있게 되어 밤시간 거래가 가능해진다.",
+    "stocks": []
+  },
+  {
+    "id": "a4cb7393fd",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "金 30%·銀 60% ‘폭락 쇼크’ … “원자재ETF 반등 시기 왜 달라요?”",
+    "link": "https://www.mk.co.kr/news/stock/12226462",
+    "time": "05:00",
+    "summary": "금, 은, 구리 등 주요 원자재 가격이 급락하면서 원자재 ETF가 부진을 겪고 있다. 올해 초 급등했던 금과 은은 고점 대비 30~60% 폭락했으며, 투자자들은 각 원자재별 반등 시기가 다른 이유에 대해 궁금해하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "4583f51638",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "3달러 맥모닝 즐긴 200조 자산가 … ‘공포’ 속에서 ‘원칙’ 지켰다 [버핏100]",
+    "link": "https://www.mk.co.kr/news/stock/12226336",
+    "time": "05:00",
+    "summary": "세계 금융시장의 전설 워런 버핏이 96세로 별세했다. 200조 자산을 보유한 버핏은 3달러 맥모닝을 즐기며 검소한 생활을 유지했고, 시장의 공포 속에서도 자신의 투자 원칙을 지켜온 것으로 알려졌다.",
+    "stocks": [
+      {
+        "code": "BRK.B",
+        "name": "Berkshire Hathaway",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "1083c181b2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+    "time": "09:13",
+    "summary": "젠슨 황 관련 스캔들이 엔비디아와 기술 기업들의 IPO, 그리고 광범위한 기업 지배구조에 미치는 영향을 논의한다. 인류학 회사와 화물 철도 회사에 지분을 보유한 1조 달러 규모의 국부펀드의 인내심 있는 자본 투자 전략을 조명한다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "1fbfd61c54",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+    "time": "03:03",
+    "summary": "비트코인이 거의 3년 만에 처음으로 $42,000 아래로 급락했다. AI 기반 암호화 우려로 인한 대규모 매도세가 월스트리트의 암호화폐 시장 개방 이후 얻은 수익을 모두 소진했다.",
+    "stocks": []
+  },
+  {
+    "id": "36f7a42b8b",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+    "time": "07:18",
+    "summary": "블룸버그의 '마스터스 인 비즈니스' 프로그램에서 로빈후드 회장겸 CEO 블라드 테네브와의 인터뷰를 다룬다. 로빈후드의 초기 출범, 게임스탑 공매도 압박 사건의 역할, 24/7 주식거래 추진 등을 논의한다.",
+    "stocks": [
+      {
+        "code": "HOOD",
+        "name": "Robinhood Markets",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "GME",
+        "name": "GameStop",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "8aa03e4104",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+    "time": "06:42",
+    "summary": "미국 연방판사가 베네수엘라 봉쇄 중 압수한 유조선을 판매하려는 법무부의 시도를 기각했다. 이는 제재 집행의 일환으로 선박을 압수하고 판매하려는 트럼프 행정부의 전략에 의문을 제기하는 판결이다.",
+    "stocks": []
+  },
+  {
+    "id": "950619c8d4",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "You Want to Be a Buyer in This Market, Tengler Says",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
+    "time": "06:29",
+    "summary": "래퍼 텡글러 인베스트먼츠의 낸시 텡글러 최고경영자는 향후 3~6개월 전망으로 주식 매수 타이밍이라고 조언했습니다. 동사는 현재 상황을 정리한 후 보유 현금을 투자할 준비를 하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "f4da39d9a7",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video",
+    "time": "06:21",
+    "summary": "Nvidia가 8% 하락했으며, 이는 제출 관련 우려로 인한 것으로 보인다. 한편 Anthropic은 Nasdaq 100 상장을 앞두고 급등세를 보이고 있다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": -8.0
+      },
+      {
+        "code": "ANTHROPIC",
+        "name": "Anthropic",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6300f1ed61",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027",
+    "link": "https://www.nasdaq.com/articles/1-reason-ionq-could-be-best-quantum-computing-stock-buy-2027",
+    "time": "10:26",
+    "summary": "IonQ는 널리 추적되는 양자 컴퓨팅 성능 지표에서 최고의 2큐빗 게이트 충실도를 보유하고 있습니다. 이러한 기술적 우위가 2027년 이전에 최고의 양자 컴퓨팅 주식이 될 수 있는 주요 이유로 평가됩니다.",
+    "stocks": [
+      {
+        "code": "IONQ",
+        "name": "IonQ",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "8daccb4caf",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Warren Buffett Bet 65% of His Savings on 1 Stock at Age 20. Here's What It Became.",
+    "link": "https://www.nasdaq.com/articles/warren-buffett-bet-65-his-savings-1-stock-age-20-heres-what-it-became",
+    "time": "10:25",
+    "summary": "워렌 버핏이 20대 초반에 순자산의 65% 이상을 GEICO 주식 한 종목에 투자했다. 1951년 말 기준으로 그의 GEICO 보유 주식이 전체 자산의 65% 이상을 차지했으며, 이는 그의 성공적인 투자 판단을 보여주는 사례다.",
+    "stocks": [
+      {
+        "code": "GEC",
+        "name": "GEICO",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "483be7b6bf",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Is a Japan-Style Downturn Possible in the U.S.?",
+    "link": "https://www.nasdaq.com/articles/japan-style-downturn-possible-us",
+    "time": "10:20",
+    "summary": "모틀리 풀의 개인금융 전문가 로버트 브로캠프가 일본식 경기 침체가 미국에서 가능한지에 대해 논의하는 에피소드입니다. 장기적인 경제 침체의 가능성과 투자 전략에 대한 내용을 다룹니다.",
+    "stocks": []
+  },
+  {
+    "id": "8d12c33f6b",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "If You're a Young Investor Looking to Invest in AI, Here Are 2 Stocks to Hold for the Next 5 Years",
+    "link": "https://www.nasdaq.com/articles/if-youre-young-investor-looking-invest-ai-here-are-2-stocks-hold-next-5-years",
+    "time": "10:14",
+    "summary": "젊은 투자자를 위한 AI 관련 주식 추천 뉴스로, 향후 5년간 보유할 만한 2개 종목을 소개하고 있습니다. 알파벳(Google)의 AI 트렌드 노출은 주로 유통 채널을 통해 이루어지고 있습니다.",
+    "stocks": [
+      {
+        "code": "GOOGL",
+        "name": "Alphabet",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "612ae15b41",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "MoneyHero (MNY) Q3 2026 Earnings Call Transcript",
+    "link": "https://www.nasdaq.com/articles/moneyhero-mny-q3-2026-earnings-call-transcript",
+    "time": "10:12",
+    "summary": "MoneyHero (MNY)의 2026년 3분기 실적 발표 콜 기록이 공개되었습니다. 뉴스 원문이 완전하지 않아 구체적인 실적 내용을 파악할 수 없습니다.",
+    "stocks": [
+      {
+        "code": "MNY",
+        "name": "MoneyHero",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
