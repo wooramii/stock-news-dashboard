@@ -1,0 +1,285 @@
+[
+  {
+    "id": "062bcd4e3f",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+    "link": "https://www.hankyung.com/article/2026120512526",
+    "time": "08:00",
+    "summary": "개미 투자자들의 손실이 커지고 있는 가운데 코스피가 새로운 고비를 맞을 수 있다는 경고가 나오고 있습니다. 시장 전문가들은 추가 하락 가능성을 우려하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "9cabbe2d37",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "스페이스X는 왜 지수 편입 날 빠졌나ㅣ월가는 이렇게 읽는다(5화) [매플 인뎁스]",
+    "link": "https://www.mk.co.kr/news/stock/12227026",
+    "time": "10:53",
+    "summary": "스페이스X가 지수 편입 날 43억 달러규모의 의무 매수에도 불구하고 주가가 6.8% 하락했습니다. 이달에 같은 현상이 3배 규모로 반복될 것으로 예상됩니다.",
+    "stocks": [
+      {
+        "code": "SPACEX",
+        "name": "스페이스X",
+        "market": "us",
+        "chg": -6.8
+      }
+    ]
+  },
+  {
+    "id": "07e5b87395",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“주식으로 돈 좀 벌었어요”…금융자산 10억 넘는 부자, 작년 7만명 늘어",
+    "link": "https://www.mk.co.kr/news/stock/12227014",
+    "time": "10:33",
+    "summary": "지난해 증시 상승에 힘입어 국내 금융자산 10억원 이상 보유자가 7만명 늘어 처음으로 50만명을 돌파했다. 주식 투자를 통한 자산 증식으로 부자 계층이 확대되는 추세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "86b6b994ea",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
+    "link": "https://www.mk.co.kr/news/stock/12226993",
+    "time": "08:53",
+    "summary": "배당금을 받으려는 투자자들이 은행·증권주 등 금융사의 배당기준일을 확인하고 있습니다. 금융사 7곳 중 6곳이 배당기준일을 내년으로 정했으며, 삼성증권은 올해 정기주총 이후로 설정해 종목마다 매수 마감일이 상이합니다.",
+    "stocks": [
+      {
+        "code": "016360",
+        "name": "삼성증권",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "99a8befb62",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라",
+    "link": "https://www.mk.co.kr/news/stock/12226958",
+    "time": "05:55",
+    "summary": "미국과 일본 증시에서 삼성전자와 SK하이닉스 등 반도체 주식을 담은 2배 레버리지 ETF가 잇따라 출시되고 있다. 해외 레버리지 ETF 증가로 국내 반도체 주가의 변동성이 더욱 커질 것으로 우려된다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2158feea28",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+    "time": "10:00",
+    "summary": "미국 주요 거래소들이 거의 24시간 내내 거래할 수 있도록 거래 시간을 확대하고 있다. 이는 아시아 투자자들이 미국 주식에 접근할 때 월스트리트의 거래 시간 제약을 극복할 수 있게 해준다. 대체 거래 수단이나 아시아 관련 주식을 통한 간접 투자 방식의 필요성이 감소할 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "a04349aa88",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+    "time": "09:13",
+    "summary": "CIA국장 존 래틀리프가 이란이 올해 말까지 47년 만에 처음으로 석유 수익이 모두 사라질 것이라고 발표했다. 이는 미국의 경제 제재로 인한 결과이며, 이란 지도부에 대한 경제적 압박이 증대될 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "3b03a2692c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+    "time": "05:00",
+    "summary": "Big Tech 기업들이 AI 경쟁 자금 조달을 위한 무분별한 채권 발행을 완화할 것으로 보여 미국 채권 투자자들에게 긍정적 신호를 주고 있다. 이는 기업채권 시장에서의 과도한 차입 수요가 진정될 수 있음을 의미한다.",
+    "stocks": []
+  },
+  {
+    "id": "49b39f5032",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+    "time": "01:26",
+    "summary": "Bloomberg가 제공하는 'Pointed'는 뉴스 퀴즈 형식에 전략적 요소를 더한 프로그램이다. 플레이어들은 뉴스 지식뿐만 아니라 자신의 답변에 대한 확신도 테스트받게 된다. Bloomberg.com에서 Lisa Mateo, Christina Ruffini, Tim Stenovec과 함께 이 퀴즈를 즐길 수 있다.",
+    "stocks": []
+  },
+  {
+    "id": "6d4cd04231",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+    "time": "00:11",
+    "summary": "전직 주미 유럽연합 대사 고든 손드랜드와 전직 주NATO 대사 줄리앤 스미스가 블룸버그 주말 프로그램에 출연해 트럼프 대통령의 외교 정책에 대해 논의했다. 우크라이나 협상, 러시아와의 긴장, 이란 갈등에 대한 불확실성 등 다양한 국제 현안을 중심으로 트럼프의 외교 접근 방식에 대해 상이한 관점을 제시했다.",
+    "stocks": []
+  },
+  {
+    "id": "17d75c1374",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+    "time": "00:03",
+    "summary": "싱가포르의 GIC(Government Investment Corporation)가 1조 달러 규모의 국부펀드를 관리하며 단기 수익이 아닌 세대를 넘어선 장기 투자 전략을 추구하고 있다. CEO 초우 키앗 림은 AI 투자 전략, 인공지능 스타트업 Anthropic에 45억 달러 투자, 그리고 200년 역사의 단선철도 소유 등에 대해 설명한다.",
+    "stocks": [
+      {
+        "code": "ANTHROPIC",
+        "name": "Anthropic",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "f40331cbe3",
+    "market": "us",
+    "source": "CNBC",
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "time": "01:58",
+    "summary": "트럼프 대통령이 에너지 프로젝트의 연방 허가 절차를 가속화하는 법안에 서명했다. 이 조치는 에너지 산업과 관련 기업들에게 긍정적인 영향을 미칠 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "2c9ad208bf",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
+    "link": "https://www.nasdaq.com/articles/heres-what-would-get-me-sidelines-palantir-stock",
+    "time": "10:01",
+    "summary": "팔란티르(Palantir)의 미국 상업 부문 매출이 3분기에 전년 동기 대비 148% 증가했다. 이는 회사의 상업적 성장이 가속화되고 있음을 보여주는 긍정적인 지표이다.",
+    "stocks": [
+      {
+        "code": "PLTR",
+        "name": "Palantir Technologies",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7e6444d94e",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+    "link": "https://www.nasdaq.com/articles/history-shows-1946-8-13-sp-500-bear-markets-also-had-recessions-heres-why-recent-stock",
+    "time": "09:50",
+    "summary": "1946년 이후 S&P 500의 13번의 약세장 중 8번이 경기침체를 동반했으나, 항상 그런 것은 아니다. 최근 주식시장 조정이 반드시 나쁜 결과로 이어지지 않을 수 있음을 시사한다.",
+    "stocks": []
+  },
+  {
+    "id": "1670d7cd67",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Genius Sports: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/genius-sports-3-key-takeaways-long-term-investors",
+    "time": "09:05",
+    "summary": "Genius Sports가 3분기에 5,400만 달러의 자유현금흐름을 창출했다. 장기 투자자를 위한 3가지 핵심 포인트를 제시하고 있다.",
+    "stocks": [
+      {
+        "code": "GNS",
+        "name": "Genius Sports",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eb21a545ad",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Allient: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/allient-3-key-takeaways-long-term-investors",
+    "time": "09:05",
+    "summary": "Allient의 3분기 매출이 전년대비 18% 증가하여 역대 최고 기록인 1억 6,440만 달러를 달성했습니다. 장기 투자자들을 위한 주요 포인트들을 제시하고 있습니다.",
+    "stocks": [
+      {
+        "code": "ALNT",
+        "name": "Allient",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "29929acb51",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Blue Owl: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/blue-owl-3-key-takeaways-long-term-investors",
+    "time": "09:05",
+    "summary": "Blue Owl이 주당 조정 순투자소득 $0.33을 창출했습니다. 장기 투자자들을 위한 3가지 핵심 포인트를 제시하는 뉴스입니다.",
+    "stocks": [
+      {
+        "code": "OWL",
+        "name": "Blue Owl",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "9a6f9f8b87",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "CRA International: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/cra-international-3-key-takeaways-long-term-investors",
+    "time": "09:04",
+    "summary": "CRA International이 2026년 연간 매출 가이던스를 8억 3,000만 달러에서 8억 4,000만 달러로 상향 조정했습니다. 이는 장기 투자자들을 위한 긍정적인 신호를 제시합니다.",
+    "stocks": [
+      {
+        "code": "CRAI",
+        "name": "CRA International",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "62ea255df9",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "ATRenew: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/atrenew-3-key-takeaways-long-term-investors",
+    "time": "09:04",
+    "summary": "ATRenew의 순 매출이 전년 대비 25.3% 증가하여 RMB 64.5억을 기록했습니다. 장기 투자자들을 위한 3가지 핵심 포인트를 제시하고 있습니다.",
+    "stocks": [
+      {
+        "code": "ATRENEW",
+        "name": "ATRenew",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "950785ea2b",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Evogene: 3 Key Takeaways for Long-Term Investors",
+    "link": "https://www.nasdaq.com/articles/evogene-3-key-takeaways-long-term-investors",
+    "time": "09:04",
+    "summary": "Evogene이 ChemPass AI를 통해 급성 이식편대숙주병(GVHD) 치료를 위한 신약 후보물질을 개발했다. 이는 장기 투자자들을 위한 주요 포인트이다.",
+    "stocks": [
+      {
+        "code": "EVGN",
+        "name": "Evogene",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]

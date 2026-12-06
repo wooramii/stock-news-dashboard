@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:55+09:00",
+  "updatedAt": "2026-12-06T11:02+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -20,7 +20,7 @@
         "fairPrice": 458182.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -370,7 +370,7 @@
         "fairPrice": 2929091.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -720,7 +720,7 @@
         "fairPrice": 37125.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -1070,7 +1070,7 @@
         "fairPrice": 153573.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -1420,7 +1420,7 @@
         "fairPrice": 39222.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -1770,7 +1770,7 @@
         "fairPrice": 1203810.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -2120,7 +2120,7 @@
         "fairPrice": 25000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -3132,7 +3132,7 @@
       "price": 812.65,
       "prevClose": null,
       "chg": 0,
-      "currency": null,
+      "currency": "KRW",
       "fundamentals": {},
       "chart": {
         "daily": [
@@ -5372,7 +5372,7 @@
         "fairPrice": 43421.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -5722,7 +5722,7 @@
         "fairPrice": 481667.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -6072,7 +6072,7 @@
         "fairPrice": 507571.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -6422,7 +6422,7 @@
         "fairPrice": 768429.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -6772,7 +6772,7 @@
         "fairPrice": 292048.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -7122,7 +7122,7 @@
         "fairPrice": 346583.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -7472,7 +7472,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -7822,7 +7822,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -8172,7 +8172,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -8522,7 +8522,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -8872,7 +8872,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -9222,7 +9222,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -9572,7 +9572,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -9922,7 +9922,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -10184,7 +10184,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -10534,7 +10534,7 @@
         "fairPrice": 9678.17,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -10884,7 +10884,7 @@
         "fairPrice": 2110526.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -11234,7 +11234,7 @@
         "fairPrice": 100000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -11584,7 +11584,7 @@
         "fairPrice": 30000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -12271,7 +12271,7 @@
         "fairPrice": 329211.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -12621,7 +12621,7 @@
         "fairPrice": 678750.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -12971,7 +12971,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -13321,7 +13321,7 @@
         "fairPrice": 10978.29,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -13671,7 +13671,7 @@
         "fairPrice": 127063.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -14358,7 +14358,7 @@
         "fairPrice": 52667.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -14708,7 +14708,7 @@
         "fairPrice": 17214.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -15058,7 +15058,7 @@
         "fairPrice": 170357.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -15408,7 +15408,7 @@
         "fairPrice": 587917.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -15758,7 +15758,7 @@
         "fairPrice": 331813.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -16108,7 +16108,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -16458,7 +16458,7 @@
         "fairPrice": 8623.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -16808,7 +16808,7 @@
         "fairPrice": 26167.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -17158,7 +17158,7 @@
         "fairPrice": 166667.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -17508,7 +17508,7 @@
         "fairPrice": 410941.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -17858,7 +17858,7 @@
         "fairPrice": 95000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -18573,7 +18573,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -18923,7 +18923,7 @@
         "fairPrice": 570000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -19610,7 +19610,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -20297,7 +20297,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -20647,7 +20647,7 @@
         "fairPrice": 6200.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -20997,7 +20997,7 @@
         "fairPrice": 142667.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -21698,7 +21698,7 @@
         "fairPrice": 75591.32,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -22048,7 +22048,7 @@
         "fairPrice": 2108.87,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -22398,7 +22398,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -23422,7 +23422,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -24109,7 +24109,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -24459,7 +24459,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -24809,7 +24809,7 @@
         "fairPrice": 390143.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -25159,7 +25159,7 @@
         "fairPrice": 57053.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -25509,7 +25509,7 @@
         "fairPrice": 15185.22,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -26533,7 +26533,7 @@
         "fairPrice": 30800.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -26883,7 +26883,7 @@
         "fairPrice": 230533.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -27233,7 +27233,7 @@
         "fairPrice": 123563.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -27583,7 +27583,7 @@
         "fairPrice": 82429.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -27933,7 +27933,7 @@
         "fairPrice": 51083.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -28297,7 +28297,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -28647,7 +28647,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -28997,7 +28997,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -30695,7 +30695,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -31382,7 +31382,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -31732,7 +31732,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -32419,7 +32419,7 @@
         "fairPrice": 69500.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -32769,7 +32769,7 @@
         "fairPrice": 91750.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -33119,7 +33119,7 @@
         "fairPrice": 1361.82,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -33469,7 +33469,7 @@
         "fairPrice": 164400.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -33819,7 +33819,7 @@
         "fairPrice": 133385.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -34169,7 +34169,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -34519,7 +34519,7 @@
         "fairPrice": 165762.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -34869,7 +34869,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -35556,7 +35556,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -36580,7 +36580,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -40300,7 +40300,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -41324,7 +41324,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -41674,7 +41674,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -42024,7 +42024,7 @@
         "fairPrice": 160000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -42374,7 +42374,7 @@
         "fairPrice": 62333.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -42724,7 +42724,7 @@
         "fairPrice": 45125.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -43074,7 +43074,7 @@
         "fairPrice": 13000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -43424,7 +43424,7 @@
         "fairPrice": 193636.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -43774,7 +43774,7 @@
         "fairPrice": 1570000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -44461,7 +44461,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -44811,7 +44811,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -45498,7 +45498,7 @@
         "fairPrice": 136364.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -45848,7 +45848,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -46872,7 +46872,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -47896,7 +47896,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -48916,7 +48916,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -51288,7 +51288,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -51975,7 +51975,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -52662,7 +52662,7 @@
         "fairPrice": 8136.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -53012,7 +53012,7 @@
         "fairPrice": 265250.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -53362,7 +53362,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -54737,7 +54737,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -55424,7 +55424,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -55774,7 +55774,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -56124,7 +56124,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -58159,7 +58159,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -58846,7 +58846,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -61892,7 +61892,7 @@
         "fairPrice": 417429.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -62242,7 +62242,7 @@
         "fairPrice": 133545.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -62592,7 +62592,7 @@
         "fairPrice": 56500.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -62942,7 +62942,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -63629,7 +63629,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -63957,6 +63957,2080 @@
           {
             "date": "2026-12-04",
             "close": 0.59
+          }
+        ]
+      }
+    },
+    "016360": {
+      "name": "삼성증권",
+      "market": "KR",
+      "price": 78600.0,
+      "prevClose": 82400.0,
+      "chg": -4.61,
+      "currency": "KRW",
+      "fundamentals": {
+        "per": 4.66,
+        "pbr": 0.78,
+        "eps": 16874.0,
+        "bps": 100388.0,
+        "estimatedEps": 17308.0,
+        "industryPer": null,
+        "consensusTarget": 120000.0,
+        "fairPrice": 120000.0,
+        "fairMethod": "증권사 컨센서스",
+        "currency": "KRW",
+        "updatedDate": "2026-12-06",
+        "source": "Npay 증권"
+      },
+      "chart": {
+        "daily": [
+          {
+            "date": "2026-10-26",
+            "close": 76300.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 78300.0
+          },
+          {
+            "date": "2026-10-28",
+            "close": 81800.0
+          },
+          {
+            "date": "2026-10-29",
+            "close": 83500.0
+          },
+          {
+            "date": "2026-10-30",
+            "close": 80400.0
+          },
+          {
+            "date": "2026-11-02",
+            "close": 80900.0
+          },
+          {
+            "date": "2026-11-03",
+            "close": 79000.0
+          },
+          {
+            "date": "2026-11-04",
+            "close": 79300.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 78800.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 74000.0
+          },
+          {
+            "date": "2026-11-09",
+            "close": 71200.0
+          },
+          {
+            "date": "2026-11-10",
+            "close": 72700.0
+          },
+          {
+            "date": "2026-11-11",
+            "close": 72100.0
+          },
+          {
+            "date": "2026-11-12",
+            "close": 71400.0
+          },
+          {
+            "date": "2026-11-13",
+            "close": 73900.0
+          },
+          {
+            "date": "2026-11-16",
+            "close": 73100.0
+          },
+          {
+            "date": "2026-11-17",
+            "close": 71500.0
+          },
+          {
+            "date": "2026-11-18",
+            "close": 74000.0
+          },
+          {
+            "date": "2026-11-19",
+            "close": 72200.0
+          },
+          {
+            "date": "2026-11-20",
+            "close": 69200.0
+          },
+          {
+            "date": "2026-11-23",
+            "close": 67600.0
+          },
+          {
+            "date": "2026-11-24",
+            "close": 70600.0
+          },
+          {
+            "date": "2026-11-25",
+            "close": 68700.0
+          },
+          {
+            "date": "2026-11-26",
+            "close": 69400.0
+          },
+          {
+            "date": "2026-11-27",
+            "close": 74700.0
+          },
+          {
+            "date": "2026-11-30",
+            "close": 81100.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 83500.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 81100.0
+          },
+          {
+            "date": "2026-12-03",
+            "close": 82400.0
+          },
+          {
+            "date": "2026-12-04",
+            "close": 78600.0
+          }
+        ],
+        "weekly": [
+          {
+            "date": "2026-06-12",
+            "close": 118800.0
+          },
+          {
+            "date": "2026-06-19",
+            "close": 118900.0
+          },
+          {
+            "date": "2026-06-26",
+            "close": 103800.0
+          },
+          {
+            "date": "2026-07-03",
+            "close": 119100.0
+          },
+          {
+            "date": "2026-07-10",
+            "close": 112000.0
+          },
+          {
+            "date": "2026-07-16",
+            "close": 107700.0
+          },
+          {
+            "date": "2026-07-24",
+            "close": 100300.0
+          },
+          {
+            "date": "2026-07-31",
+            "close": 99800.0
+          },
+          {
+            "date": "2026-08-07",
+            "close": 91000.0
+          },
+          {
+            "date": "2026-08-14",
+            "close": 93000.0
+          },
+          {
+            "date": "2026-08-21",
+            "close": 92000.0
+          },
+          {
+            "date": "2026-08-28",
+            "close": 88500.0
+          },
+          {
+            "date": "2026-09-04",
+            "close": 86800.0
+          },
+          {
+            "date": "2026-09-11",
+            "close": 87400.0
+          },
+          {
+            "date": "2026-09-18",
+            "close": 85300.0
+          },
+          {
+            "date": "2026-09-23",
+            "close": 91100.0
+          },
+          {
+            "date": "2026-10-02",
+            "close": 90400.0
+          },
+          {
+            "date": "2026-10-08",
+            "close": 85700.0
+          },
+          {
+            "date": "2026-10-16",
+            "close": 79000.0
+          },
+          {
+            "date": "2026-10-23",
+            "close": 77600.0
+          },
+          {
+            "date": "2026-10-30",
+            "close": 80400.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 74000.0
+          },
+          {
+            "date": "2026-11-13",
+            "close": 73900.0
+          },
+          {
+            "date": "2026-11-20",
+            "close": 69200.0
+          },
+          {
+            "date": "2026-11-27",
+            "close": 74700.0
+          },
+          {
+            "date": "2026-12-04",
+            "close": 78600.0
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2025-01-31",
+            "close": 45600.0
+          },
+          {
+            "date": "2025-02-28",
+            "close": 45600.0
+          },
+          {
+            "date": "2025-03-31",
+            "close": 45250.0
+          },
+          {
+            "date": "2025-04-30",
+            "close": 52200.0
+          },
+          {
+            "date": "2025-05-30",
+            "close": 60500.0
+          },
+          {
+            "date": "2025-06-30",
+            "close": 73600.0
+          },
+          {
+            "date": "2025-07-31",
+            "close": 70800.0
+          },
+          {
+            "date": "2025-08-29",
+            "close": 68800.0
+          },
+          {
+            "date": "2025-09-30",
+            "close": 71700.0
+          },
+          {
+            "date": "2025-10-31",
+            "close": 77300.0
+          },
+          {
+            "date": "2025-11-28",
+            "close": 78800.0
+          },
+          {
+            "date": "2025-12-30",
+            "close": 75400.0
+          },
+          {
+            "date": "2026-01-30",
+            "close": 90600.0
+          },
+          {
+            "date": "2026-02-27",
+            "close": 106800.0
+          },
+          {
+            "date": "2026-03-31",
+            "close": 92400.0
+          },
+          {
+            "date": "2026-04-30",
+            "close": 107500.0
+          },
+          {
+            "date": "2026-05-29",
+            "close": 119800.0
+          },
+          {
+            "date": "2026-06-30",
+            "close": 108500.0
+          },
+          {
+            "date": "2026-07-31",
+            "close": 99800.0
+          },
+          {
+            "date": "2026-08-31",
+            "close": 88000.0
+          },
+          {
+            "date": "2026-09-30",
+            "close": 88400.0
+          },
+          {
+            "date": "2026-10-30",
+            "close": 80400.0
+          },
+          {
+            "date": "2026-11-30",
+            "close": 81100.0
+          },
+          {
+            "date": "2026-12-04",
+            "close": 78600.0
+          }
+        ]
+      }
+    },
+    "GNS": {
+      "name": "Genius Sports",
+      "market": "US",
+      "price": 0.5659,
+      "prevClose": 0.75,
+      "chg": -24.55,
+      "currency": "USD",
+      "fundamentals": {},
+      "chart": {
+        "daily": [
+          {
+            "date": "2026-10-22",
+            "close": 0.14
+          },
+          {
+            "date": "2026-10-23",
+            "close": 0.13
+          },
+          {
+            "date": "2026-10-26",
+            "close": 0.12
+          },
+          {
+            "date": "2026-10-27",
+            "close": 0.13
+          },
+          {
+            "date": "2026-10-28",
+            "close": 0.13
+          },
+          {
+            "date": "2026-10-29",
+            "close": 0.13
+          },
+          {
+            "date": "2026-10-30",
+            "close": 0.12
+          },
+          {
+            "date": "2026-11-02",
+            "close": 0.11
+          },
+          {
+            "date": "2026-11-03",
+            "close": 0.12
+          },
+          {
+            "date": "2026-11-04",
+            "close": 0.12
+          },
+          {
+            "date": "2026-11-05",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-06",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-09",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-10",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-11",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-12",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-16",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-17",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-20",
+            "close": 0.5
+          },
+          {
+            "date": "2026-11-23",
+            "close": 0.45
+          },
+          {
+            "date": "2026-11-24",
+            "close": 0.41
+          },
+          {
+            "date": "2026-11-25",
+            "close": 0.44
+          },
+          {
+            "date": "2026-11-27",
+            "close": 0.43
+          },
+          {
+            "date": "2026-11-30",
+            "close": 0.46
+          },
+          {
+            "date": "2026-12-01",
+            "close": 0.5
+          },
+          {
+            "date": "2026-12-02",
+            "close": 0.74
+          },
+          {
+            "date": "2026-12-03",
+            "close": 0.75
+          },
+          {
+            "date": "2026-12-04",
+            "close": 0.57
+          }
+        ],
+        "weekly": [
+          {
+            "date": "2026-06-12",
+            "close": 0.21
+          },
+          {
+            "date": "2026-06-18",
+            "close": 0.21
+          },
+          {
+            "date": "2026-06-26",
+            "close": 0.2
+          },
+          {
+            "date": "2026-07-02",
+            "close": 0.2
+          },
+          {
+            "date": "2026-07-10",
+            "close": 0.19
+          },
+          {
+            "date": "2026-07-17",
+            "close": 0.17
+          },
+          {
+            "date": "2026-07-24",
+            "close": 0.17
+          },
+          {
+            "date": "2026-07-31",
+            "close": 0.15
+          },
+          {
+            "date": "2026-08-07",
+            "close": 0.16
+          },
+          {
+            "date": "2026-08-14",
+            "close": 0.16
+          },
+          {
+            "date": "2026-08-21",
+            "close": 0.18
+          },
+          {
+            "date": "2026-08-28",
+            "close": 0.18
+          },
+          {
+            "date": "2026-09-04",
+            "close": 0.18
+          },
+          {
+            "date": "2026-09-11",
+            "close": 0.16
+          },
+          {
+            "date": "2026-09-18",
+            "close": 0.15
+          },
+          {
+            "date": "2026-09-25",
+            "close": 0.16
+          },
+          {
+            "date": "2026-10-02",
+            "close": 0.15
+          },
+          {
+            "date": "2026-10-09",
+            "close": 0.15
+          },
+          {
+            "date": "2026-10-16",
+            "close": 0.13
+          },
+          {
+            "date": "2026-10-23",
+            "close": 0.13
+          },
+          {
+            "date": "2026-10-30",
+            "close": 0.12
+          },
+          {
+            "date": "2026-11-06",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 0.1
+          },
+          {
+            "date": "2026-11-20",
+            "close": 0.5
+          },
+          {
+            "date": "2026-11-27",
+            "close": 0.43
+          },
+          {
+            "date": "2026-12-04",
+            "close": 0.57
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2025-01-31",
+            "close": 0.48
+          },
+          {
+            "date": "2025-02-28",
+            "close": 0.37
+          },
+          {
+            "date": "2025-03-31",
+            "close": 0.24
+          },
+          {
+            "date": "2025-04-30",
+            "close": 0.37
+          },
+          {
+            "date": "2025-05-30",
+            "close": 0.31
+          },
+          {
+            "date": "2025-06-30",
+            "close": 1.36
+          },
+          {
+            "date": "2025-07-31",
+            "close": 1.02
+          },
+          {
+            "date": "2025-08-29",
+            "close": 0.88
+          },
+          {
+            "date": "2025-09-30",
+            "close": 0.96
+          },
+          {
+            "date": "2025-10-31",
+            "close": 0.81
+          },
+          {
+            "date": "2025-11-28",
+            "close": 0.8
+          },
+          {
+            "date": "2025-12-31",
+            "close": 0.57
+          },
+          {
+            "date": "2026-01-30",
+            "close": 0.52
+          },
+          {
+            "date": "2026-02-27",
+            "close": 0.43
+          },
+          {
+            "date": "2026-03-31",
+            "close": 0.32
+          },
+          {
+            "date": "2026-04-30",
+            "close": 0.28
+          },
+          {
+            "date": "2026-05-29",
+            "close": 0.25
+          },
+          {
+            "date": "2026-06-30",
+            "close": 0.19
+          },
+          {
+            "date": "2026-07-31",
+            "close": 0.15
+          },
+          {
+            "date": "2026-08-31",
+            "close": 0.18
+          },
+          {
+            "date": "2026-09-30",
+            "close": 0.16
+          },
+          {
+            "date": "2026-10-30",
+            "close": 0.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 0.46
+          },
+          {
+            "date": "2026-12-04",
+            "close": 0.57
+          }
+        ]
+      }
+    },
+    "ALNT": {
+      "name": "Allient",
+      "market": "US",
+      "price": 81.51,
+      "prevClose": 83.25,
+      "chg": -2.09,
+      "currency": "USD",
+      "fundamentals": {
+        "per": null,
+        "pbr": null,
+        "eps": null,
+        "bps": null,
+        "estimatedEps": null,
+        "industryPer": null,
+        "consensusTarget": null,
+        "fairPrice": null,
+        "fairMethod": "",
+        "currency": "USD",
+        "updatedDate": "2026-12-06",
+        "source": "Npay 증권"
+      },
+      "chart": {
+        "daily": [
+          {
+            "date": "2026-10-23",
+            "close": 87.66
+          },
+          {
+            "date": "2026-10-26",
+            "close": 90.11
+          },
+          {
+            "date": "2026-10-27",
+            "close": 94.04
+          },
+          {
+            "date": "2026-10-28",
+            "close": 96.26
+          },
+          {
+            "date": "2026-10-29",
+            "close": 91.76
+          },
+          {
+            "date": "2026-10-30",
+            "close": 85.59
+          },
+          {
+            "date": "2026-11-02",
+            "close": 84.17
+          },
+          {
+            "date": "2026-11-03",
+            "close": 88.02
+          },
+          {
+            "date": "2026-11-04",
+            "close": 79.56
+          },
+          {
+            "date": "2026-11-05",
+            "close": 75.48
+          },
+          {
+            "date": "2026-11-06",
+            "close": 81.32
+          },
+          {
+            "date": "2026-11-09",
+            "close": 86.84
+          },
+          {
+            "date": "2026-11-10",
+            "close": 84.63
+          },
+          {
+            "date": "2026-11-11",
+            "close": 86.28
+          },
+          {
+            "date": "2026-11-12",
+            "close": 84.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 77.68
+          },
+          {
+            "date": "2026-11-16",
+            "close": 76.54
+          },
+          {
+            "date": "2026-11-17",
+            "close": 75.74
+          },
+          {
+            "date": "2026-11-18",
+            "close": 77.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 76.88
+          },
+          {
+            "date": "2026-11-20",
+            "close": 71.64
+          },
+          {
+            "date": "2026-11-23",
+            "close": 78.32
+          },
+          {
+            "date": "2026-11-24",
+            "close": 74.46
+          },
+          {
+            "date": "2026-11-25",
+            "close": 74.26
+          },
+          {
+            "date": "2026-11-27",
+            "close": 76.59
+          },
+          {
+            "date": "2026-11-30",
+            "close": 80.18
+          },
+          {
+            "date": "2026-12-01",
+            "close": 83.36
+          },
+          {
+            "date": "2026-12-02",
+            "close": 82.61
+          },
+          {
+            "date": "2026-12-03",
+            "close": 83.25
+          },
+          {
+            "date": "2026-12-04",
+            "close": 81.51
+          }
+        ],
+        "weekly": [
+          {
+            "date": "2026-06-12",
+            "close": 91.37
+          },
+          {
+            "date": "2026-06-18",
+            "close": 95.85
+          },
+          {
+            "date": "2026-06-26",
+            "close": 97.63
+          },
+          {
+            "date": "2026-07-02",
+            "close": 86.89
+          },
+          {
+            "date": "2026-07-10",
+            "close": 90.49
+          },
+          {
+            "date": "2026-07-17",
+            "close": 87.67
+          },
+          {
+            "date": "2026-07-24",
+            "close": 86.78
+          },
+          {
+            "date": "2026-07-31",
+            "close": 87.46
+          },
+          {
+            "date": "2026-08-07",
+            "close": 112.81
+          },
+          {
+            "date": "2026-08-14",
+            "close": 111.41
+          },
+          {
+            "date": "2026-08-21",
+            "close": 95.84
+          },
+          {
+            "date": "2026-08-28",
+            "close": 92.86
+          },
+          {
+            "date": "2026-09-04",
+            "close": 94.62
+          },
+          {
+            "date": "2026-09-11",
+            "close": 98.66
+          },
+          {
+            "date": "2026-09-18",
+            "close": 100.49
+          },
+          {
+            "date": "2026-09-25",
+            "close": 116.01
+          },
+          {
+            "date": "2026-10-02",
+            "close": 118.3
+          },
+          {
+            "date": "2026-10-09",
+            "close": 109.91
+          },
+          {
+            "date": "2026-10-16",
+            "close": 92.64
+          },
+          {
+            "date": "2026-10-23",
+            "close": 87.66
+          },
+          {
+            "date": "2026-10-30",
+            "close": 85.59
+          },
+          {
+            "date": "2026-11-06",
+            "close": 81.32
+          },
+          {
+            "date": "2026-11-13",
+            "close": 77.68
+          },
+          {
+            "date": "2026-11-20",
+            "close": 71.64
+          },
+          {
+            "date": "2026-11-27",
+            "close": 76.59
+          },
+          {
+            "date": "2026-12-04",
+            "close": 81.51
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2025-01-31",
+            "close": 25.21
+          },
+          {
+            "date": "2025-02-28",
+            "close": 24.88
+          },
+          {
+            "date": "2025-03-31",
+            "close": 21.98
+          },
+          {
+            "date": "2025-04-30",
+            "close": 21.35
+          },
+          {
+            "date": "2025-05-30",
+            "close": 30.4
+          },
+          {
+            "date": "2025-06-30",
+            "close": 36.31
+          },
+          {
+            "date": "2025-07-31",
+            "close": 40.31
+          },
+          {
+            "date": "2025-08-29",
+            "close": 45.38
+          },
+          {
+            "date": "2025-09-30",
+            "close": 44.75
+          },
+          {
+            "date": "2025-10-31",
+            "close": 54.68
+          },
+          {
+            "date": "2025-11-28",
+            "close": 53.86
+          },
+          {
+            "date": "2025-12-31",
+            "close": 53.75
+          },
+          {
+            "date": "2026-01-30",
+            "close": 61.01
+          },
+          {
+            "date": "2026-02-27",
+            "close": 65.84
+          },
+          {
+            "date": "2026-03-31",
+            "close": 59.09
+          },
+          {
+            "date": "2026-04-30",
+            "close": 76.18
+          },
+          {
+            "date": "2026-05-29",
+            "close": 79.16
+          },
+          {
+            "date": "2026-06-30",
+            "close": 102.93
+          },
+          {
+            "date": "2026-07-31",
+            "close": 87.46
+          },
+          {
+            "date": "2026-08-31",
+            "close": 94.01
+          },
+          {
+            "date": "2026-09-30",
+            "close": 111.6
+          },
+          {
+            "date": "2026-10-30",
+            "close": 85.59
+          },
+          {
+            "date": "2026-11-30",
+            "close": 80.18
+          },
+          {
+            "date": "2026-12-04",
+            "close": 81.51
+          }
+        ]
+      }
+    },
+    "OWL": {
+      "name": "Blue Owl",
+      "market": "US",
+      "price": 9.68,
+      "prevClose": 10.09,
+      "chg": -4.06,
+      "currency": "USD",
+      "fundamentals": {},
+      "chart": {
+        "daily": [
+          {
+            "date": "2026-10-23",
+            "close": 9.36
+          },
+          {
+            "date": "2026-10-26",
+            "close": 9.34
+          },
+          {
+            "date": "2026-10-27",
+            "close": 9.31
+          },
+          {
+            "date": "2026-10-28",
+            "close": 9.67
+          },
+          {
+            "date": "2026-10-29",
+            "close": 10.41
+          },
+          {
+            "date": "2026-10-30",
+            "close": 10.33
+          },
+          {
+            "date": "2026-11-02",
+            "close": 10.62
+          },
+          {
+            "date": "2026-11-03",
+            "close": 10.33
+          },
+          {
+            "date": "2026-11-04",
+            "close": 10.65
+          },
+          {
+            "date": "2026-11-05",
+            "close": 9.89
+          },
+          {
+            "date": "2026-11-06",
+            "close": 9.82
+          },
+          {
+            "date": "2026-11-09",
+            "close": 10.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 10.21
+          },
+          {
+            "date": "2026-11-11",
+            "close": 10.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 9.75
+          },
+          {
+            "date": "2026-11-13",
+            "close": 9.75
+          },
+          {
+            "date": "2026-11-16",
+            "close": 9.35
+          },
+          {
+            "date": "2026-11-17",
+            "close": 9.28
+          },
+          {
+            "date": "2026-11-18",
+            "close": 9.24
+          },
+          {
+            "date": "2026-11-19",
+            "close": 9.01
+          },
+          {
+            "date": "2026-11-20",
+            "close": 8.8
+          },
+          {
+            "date": "2026-11-23",
+            "close": 9.07
+          },
+          {
+            "date": "2026-11-24",
+            "close": 9.12
+          },
+          {
+            "date": "2026-11-25",
+            "close": 9.21
+          },
+          {
+            "date": "2026-11-27",
+            "close": 9.37
+          },
+          {
+            "date": "2026-11-30",
+            "close": 9.59
+          },
+          {
+            "date": "2026-12-01",
+            "close": 9.61
+          },
+          {
+            "date": "2026-12-02",
+            "close": 9.64
+          },
+          {
+            "date": "2026-12-03",
+            "close": 10.09
+          },
+          {
+            "date": "2026-12-04",
+            "close": 9.68
+          }
+        ],
+        "weekly": [
+          {
+            "date": "2026-06-12",
+            "close": 9.68
+          },
+          {
+            "date": "2026-06-18",
+            "close": 9.53
+          },
+          {
+            "date": "2026-06-26",
+            "close": 8.57
+          },
+          {
+            "date": "2026-07-02",
+            "close": 9.04
+          },
+          {
+            "date": "2026-07-10",
+            "close": 9.36
+          },
+          {
+            "date": "2026-07-17",
+            "close": 9.52
+          },
+          {
+            "date": "2026-07-24",
+            "close": 9.45
+          },
+          {
+            "date": "2026-07-31",
+            "close": 10.3
+          },
+          {
+            "date": "2026-08-07",
+            "close": 11.87
+          },
+          {
+            "date": "2026-08-14",
+            "close": 12.22
+          },
+          {
+            "date": "2026-08-21",
+            "close": 11.67
+          },
+          {
+            "date": "2026-08-28",
+            "close": 12.02
+          },
+          {
+            "date": "2026-09-04",
+            "close": 11.75
+          },
+          {
+            "date": "2026-09-11",
+            "close": 10.56
+          },
+          {
+            "date": "2026-09-18",
+            "close": 9.84
+          },
+          {
+            "date": "2026-09-25",
+            "close": 9.32
+          },
+          {
+            "date": "2026-10-02",
+            "close": 9.08
+          },
+          {
+            "date": "2026-10-09",
+            "close": 9.49
+          },
+          {
+            "date": "2026-10-16",
+            "close": 8.85
+          },
+          {
+            "date": "2026-10-23",
+            "close": 9.36
+          },
+          {
+            "date": "2026-10-30",
+            "close": 10.33
+          },
+          {
+            "date": "2026-11-06",
+            "close": 9.82
+          },
+          {
+            "date": "2026-11-13",
+            "close": 9.75
+          },
+          {
+            "date": "2026-11-20",
+            "close": 8.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 9.37
+          },
+          {
+            "date": "2026-12-04",
+            "close": 9.68
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2025-01-31",
+            "close": 26.01
+          },
+          {
+            "date": "2025-02-28",
+            "close": 21.53
+          },
+          {
+            "date": "2025-03-31",
+            "close": 20.04
+          },
+          {
+            "date": "2025-04-30",
+            "close": 18.53
+          },
+          {
+            "date": "2025-05-30",
+            "close": 18.68
+          },
+          {
+            "date": "2025-06-30",
+            "close": 19.21
+          },
+          {
+            "date": "2025-07-31",
+            "close": 19.35
+          },
+          {
+            "date": "2025-08-29",
+            "close": 18.52
+          },
+          {
+            "date": "2025-09-30",
+            "close": 16.93
+          },
+          {
+            "date": "2025-10-31",
+            "close": 15.77
+          },
+          {
+            "date": "2025-11-28",
+            "close": 15.0
+          },
+          {
+            "date": "2025-12-31",
+            "close": 14.94
+          },
+          {
+            "date": "2026-01-30",
+            "close": 13.64
+          },
+          {
+            "date": "2026-02-27",
+            "close": 10.55
+          },
+          {
+            "date": "2026-03-31",
+            "close": 9.13
+          },
+          {
+            "date": "2026-04-30",
+            "close": 9.75
+          },
+          {
+            "date": "2026-05-29",
+            "close": 10.28
+          },
+          {
+            "date": "2026-06-30",
+            "close": 8.75
+          },
+          {
+            "date": "2026-07-31",
+            "close": 10.3
+          },
+          {
+            "date": "2026-08-31",
+            "close": 12.24
+          },
+          {
+            "date": "2026-09-30",
+            "close": 9.09
+          },
+          {
+            "date": "2026-10-30",
+            "close": 10.33
+          },
+          {
+            "date": "2026-11-30",
+            "close": 9.59
+          },
+          {
+            "date": "2026-12-04",
+            "close": 9.68
+          }
+        ]
+      }
+    },
+    "CRAI": {
+      "name": "CRA International",
+      "market": "US",
+      "price": 235.21,
+      "prevClose": 233.55,
+      "chg": 0.71,
+      "currency": "USD",
+      "fundamentals": {
+        "per": null,
+        "pbr": null,
+        "eps": null,
+        "bps": null,
+        "estimatedEps": null,
+        "industryPer": null,
+        "consensusTarget": null,
+        "fairPrice": null,
+        "fairMethod": "",
+        "currency": "USD",
+        "updatedDate": "2026-12-06",
+        "source": "Npay 증권"
+      },
+      "chart": {
+        "daily": [
+          {
+            "date": "2026-10-23",
+            "close": 200.14
+          },
+          {
+            "date": "2026-10-26",
+            "close": 201.59
+          },
+          {
+            "date": "2026-10-27",
+            "close": 194.3
+          },
+          {
+            "date": "2026-10-28",
+            "close": 192.84
+          },
+          {
+            "date": "2026-10-29",
+            "close": 196.77
+          },
+          {
+            "date": "2026-10-30",
+            "close": 196.08
+          },
+          {
+            "date": "2026-11-02",
+            "close": 197.17
+          },
+          {
+            "date": "2026-11-03",
+            "close": 195.26
+          },
+          {
+            "date": "2026-11-04",
+            "close": 194.75
+          },
+          {
+            "date": "2026-11-05",
+            "close": 202.94
+          },
+          {
+            "date": "2026-11-06",
+            "close": 197.66
+          },
+          {
+            "date": "2026-11-09",
+            "close": 197.41
+          },
+          {
+            "date": "2026-11-10",
+            "close": 198.99
+          },
+          {
+            "date": "2026-11-11",
+            "close": 200.14
+          },
+          {
+            "date": "2026-11-12",
+            "close": 199.27
+          },
+          {
+            "date": "2026-11-13",
+            "close": 205.32
+          },
+          {
+            "date": "2026-11-16",
+            "close": 210.94
+          },
+          {
+            "date": "2026-11-17",
+            "close": 209.66
+          },
+          {
+            "date": "2026-11-18",
+            "close": 215.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 217.19
+          },
+          {
+            "date": "2026-11-20",
+            "close": 220.95
+          },
+          {
+            "date": "2026-11-23",
+            "close": 221.55
+          },
+          {
+            "date": "2026-11-24",
+            "close": 224.42
+          },
+          {
+            "date": "2026-11-25",
+            "close": 229.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 229.68
+          },
+          {
+            "date": "2026-11-30",
+            "close": 231.12
+          },
+          {
+            "date": "2026-12-01",
+            "close": 232.54
+          },
+          {
+            "date": "2026-12-02",
+            "close": 233.75
+          },
+          {
+            "date": "2026-12-03",
+            "close": 233.55
+          },
+          {
+            "date": "2026-12-04",
+            "close": 235.21
+          }
+        ],
+        "weekly": [
+          {
+            "date": "2026-06-12",
+            "close": 150.47
+          },
+          {
+            "date": "2026-06-18",
+            "close": 138.7
+          },
+          {
+            "date": "2026-06-26",
+            "close": 146.14
+          },
+          {
+            "date": "2026-07-02",
+            "close": 146.79
+          },
+          {
+            "date": "2026-07-10",
+            "close": 160.64
+          },
+          {
+            "date": "2026-07-17",
+            "close": 171.46
+          },
+          {
+            "date": "2026-07-24",
+            "close": 169.77
+          },
+          {
+            "date": "2026-07-31",
+            "close": 179.03
+          },
+          {
+            "date": "2026-08-07",
+            "close": 169.31
+          },
+          {
+            "date": "2026-08-14",
+            "close": 168.33
+          },
+          {
+            "date": "2026-08-21",
+            "close": 176.9
+          },
+          {
+            "date": "2026-08-28",
+            "close": 174.99
+          },
+          {
+            "date": "2026-09-04",
+            "close": 170.91
+          },
+          {
+            "date": "2026-09-11",
+            "close": 161.88
+          },
+          {
+            "date": "2026-09-18",
+            "close": 165.38
+          },
+          {
+            "date": "2026-09-25",
+            "close": 162.07
+          },
+          {
+            "date": "2026-10-02",
+            "close": 170.38
+          },
+          {
+            "date": "2026-10-09",
+            "close": 176.73
+          },
+          {
+            "date": "2026-10-16",
+            "close": 178.09
+          },
+          {
+            "date": "2026-10-23",
+            "close": 200.14
+          },
+          {
+            "date": "2026-10-30",
+            "close": 196.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 197.66
+          },
+          {
+            "date": "2026-11-13",
+            "close": 205.32
+          },
+          {
+            "date": "2026-11-20",
+            "close": 220.95
+          },
+          {
+            "date": "2026-11-27",
+            "close": 229.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 235.21
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2025-01-31",
+            "close": 183.58
+          },
+          {
+            "date": "2025-02-28",
+            "close": 193.15
+          },
+          {
+            "date": "2025-03-31",
+            "close": 173.2
+          },
+          {
+            "date": "2025-04-30",
+            "close": 162.2
+          },
+          {
+            "date": "2025-05-30",
+            "close": 190.05
+          },
+          {
+            "date": "2025-06-30",
+            "close": 187.37
+          },
+          {
+            "date": "2025-07-31",
+            "close": 176.66
+          },
+          {
+            "date": "2025-08-29",
+            "close": 193.76
+          },
+          {
+            "date": "2025-09-30",
+            "close": 208.53
+          },
+          {
+            "date": "2025-10-31",
+            "close": 190.49
+          },
+          {
+            "date": "2025-11-28",
+            "close": 176.34
+          },
+          {
+            "date": "2025-12-31",
+            "close": 200.7
+          },
+          {
+            "date": "2026-01-30",
+            "close": 188.94
+          },
+          {
+            "date": "2026-02-27",
+            "close": 172.66
+          },
+          {
+            "date": "2026-03-31",
+            "close": 161.88
+          },
+          {
+            "date": "2026-04-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-05-29",
+            "close": 138.75
+          },
+          {
+            "date": "2026-06-30",
+            "close": 142.3
+          },
+          {
+            "date": "2026-07-31",
+            "close": 179.03
+          },
+          {
+            "date": "2026-08-31",
+            "close": 174.5
+          },
+          {
+            "date": "2026-09-30",
+            "close": 164.15
+          },
+          {
+            "date": "2026-10-30",
+            "close": 196.08
+          },
+          {
+            "date": "2026-11-30",
+            "close": 231.12
+          },
+          {
+            "date": "2026-12-04",
+            "close": 235.21
+          }
+        ]
+      }
+    },
+    "EVGN": {
+      "name": "Evogene",
+      "market": "US",
+      "price": 0.321,
+      "prevClose": 0.32,
+      "chg": 0.31,
+      "currency": "USD",
+      "fundamentals": {
+        "per": null,
+        "pbr": null,
+        "eps": null,
+        "bps": null,
+        "estimatedEps": null,
+        "industryPer": null,
+        "consensusTarget": null,
+        "fairPrice": null,
+        "fairMethod": "",
+        "currency": "USD",
+        "updatedDate": "2026-12-06",
+        "source": "Npay 증권"
+      },
+      "chart": {
+        "daily": [
+          {
+            "date": "2026-10-23",
+            "close": 0.36
+          },
+          {
+            "date": "2026-10-26",
+            "close": 0.37
+          },
+          {
+            "date": "2026-10-27",
+            "close": 0.36
+          },
+          {
+            "date": "2026-10-28",
+            "close": 0.37
+          },
+          {
+            "date": "2026-10-29",
+            "close": 0.38
+          },
+          {
+            "date": "2026-10-30",
+            "close": 0.37
+          },
+          {
+            "date": "2026-11-02",
+            "close": 0.36
+          },
+          {
+            "date": "2026-11-03",
+            "close": 0.36
+          },
+          {
+            "date": "2026-11-04",
+            "close": 0.36
+          },
+          {
+            "date": "2026-11-05",
+            "close": 0.33
+          },
+          {
+            "date": "2026-11-06",
+            "close": 0.27
+          },
+          {
+            "date": "2026-11-09",
+            "close": 0.29
+          },
+          {
+            "date": "2026-11-10",
+            "close": 0.37
+          },
+          {
+            "date": "2026-11-11",
+            "close": 0.4
+          },
+          {
+            "date": "2026-11-12",
+            "close": 0.36
+          },
+          {
+            "date": "2026-11-13",
+            "close": 0.37
+          },
+          {
+            "date": "2026-11-16",
+            "close": 0.39
+          },
+          {
+            "date": "2026-11-17",
+            "close": 0.34
+          },
+          {
+            "date": "2026-11-18",
+            "close": 0.35
+          },
+          {
+            "date": "2026-11-19",
+            "close": 0.31
+          },
+          {
+            "date": "2026-11-20",
+            "close": 0.32
+          },
+          {
+            "date": "2026-11-23",
+            "close": 0.31
+          },
+          {
+            "date": "2026-11-24",
+            "close": 0.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 0.29
+          },
+          {
+            "date": "2026-11-27",
+            "close": 0.31
+          },
+          {
+            "date": "2026-11-30",
+            "close": 0.34
+          },
+          {
+            "date": "2026-12-01",
+            "close": 0.34
+          },
+          {
+            "date": "2026-12-02",
+            "close": 0.32
+          },
+          {
+            "date": "2026-12-03",
+            "close": 0.32
+          },
+          {
+            "date": "2026-12-04",
+            "close": 0.32
+          }
+        ],
+        "weekly": [
+          {
+            "date": "2026-06-12",
+            "close": 0.58
+          },
+          {
+            "date": "2026-06-18",
+            "close": 0.53
+          },
+          {
+            "date": "2026-06-26",
+            "close": 0.39
+          },
+          {
+            "date": "2026-07-02",
+            "close": 0.43
+          },
+          {
+            "date": "2026-07-10",
+            "close": 0.51
+          },
+          {
+            "date": "2026-07-17",
+            "close": 0.63
+          },
+          {
+            "date": "2026-07-24",
+            "close": 0.54
+          },
+          {
+            "date": "2026-07-31",
+            "close": 0.47
+          },
+          {
+            "date": "2026-08-07",
+            "close": 0.6
+          },
+          {
+            "date": "2026-08-14",
+            "close": 0.6
+          },
+          {
+            "date": "2026-08-21",
+            "close": 0.56
+          },
+          {
+            "date": "2026-08-28",
+            "close": 0.55
+          },
+          {
+            "date": "2026-09-04",
+            "close": 0.54
+          },
+          {
+            "date": "2026-09-11",
+            "close": 0.48
+          },
+          {
+            "date": "2026-09-18",
+            "close": 0.5
+          },
+          {
+            "date": "2026-09-25",
+            "close": 0.42
+          },
+          {
+            "date": "2026-10-02",
+            "close": 0.43
+          },
+          {
+            "date": "2026-10-09",
+            "close": 0.38
+          },
+          {
+            "date": "2026-10-16",
+            "close": 0.39
+          },
+          {
+            "date": "2026-10-23",
+            "close": 0.36
+          },
+          {
+            "date": "2026-10-30",
+            "close": 0.37
+          },
+          {
+            "date": "2026-11-06",
+            "close": 0.27
+          },
+          {
+            "date": "2026-11-13",
+            "close": 0.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 0.32
+          },
+          {
+            "date": "2026-11-27",
+            "close": 0.31
+          },
+          {
+            "date": "2026-12-04",
+            "close": 0.32
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2025-01-31",
+            "close": 1.57
+          },
+          {
+            "date": "2025-02-28",
+            "close": 1.46
+          },
+          {
+            "date": "2025-03-31",
+            "close": 1.25
+          },
+          {
+            "date": "2025-04-30",
+            "close": 1.13
+          },
+          {
+            "date": "2025-05-30",
+            "close": 1.09
+          },
+          {
+            "date": "2025-06-30",
+            "close": 1.28
+          },
+          {
+            "date": "2025-07-31",
+            "close": 1.2
+          },
+          {
+            "date": "2025-08-29",
+            "close": 1.25
+          },
+          {
+            "date": "2025-09-30",
+            "close": 1.14
+          },
+          {
+            "date": "2025-10-31",
+            "close": 1.26
+          },
+          {
+            "date": "2025-11-28",
+            "close": 1.06
+          },
+          {
+            "date": "2025-12-31",
+            "close": 1.1
+          },
+          {
+            "date": "2026-01-30",
+            "close": 1.01
+          },
+          {
+            "date": "2026-02-27",
+            "close": 0.88
+          },
+          {
+            "date": "2026-03-31",
+            "close": 0.77
+          },
+          {
+            "date": "2026-04-30",
+            "close": 0.78
+          },
+          {
+            "date": "2026-05-29",
+            "close": 0.71
+          },
+          {
+            "date": "2026-06-30",
+            "close": 0.44
+          },
+          {
+            "date": "2026-07-31",
+            "close": 0.47
+          },
+          {
+            "date": "2026-08-31",
+            "close": 0.54
+          },
+          {
+            "date": "2026-09-30",
+            "close": 0.4
+          },
+          {
+            "date": "2026-10-30",
+            "close": 0.37
+          },
+          {
+            "date": "2026-11-30",
+            "close": 0.34
+          },
+          {
+            "date": "2026-12-04",
+            "close": 0.32
           }
         ]
       }
@@ -64316,7 +66390,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -64666,7 +66740,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -65353,7 +67427,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -65703,7 +67777,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -66390,7 +68464,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -66740,7 +68814,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -67090,7 +69164,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -69418,7 +71492,7 @@
         "fairPrice": 93864.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -69768,7 +71842,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -71129,7 +73203,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -71479,7 +73553,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -71829,7 +73903,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -73190,7 +75264,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -75225,7 +77299,7 @@
         "fairPrice": 11007.63,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -75575,7 +77649,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -76262,7 +78336,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -77286,7 +79360,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -78647,7 +80721,7 @@
         "fairPrice": 55375.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -78997,7 +81071,7 @@
         "fairPrice": 719474.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -80302,7 +82376,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -80652,7 +82726,7 @@
         "fairPrice": 1405.43,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -81002,7 +83076,7 @@
         "fairPrice": 1952941.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -82700,7 +84774,7 @@
         "fairPrice": 82455.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -83050,7 +85124,7 @@
         "fairPrice": 247600.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -83400,7 +85474,7 @@
         "fairPrice": 1848750.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -83750,7 +85824,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -84437,7 +86511,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -84787,7 +86861,7 @@
         "fairPrice": 166333.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -85474,7 +87548,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -86161,7 +88235,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -86848,7 +88922,7 @@
         "fairPrice": 542727.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -87198,7 +89272,7 @@
         "fairPrice": 49818.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -87548,7 +89622,7 @@
         "fairPrice": 562522.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -87898,7 +89972,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -88248,7 +90322,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -88612,7 +90686,7 @@
         "fairPrice": 360000.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -88962,7 +91036,7 @@
         "fairPrice": 36923.0,
         "fairMethod": "증권사 컨센서스",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -89312,7 +91386,7 @@
         "fairPrice": 6903.28,
         "fairMethod": "Graham 참고값",
         "currency": "KRW",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -89662,7 +91736,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
@@ -90012,7 +92086,7 @@
         "fairPrice": null,
         "fairMethod": "",
         "currency": "USD",
-        "updatedDate": "2026-12-05",
+        "updatedDate": "2026-12-06",
         "source": "Npay 증권"
       },
       "chart": {
