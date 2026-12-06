@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:24+09:00",
+  "updatedAt": "2026-12-06T11:40+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -3132,7 +3132,7 @@
       "price": 812.65,
       "prevClose": null,
       "chg": 0,
-      "currency": null,
+      "currency": "KRW",
       "fundamentals": {},
       "chart": {
         "daily": [
