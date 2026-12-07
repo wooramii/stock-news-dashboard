@@ -1,0 +1,256 @@
+[
+  {
+    "id": "6dcdb72d0d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "유가·환율 '쌍끌이 하락'…하락장 일제히 급등한 '○○○'",
+    "link": "https://www.hankyung.com/article/202612073577i",
+    "time": "10:41",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "2d43e566ad",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "대신증권, 주식 모으기 일수 따라 현금·무신사머니 추첨 이벤트",
+    "link": "https://www.hankyung.com/article/2026120735946",
+    "time": "10:32",
+    "summary": "대신증권이 주식 모으기 이벤트를 진행하며, 일수에 따라 현금과 무신사머니를 추첨으로 제공한다. 고객들의 참여를 유도하기 위한 프로모션 행사이다.",
+    "stocks": []
+  },
+  {
+    "id": "e927d052b3",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 폭탄 고백",
+    "link": "https://www.hankyung.com/article/202612073312H",
+    "time": "10:21",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "056ea4397f",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "26만원 넘던 주식이 4만원대로…마침내 날아든 '뜻밖의 희소식' [종목+]",
+    "link": "https://www.hankyung.com/article/2026120733426",
+    "time": "10:06",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "3e97e4532a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장 시황] 코스피 상승 출발 후 1%대 하락 전환…\"보안주 상한가, 진에어 급등\"",
+    "link": "https://www.hankyung.com/article/202612073290i",
+    "time": "09:51",
+    "summary": "코스피는 개장 후 상승으로 출발했으나 1%대 하락으로 전환되었다. 보안주가 상한가를 기록했고 진에어가 급등했다.",
+    "stocks": [
+      {
+        "code": "272450",
+        "name": "진에어",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "3c0071d012",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피 5340선 찍고 상승분 반납…외국인 매도에 보합권 후퇴",
+    "link": "https://www.hankyung.com/article/2026120733696",
+    "time": "09:49",
+    "summary": "코스피가 5340선을 기록한 후 상승분을 반납하며 보합권으로 후퇴했습니다. 외국인의 매도 압력이 주가 하락을 주도하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "740bbcf7f5",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "15% 급등했다 10% 급락…오픈AI 우려에 소프트뱅크 주가 요동",
+    "link": "https://www.hankyung.com/article/202612073133i",
+    "time": "09:11",
+    "summary": "소프트뱅크 주가가 오픈AI 관련 우려로 15% 급등했다가 10% 급락하며 큰 변동성을 보였다. 오픈AI를 둘러싼 불확실성이 소프트뱅크 주가에 직접적인 영향을 미치고 있다.",
+    "stocks": [
+      {
+        "code": "9984",
+        "name": "소프트뱅크",
+        "market": "us",
+        "chg": -10.0
+      }
+    ]
+  },
+  {
+    "id": "17b9f35da1",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피 1.90% 오른 5341…코스닥 1.69% 상승한 723 개장",
+    "link": "https://www.hankyung.com/article/2026120731396",
+    "time": "09:04",
+    "summary": "코스피가 1.90% 상승하여 5341로 개장했으며, 코스닥도 1.69% 올라 723으로 출발했다. 국내 주식시장이 전반적으로 강세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "0441d5f4e1",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"급락장이 기회\"… 초고수들 현대차·삼성전기 담고, 코스피 인버스 차익실현",
+    "link": "https://www.hankyung.com/article/202612073011i",
+    "time": "08:56",
+    "summary": "주가 급락장을 기회로 삼은 초고수 투자자들이 현대차와 삼성전기 같은 우량주를 담고 있다. 동시에 코스피 인버스 펀드의 차익실현이 이루어지고 있다.",
+    "stocks": [
+      {
+        "code": "005380",
+        "name": "현대자동차",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "009150",
+        "name": "삼성전기",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ac89090256",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "IPO 한파 뚫을까…'AI·제약·전력' 공모주 4곳 출격 대기",
+    "link": "https://www.hankyung.com/article/202612040224i",
+    "time": "08:30",
+    "summary": "IPO 시장의 한파 속에서 AI, 제약, 전력 관련 기업들이 공모주 출격을 준비하고 있다. 총 4곳의 기업이 대기 중인 상황으로, 이들이 부진한 공모주 시장을 돌파할 수 있을지 주목된다.",
+    "stocks": []
+  },
+  {
+    "id": "cec696561e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 7",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+    "time": "08:03",
+    "summary": "중동의 계속된 긴장으로 인한 공급 차질 우려로 유가가 2일 연속 하락 후 상승했습니다. 중동 정세 악화가 원유 시장에 미치는 영향이 주요 초점입니다.",
+    "stocks": []
+  },
+  {
+    "id": "165e6730fc",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stocks Drop With Nasdaq Futures, Bitcoin Steady: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+    "time": "07:12",
+    "summary": "아시아 주식시장이 2연속 하락세를 보였으며, 엔비디아의 스캔들로 인해 인공지능 관련 종목에 대한 약세가 지속되고 있다. 비트코인은 최근 급락 이후 안정세를 보이고 있다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia Corp.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "99c9164ddf",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+    "time": "10:31",
+    "summary": "대만 증시가 Nvidia의 칩 출하품 재검토 발표로 하락했다. Nvidia는 미국 법규 준수를 위해 대만에서의 일부 제품 출하를 재평가하고 있다. 대만 대표 지수인 Taiex가 5% 하락했다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "Y9999",
+        "name": "Taiex",
+        "market": "us",
+        "chg": -5.0
+      }
+    ]
+  },
+  {
+    "id": "bf29c94106",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+    "time": "08:00",
+    "summary": "말레이시아 링깃이 미국의 관세 위협, 반도체 규제 강화, 연방준비제도의 금리 인상 우려로 인해 1년 최저치를 넘어 추가 하락할 위험에 직면해 있다. 전문가들은 이러한 요인들이 시장 심리에 부정적 영향을 미칠 것으로 예측하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "097ac84d7b",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "India Closing Auction Reset Faces Market Test After Rocky Start",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+    "time": "10:00",
+    "summary": "인도의 주식시장 폐장 경매 제도 개편이 월요일부터 시행된다. 이는 거래 마지막 분에 발생하는 급격한 가격 변동을 억제하기 위한 개편안이며, 8월 초도 출시 후 시장의 반발을 받은 만큼 이번 시행이 시장의 신뢰도를 시험하게 될 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "d0c1237d33",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
+    "time": "09:40",
+    "summary": "옥스포드 이코노믹스의 루이즈 루 애널리스트는 연방준비제도(Fed)가 이번 주 기준금리를 25베이시스포인트 인상할 것으로 예상하고 있습니다. 점진적인 디스인플레이션 추세를 고려하면 50베이시스포인트의 큰 폭 인상은 가능성이 낮다고 주장하고 있습니다. 11월 미국 고용시장에서 예상 외 일자리 감소가 발생했음에도 실업률은 하락했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "dfb2560fb1",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+    "time": "08:32",
+    "summary": "금값이 4일째 상승했으며, 투자자들은 연말 연방준비제도의 최종 회의를 앞두고 금리 인상 가능성을 평가하고 있습니다. 연준의 금리 인상 의사가 금 가격의 주요 변동 요인이 되고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "eb75b9823d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+    "time": "04:53",
+    "summary": "채권 투자자들이 2023년 이후 가장 큰 의견 분열을 보이며 2027년 미국 금리 방향에 대해 불확실성을 드러내고 있습니다. 연준이 경제 위축 없이 인플레이션을 낮출 수 있을지에 대한 의문이 커지고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "eb1118b770",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+    "time": "07:46",
+    "summary": "Warburg Pincus가 Ingenia Communities Group에 대한 인수합병 입찰을 철회하기로 결정했다. 이에 따라 Ingenia 주가는 최대 13% 하락했으며, 회사의 미래에 대한 불확실성이 증가했다.",
+    "stocks": [
+      {
+        "code": "IGA",
+        "name": "Ingenia Communities Group",
+        "market": "us",
+        "chg": -13.0
+      }
+    ]
+  },
+  {
+    "id": "e8c52572e6",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
+    "time": "08:02",
+    "summary": "헤지펀드들이 1년 만에 처음으로 호주 달러에 대해 약세 입장으로 돌아섰다. 인공지능 거래 우려와 금리 인하 기대가 호주 달러의 하락을 심화시킬 것으로 예상된다.",
+    "stocks": []
+  }
+]
