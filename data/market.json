@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:09+09:00",
+  "updatedAt": "2026-12-08T16:18+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -3132,7 +3132,7 @@
       "price": 822.32,
       "prevClose": null,
       "chg": 0,
-      "currency": "KRW",
+      "currency": null,
       "fundamentals": {},
       "chart": {
         "daily": [
@@ -4506,9 +4506,9 @@
     "HANGSENG": {
       "name": "항셍",
       "market": "INDEX",
-      "price": 22579.83,
+      "price": 22584.53,
       "prevClose": 22351.86,
-      "chg": 1.02,
+      "chg": 1.04,
       "currency": "HKD",
       "fundamentals": {},
       "chart": {
@@ -4631,7 +4631,7 @@
           },
           {
             "date": "2026-12-08",
-            "close": 22579.83
+            "close": 22584.53
           }
         ],
         "weekly": [
@@ -4737,7 +4737,7 @@
           },
           {
             "date": "2026-12-08",
-            "close": 22579.83
+            "close": 22584.53
           }
         ],
         "monthly": [
@@ -4835,7 +4835,7 @@
           },
           {
             "date": "2026-12-08",
-            "close": 22579.83
+            "close": 22584.53
           }
         ]
       }
@@ -4843,9 +4843,9 @@
     "SHANGHAI": {
       "name": "상하이종합",
       "market": "INDEX",
-      "price": 3639.86,
+      "price": 3641.727,
       "prevClose": 3600.62,
-      "chg": 1.09,
+      "chg": 1.14,
       "currency": "CNY",
       "fundamentals": {},
       "chart": {
@@ -4968,7 +4968,7 @@
           },
           {
             "date": "2026-12-08",
-            "close": 3639.86
+            "close": 3641.73
           }
         ],
         "weekly": [
@@ -5074,7 +5074,7 @@
           },
           {
             "date": "2026-12-08",
-            "close": 3639.86
+            "close": 3641.73
           }
         ],
         "monthly": [
@@ -5172,7 +5172,7 @@
           },
           {
             "date": "2026-12-08",
-            "close": 3639.86
+            "close": 3641.73
           }
         ]
       }
