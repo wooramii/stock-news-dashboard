@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:10+09:00",
+  "updatedAt": "2026-12-08T15:56+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -570,11 +570,6 @@
     {
       "code": "357880",
       "name": "SKAI",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "473000",
-      "name": "SK증권제12호스팩",
       "market": "KOSDAQ"
     },
     {
@@ -6100,11 +6095,6 @@
     {
       "code": "049520",
       "name": "유아이엘",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "474490",
-      "name": "유안타제16호스팩",
       "market": "KOSDAQ"
     },
     {

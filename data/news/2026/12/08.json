@@ -1,0 +1,222 @@
+[
+  {
+    "id": "9ff5fd798b",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미",
+    "link": "https://www.hankyung.com/article/202612086843i",
+    "time": "15:21",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "7dec6b0244",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"만스피는커녕 8000도 못 간다니\"…내년 코스피 전망에 '술렁'",
+    "link": "https://www.hankyung.com/article/2026120867436",
+    "time": "14:53",
+    "summary": "내년 코스피 지수 전망이 8,000대에 그칠 것으로 예상되면서 시장에 우려가 커지고 있습니다. 만스피(만2000포인트) 달성은 커녕 8,000포인트도 도달하기 어렵다는 분석이 나오고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "e455963df5",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오후시황] 기관 순매수에 코스피 5300선 탈환...코스닥은 로봇·SW株 질주",
+    "link": "https://www.hankyung.com/article/202612086669i",
+    "time": "14:43",
+    "summary": "기관의 순매수에 힘입어 코스피가 5300선을 탈환했다. 코스닥은 로봇과 소프트웨어 관련 주식들이 주도적으로 상승하며 강세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "272ab27935",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"반도체 고점\" vs \"지금 담아라\"…운명의 9일이 온다",
+    "link": "https://www.hankyung.com/article/202612086671i",
+    "time": "14:23",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "c24f94a4fb",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
+    "link": "https://www.hankyung.com/article/2026120863436",
+    "time": "11:43",
+    "summary": "코스피가 2%대 하락률을 극복하고 상승 전환했으며, 코스닥도 오름세를 보이고 있다. 국내 주식시장이 낙폭을 회복하면서 긍정적인 흐름을 이어가고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "a0682b9b72",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
+    "link": "https://www.hankyung.com/article/202612086202i",
+    "time": "11:43",
+    "summary": "서학 초고수 투자자들이 반도체 칩 가격의 상승과 하락에 모두 베팅하며 양방향 투자 전략을 펼치고 있습니다. 마이크론과 엔비디아 등 주요 반도체 기업에 대한 지속적인 매수세가 이어지고 있습니다.",
+    "stocks": [
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "4d3b62fd6c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오전시황] 코스피, 낙폭 축소해 5200선 회복…지주·철강·금융株 강세",
+    "link": "https://www.hankyung.com/article/202612086272i",
+    "time": "11:37",
+    "summary": "코스피가 낙폭을 축소하며 5200선을 회복했다. 지주, 철강, 금융주가 강세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "f6603aab80",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"내 주식 모처럼 빨간불인데\"…증권가 경고 나선 까닭 [종목+]",
+    "link": "https://www.hankyung.com/article/2026120862956",
+    "time": "11:22",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "2563b4935a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "탄소배출권도 쪼개 투자…한투 \"토큰증권 모든 유형 출시할 것\"",
+    "link": "https://www.hankyung.com/article/202612085705i",
+    "time": "09:56",
+    "summary": "한국투자증권이 탄소배출권을 토큰화하여 소액 투자자도 접근할 수 있도록 쪼개 투자 상품을 출시한다. 회사는 토큰증권의 모든 유형을 출시할 계획이며, 블록체인 기술을 활용한 새로운 투자 방식을 확대하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "2af8896aa6",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체",
+    "link": "https://www.hankyung.com/article/2026120858426",
+    "time": "09:54",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "57c4507b60",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/australia-bond-yields-signal-growing-bets-2027-rba-rate-cuts",
+    "time": "15:05",
+    "summary": "호주의 단기 채권 수익률이 16개월 만에 중앙은행 기준금리 대비 최저치로 하락했다. 이는 경기 둔화에 대응하기 위해 2027년에 금리 인하를 단행할 것이라는 시장의 기대감이 증가하고 있음을 나타낸다.",
+    "stocks": []
+  },
+  {
+    "id": "9baff2961c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+    "time": "07:06",
+    "summary": "AI 업종의 우려가 완화되면서 나스닥 선물이 상승했습니다. 엔비디아의 급락으로 촉발된 2일간의 하락장 이후 주가가 반등했습니다. 유가와 비트코인은 하락했습니다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia Corp",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "33bbdcdb18",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nvidia Lawyer's Testimony Raises More Questions",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/the-asia-trade-12-8-2026-video",
+    "time": "14:57",
+    "summary": "블룸버그의 'Asia Trade' 프로그램이 아시아 거래일 시작 시 필요한 정보를 제공한다. 시드니와 싱가포르에서 생중계되며 주요 뉴스메이커와 업계 리더들의 통찰력과 분석을 통해 글로벌 시장에 영향을 미치는 주요 뉴스를 다룬다.",
+    "stocks": []
+  },
+  {
+    "id": "8e7336635c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 8",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+    "time": "08:03",
+    "summary": "유가가 3일 연속 하락세를 유지했습니다. 페르시아만에서의 견고한 원유 수출이 유조선 공격 증가를 상쇄하면서 유가 하락을 견인했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "0c220b0e99",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "RBA Holds Cash Rate at 18-Year High of 4.85%",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/rba-holds-cash-rate-at-18-year-high-of-4-85-video",
+    "time": "14:04",
+    "summary": "호주 중앙은행(RBA)이 기준금리를 18년 최고치인 4.85%로 동결하며 금리 인상 일시 중단을 결정했습니다. 이는 경제에 미친 영향을 평가하고 완고한 인플레이션을 억제하기 위한 조치입니다. 미국, 캐나다, 뉴질랜드 등 주요 선진국 중앙은행들이 금리 인상을 추진할 것으로 예상되면서 호주는 고립될 것으로 보입니다.",
+    "stocks": []
+  },
+  {
+    "id": "f1fe092c34",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Australia's Economy Weakens as RBA Battles Inflation",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-economy-weakens-as-rba-battles-inflation-video",
+    "time": "14:02",
+    "summary": "호주 중앙은행이 11월 핵심 인플레이션 급증과 경제 약세 사이에서 정책 딜레마에 직면해 있다. 실업률이 5년 최고치를 기록했고 가계 지출이 거의 정체되면서 경기 침체 우려가 커지고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "8361621f2b",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Japan 30-Year Bond Sale Draws Firm Demand as Markets Stabilize",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
+    "time": "12:41",
+    "summary": "일본의 30년물 국채 경매에서 정부 채무 증가에 대한 우려에도 불구하고 견실한 수요를 기록했다. 시장이 안정화되면서 투자자들의 관심이 이어지고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "0dbf5ba805",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
+    "time": "12:38",
+    "summary": "11월 중국의 동(구리) 수입량이 거의 2년 만에 최고 수준에 도달했습니다. 국내 공급 부족으로 인한 지역 가격 급등이 거래자들에게 수익 창출 기회를 제공했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "3865b5ab35",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+    "time": "11:52",
+    "summary": "중국의 11월 원유 수입량이 5000만 톤을 넘어 전쟁 이전 수준을 회복했습니다. 정유사들의 비축 재개와 중동 외 지역에서의 수입 증가가 주요 원인입니다.",
+    "stocks": []
+  },
+  {
+    "id": "02df366cd4",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
+    "time": "11:31",
+    "summary": "인도 주식시장의 랠리가 소매 투자자들의 레버리지 베팅 열풍을 불러일으키고 있다. 마진 거래 대출이 사상 최대 규모인 1조 5900억 루피(171억 달러)에 도달했다. 이는 소매 투자자들의 차입 거래 증가로 인한 시장 위험도 증가를 시사한다.",
+    "stocks": []
+  }
+]
