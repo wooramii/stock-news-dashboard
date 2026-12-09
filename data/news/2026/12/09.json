@@ -1,0 +1,258 @@
+[
+  {
+    "id": "5bcf128b10",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오전시황]코스피 낙폭 줄여 5290선…현대모비스 10% 급등·코스닥 상승 전환",
+    "link": "https://www.hankyung.com/article/202612098949i",
+    "time": "11:44",
+    "summary": "코스피는 낙폭을 줄여 5290선에서 거래되고 있으며, 현대모비스가 10% 급등했다. 코스닥은 상승으로 전환했다.",
+    "stocks": [
+      {
+        "code": "012330",
+        "name": "현대모비스",
+        "market": "kr",
+        "chg": 10.0
+      }
+    ]
+  },
+  {
+    "id": "cb8723acc5",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "서학 초고수, 반도체 팔고 美 초단기 국채 상품 대거 사들여",
+    "link": "https://www.hankyung.com/article/202612098734i",
+    "time": "11:15",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "f096a1a090",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"우리 기술 필요 없다고?\"…장중 30% 가까이 폭락한 바이오주 [종목+]",
+    "link": "https://www.hankyung.com/article/2026120986116",
+    "time": "10:25",
+    "summary": "바이오 기업의 기술이 필요 없다는 소식에 관련 종목이 장중 30% 가까이 급락했다. 구체적인 종목명과 사건의 세부 내용은 기사 원문이 제공되지 않아 파악할 수 없다.",
+    "stocks": []
+  },
+  {
+    "id": "4d52822343",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "한국투자증권, MMW형 CMA 출시 2주 만에 잔고 1000억 돌파",
+    "link": "https://www.hankyung.com/article/2026120986006",
+    "time": "10:10",
+    "summary": "한국투자증권이 출시한 MMW형 CMA 상품이 2주 만에 잔고 1000억 원을 돌파했습니다. 이는 새로운 CMA 상품에 대한 고객들의 긍정적인 반응을 보여줍니다.",
+    "stocks": []
+  },
+  {
+    "id": "3245f1d20b",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "박홍근 장관 \"국민배당·K보너스 검토 안해\"",
+    "link": "https://www.hankyung.com/article/202612098437i",
+    "time": "09:44",
+    "summary": "박홍근 장관이 국민배당과 K보너스 정책에 대해 검토하지 않겠다는 입장을 밝혔다. 현 정부의 재정정책 방향을 명확히 한 것으로 보인다.",
+    "stocks": []
+  },
+  {
+    "id": "474099bd1d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장시황] 엔비디아 닷새째 하락에 반도체 약세…코스피 1%대 하락",
+    "link": "https://www.hankyung.com/article/202612098343i",
+    "time": "09:33",
+    "summary": "엔비디아가 5일 연속 하락하면서 반도체 업종 전반이 약세를 보이고 있다. 이로 인해 코스피 지수가 1%대 하락률을 기록했다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "dbeba3b092",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "사진 보자마자 \"와!\" 탄성…확 달라진 싼타페에 주가도 들썩",
+    "link": "https://www.hankyung.com/article/2026120983536",
+    "time": "09:31",
+    "summary": "현대자동차의 신형 싼타페가 공개되며 소비자들로부터 긍정적인 반응을 얻고 있습니다. 디자인 개선으로 인해 현대자동차의 주가도 상승세를 보이고 있습니다.",
+    "stocks": [
+      {
+        "code": "005380",
+        "name": "현대자동차",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "e91f4d1b8b",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 미 반도체 삭풍에 하락 출발…5200선 등락",
+    "link": "https://www.hankyung.com/article/2026120982486",
+    "time": "09:11",
+    "summary": "코스피가 미국 반도체 약세의 영향으로 하락세로 출발했다. 현재 5200선 근처에서 등락하고 있는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "21773f4d85",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'운명의 18시간' 온다…엔비디아·Fed·CPI에 쏠린 눈 [빈난새의 빈틈없이 마켓]",
+    "link": "https://www.hankyung.com/article/202612098081i",
+    "time": "08:40",
+    "summary": "엔비디아, 미국 중앙은행(Fed), 그리고 소비자물가지수(CPI) 발표가 임박한 가운데 시장의 초점이 집중되고 있다. 향후 18시간이 시장의 중대한 분기점이 될 것으로 예상되고 있다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "855634ae6e",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
+    "link": "https://www.hankyung.com/article/2026120980516",
+    "time": "08:08",
+    "summary": "삼성전자가 미국의 모덱서스를 19조 원대에 인수하기로 결정했다. 이 뉴스로 삼성전자 주가는 프리마켓에서 하락 출발했다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "9e7103cf64",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 9",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+    "time": "08:05",
+    "summary": "유가가 4거래일 만에 처음으로 상승한 후 안정세를 보이고 있습니다. 중동의 탱커 공격 증가로 에너지 수출 차질 우려가 커지고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "226260a7d2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nasdaq Futures Fall on AI Worries, Treasuries Gain: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+    "time": "07:08",
+    "summary": "Nvidia의 분기 재무제표 제출 마감과 연방준비제도의 금리 결정으로 인한 불확실성이 증대되면서, 투자자들이 인공지능 관련 종목에 대해 신중한 태도를 보이고 있다. Nasdaq 선물과 아시아 주식이 하락세를 보이고 있으며, 국채는 상승하고 있다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia Corp.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "f93b0b73b9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/aussie-kiwi-dollar-has-peaked-on-rate-split-strategists-say",
+    "time": "13:39",
+    "summary": "호주 달러화가 뉴질랜드 달러화 대비 최고점을 도달했을 가능성이 있다고 전략가들이 분석했다. 뉴질랜드 중앙은행의 강경한 금리 정책과 호주 중앙은행의 완화적 입장의 대조가 주요 원인이다.",
+    "stocks": []
+  },
+  {
+    "id": "5d47d12e32",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+    "time": "12:43",
+    "summary": "AI 주식 거래 위험에 대한 우려로 안전자산 수요가 증가하면서 미국 국채가 상승했습니다. 연방준비제도의 금리 결정을 앞두고 트레이더들이 시장을 주시하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "015016613c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Philippine Builder Vista Land Risks First Bond Payment Miss",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+    "time": "09:48",
+    "summary": "필리핀의 주요 부동산 개발업체인 Vista Land가 채권 상환금을 놓칠 위험에 처해 있다. 필리핀의 약세 부동산 시장으로 인한 재정 압박이 가중되고 있는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "5a79bd8f87",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
+    "time": "12:27",
+    "summary": "인도네시아가 MSCI의 강등 경고 이후 첫 IPO를 성공시켰다. PT Bumi Atsiri Prima는 상장 첫날 25% 급등하며 희귀한 성공적 데뷔를 기록했다.",
+    "stocks": [
+      {
+        "code": "MSCI",
+        "name": "MSCI Inc.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "dfd0114c69",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Garretty Sees Fed Cautious on 2027 Interest Rate Outlook",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-09/garretty-sees-fed-cautious-on-2027-interest-rate-outlook-video",
+    "time": "11:54",
+    "summary": "Robertson Stephens의 최고경제학자 Jeanette Garretty는 연준의 2027년 금리 인상 전망이 과도할 수 있다고 지적했습니다. 그녀는 강한 경제 상황과 불확실한 인플레이션 추세를 고려할 때 연준이 신중한 접근 방식을 선호하면서 25베이시스포인트의 인상을 진행할 것으로 예상합니다.",
+    "stocks": []
+  },
+  {
+    "id": "0c86542fe9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting",
+    "time": "11:35",
+    "summary": "구리 가격이 연방준비제도의 금리 결정과 내년 통화정책 방향을 주목하며 상승했다. 투자자들은 Fed의 정책 결정이 상품 수요에 미칠 영향을 평가하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "86995be507",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-09/india-share-placements-top-10-billion-amid-corporate-fundraising-rush",
+    "time": "11:33",
+    "summary": "인도의 기업들이 기관투자자에게 주식을 판매하는 방식으로 올해 100억 달러를 초과하는 자금을 조달했습니다. 이는 2025년 누적액을 이미 넘어선 수치로, 기업 자금 조달 붐을 반영하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "2ab1945ab6",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Luxury Villa Operator NOTA Shares Tumble 23% on Tokyo Debut",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
+    "time": "09:18",
+    "summary": "럭셔리 빌라 운영사인 NOTA Inc.가 도쿄 증시에 상장했으나 주가가 23% 하락했다. 회사와 투자자들은 IPO를 통해 약 250억 엔(1억 5600만 달러)을 모금했다.",
+    "stocks": [
+      {
+        "code": "NOTA",
+        "name": "NOTA Inc.",
+        "market": "us",
+        "chg": -23.0
+      }
+    ]
+  }
+]
