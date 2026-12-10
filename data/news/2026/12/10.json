@@ -1,0 +1,262 @@
+[
+  {
+    "id": "33d482147c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
+    "link": "https://www.hankyung.com/article/2026121027301",
+    "time": "17:43",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "66e4500c69",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
+    "link": "https://www.hankyung.com/article/2026121027131",
+    "time": "17:41",
+    "summary": "미국의 빅스텝(금리 대폭 인상) 우려가 완화되고 엔비디아의 악재가 일단락되면서 코스피가 상승했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "81591b6f7d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[P전송금지]대주주보다 소액주주에 더 주는 차등배당 기업 늘었다",
+    "link": "https://www.hankyung.com/article/2026121026431",
+    "time": "17:27",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "6e4f1d0d93",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업",
+    "link": "https://www.hankyung.com/article/2026121026461",
+    "time": "17:24",
+    "summary": "주가 누르기 방지법이 시행되면서 배당을 확대하는 기업들이 실질적인 수혜를 받을 것으로 예상된다. 이는 기업의 현금 환원 정책이 주가 부양이 아닌 배당 확대로 이루어질 경우 규제 대상에서 벗어날 수 있기 때문이다.",
+    "stocks": []
+  },
+  {
+    "id": "b2cce7d08c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "대주주 12만원 받을 때 일반주주는 91만원… 소액주주 우대하는 차등배당 기업들",
+    "link": "https://www.hankyung.com/article/202612101920i",
+    "time": "16:32",
+    "summary": "일부 기업들이 소액주주를 우대하는 차등배당 정책을 시행하고 있으며, 대주주와 일반주주 간의 배당금 격차가 큰 것으로 나타났다. 이는 소액주주 보호와 주주 간 형평성 문제를 둘러싼 논의를 촉발하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "42c2cf0479",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "어도비, 매출 전망치 예상 하회·AI 경쟁 심화에 주가 급락",
+    "link": "https://www.hankyung.com/article/202612102372i",
+    "time": "16:32",
+    "summary": "어도비가 매출 전망치를 예상보다 낮게 제시하면서 주가가 급락했다. AI 시장 경쟁 심화로 인한 불확실성이 투자자들의 우려를 사고 있다.",
+    "stocks": [
+      {
+        "code": "ADBE",
+        "name": "어도비",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "80ba66d301",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美 AI 광통신 ETF 경쟁 가열…신한운용, 마벨·루멘텀에 50% 투자",
+    "link": "https://www.hankyung.com/article/202612102271i",
+    "time": "16:19",
+    "summary": "미국 AI 광통신 ETF 시장의 경쟁이 가열되고 있으며, 신한운용이 마벨과 루멘텀에 50% 비중으로 투자하는 ETF를 출시했다. 이는 AI 데이터센터 수요 증가에 따른 광통신 기술 관련 기업들에 대한 투자 관심이 높아지고 있음을 보여준다.",
+    "stocks": [
+      {
+        "code": "MRVL",
+        "name": "마벨",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "LUMN",
+        "name": "루멘텀",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "058abdad4c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마감시황] “최악은 피했다”…한고비 넘긴 FOMC·엔비디아 분기 보고서에 코스피 상승",
+    "link": "https://www.hankyung.com/article/202612101926i",
+    "time": "16:12",
+    "summary": "FOMC 회의와 엔비디아 분기 보고서 발표로 시장이 최악의 상황을 피했다는 긍정적 평가가 나왔다. 코스피는 이러한 호재에 힘입어 상승장을 기록했다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "620aa9cbb7",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "MS 주가 반년 만에 최대 낙폭…'알짜' 클라우드에 EU 규제",
+    "link": "https://www.hankyung.com/article/202612102312i",
+    "time": "15:56",
+    "summary": "마이크로소프트(MS)의 주가가 6개월 만에 최대 낙폭을 기록했다. 유럽연합(EU)의 클라우드 서비스에 대한 규제가 강화되면서 MS의 수익성 높은 클라우드 사업이 영향을 받을 수 있다는 우려가 반영된 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "MSFT",
+        "name": "Microsoft",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "e23fcaf16d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'주가 누르기 방지법' 믿고 지주사 샀는데…수혜주는 딴 데 있었다",
+    "link": "https://www.hankyung.com/article/202612102165i",
+    "time": "15:49",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "f1c957c73c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+    "time": "18:00",
+    "summary": "Bloomberg Economics가 인플레이션 추적을 위한 새로운 방법론인 'Bloomberg Price Project'를 개발했다. 이 프로젝트는 기존의 인플레이션 측정 방식을 혁신하여 더 정확하고 실시간으로 가격 변화를 추적할 수 있는 시스템을 제시한다.",
+    "stocks": []
+  },
+  {
+    "id": "9c188e8baf",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Odd Lots: How Bloomberg Economics Tracks Inflation (Podcast)",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-10/odd-lots-how-bloomberg-economics-tracks-inflation-podcast",
+    "time": "18:00",
+    "summary": "블룸버그 이코노믹스가 새로운 물가 추적 지수인 블룸버그 가격 프로젝트(BPP)를 출시했다. USDA 조사, 차량 거래, 임대 목록, 소프트웨어 하드웨어 구매 등 대체 데이터를 활용하여 경제의 물가 추세를 상세하게 분석한다.",
+    "stocks": []
+  },
+  {
+    "id": "e7c1ff96f6",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Pharmacist Who Started On $3 a Month Is Billionaire With IPO",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/pharmacist-who-started-on-3-a-month-is-now-billionaire-in-india",
+    "time": "10:36",
+    "summary": "뭄바이의 계약 의약품 제조업체에서 월급 250루피(약 2.7달러)로 경력을 시작한 메훌 마드수단 샤는 40년에 걸쳐 성공을 거두었다. 그는 IPO를 통해 억만장자 반열에 올랐다.",
+    "stocks": []
+  },
+  {
+    "id": "627df74400",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+    "time": "17:06",
+    "summary": "Nscale이 Anthropic을 지원할 데이터센터 프로젝트 건설을 일시 중단하면서 인공지능 전망에 대한 우려가 재개되었다. 이에 따라 Nasdaq 100 선물이 하락했다.",
+    "stocks": [
+      {
+        "code": "NDX",
+        "name": "Nasdaq 100 Futures",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "90d7d0b23d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Wealth Effect Propping Up US Consumer, Says Capital Economics' McKeown",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-10/wealth-effect-propping-up-us-consumer-jennifer-mckeown-video",
+    "time": "17:38",
+    "summary": "캐피털 이코노믹스의 수석 글로벌 이코노미스트 제니퍼 맥키언은 미 연방준비제도의 금리 인상 결정 이후 미국 소비자의 상당한 자산 효과가 약화된 고용 및 주택 시장 여건에도 불구하고 소비 지출을 지탱하고 있다고 분석했다. 그녀는 블룸버그와의 인터뷰를 통해 미국 경제 전망에 대해 의견을 제시했다.",
+    "stocks": []
+  },
+  {
+    "id": "bfb0deb8c7",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+    "time": "08:05",
+    "summary": "미국 주식선물이 하락했으며, 인공지능 데이터센터 프로젝트의 중단으로 AI 자금 조달의 어려움이 대두되었다. 기술주가 낙폭을 주도했다.",
+    "stocks": []
+  },
+  {
+    "id": "f6bdbab9f9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
+    "link": "https://www.bloomberg.com/sessions/2026-12-11/live-q-amp-a-how-was-asia-s-first-week-trading-us-stocks-overnight",
+    "time": "17:33",
+    "summary": "월스트리트의 미국 주식 야간 거래 시간 확대가 아시아 투자자들의 투자 행동, 유동성, 현지 거래소와의 경쟁을 어떻게 변화시키고 있는지에 대해 블룸버그 기자들이 실시간으로 답변하는 Q&A 세션이다. 2026년 12월 11일 홍콩 시간 오후 3시에 개최될 예정이다.",
+    "stocks": []
+  },
+  {
+    "id": "e26e8dcc33",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nvidia Faces China Curbs, Goldman Sees 30% Upside for China Stocks",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-10/insight-with-haslinda-amin-12-10-2026-video",
+    "time": "17:15",
+    "summary": "엔비디아가 중국 규제에 직면하고 있는 가운데, 골드만삭스는 중국 주식에 30% 상승 여력이 있다고 전망했다. 블룸버그의 심층 인터뷰 프로그램에서 비즈니스, 금융, 정치, 문화 분야의 주요 인물들의 의견을 다루고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "8451d96ca0",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
+    "time": "17:00",
+    "summary": "유가 하락과 인도 주식시장으로의 기록적 외국인 자금 유입에 힘입어 인도 루피화가 상승했다. 애널리스트들은 이러한 랠리 이후 루피의 단기 전망을 상향 조정하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "d3682bbd39",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "UK Homebuilders’ Woes Deepen as Housing Market Struggles",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/uk-homebuilders-woes-deepen-as-housing-market-struggles",
+    "time": "16:55",
+    "summary": "영국 주택건설사들의 경영 악화가 심화되고 있으며 주택시장이 어려움을 겪고 있다. Frasers Group, Serco, Watches of Switzerland 등의 기업 뉴스도 함께 보도되었다.",
+    "stocks": [
+      {
+        "code": "FRAS",
+        "name": "Frasers Group",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "SRP",
+        "name": "Serco",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "WATCHES",
+        "name": "Watches of Switzerland",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
