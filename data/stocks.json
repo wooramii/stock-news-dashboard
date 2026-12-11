@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:06+09:00",
+  "updatedAt": "2026-12-11T19:41+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -2270,11 +2270,6 @@
     {
       "code": "014100",
       "name": "메디앙스",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "054180",
-      "name": "메디콕스",
       "market": "KOSDAQ"
     },
     {
@@ -5193,6 +5188,11 @@
       "market": "KOSDAQ"
     },
     {
+      "code": "0091L0",
+      "name": "엔키화이트햇",
+      "market": "KOSDAQ"
+    },
+    {
       "code": "069410",
       "name": "엔텔스",
       "market": "KOSDAQ"
@@ -5825,6 +5825,11 @@
     {
       "code": "104830",
       "name": "원익머트리얼즈",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "263700",
+      "name": "원익에이치앤엑스",
       "market": "KOSDAQ"
     },
     {
@@ -6898,6 +6903,11 @@
       "market": "KOSDAQ"
     },
     {
+      "code": "054180",
+      "name": "중앙오션",
+      "market": "KOSDAQ"
+    },
+    {
       "code": "051980",
       "name": "중앙첨단소재",
       "market": "KOSDAQ"
@@ -7210,11 +7220,6 @@
     {
       "code": "079190",
       "name": "케스피온",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "263700",
-      "name": "케어랩스",
       "market": "KOSDAQ"
     },
     {
