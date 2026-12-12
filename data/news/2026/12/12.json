@@ -1,0 +1,282 @@
+[
+  {
+    "id": "e7ccb6e5e9",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
+    "link": "https://www.hankyung.com/article/202612125758i",
+    "time": "12:57",
+    "summary": "다음 주는 트럼프 대통령과 시진핑 주석의 만남이 주목되며, 오라클과 마이크론 등 주요 기업들의 실적발표가 예정되어 있다. 글로벌 정치 및 기업 실적이 시장에 중요한 변수로 작용할 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "ORCL",
+        "name": "오라클",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "91eae6ab16",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "국내 ETF 1200개 육박하는데…퇴직연금 장기투자 상품은 여전히 부족",
+    "link": "https://www.hankyung.com/article/202612113772i",
+    "time": "08:00",
+    "summary": "국내 ETF 상품이 1200개에 육박하면서 선택지가 늘어났지만, 퇴직연금을 위한 장기투자 상품은 여전히 부족한 상황이다. 퇴직연금 시장의 다양한 투자 수요를 충족하기 위해 맞춤형 상품 확대가 필요하다.",
+    "stocks": []
+  },
+  {
+    "id": "90ae8e65c0",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
+    "link": "https://www.hankyung.com/article/2026121255377",
+    "time": "07:53",
+    "summary": "뉴욕증시에서 기술주에 대한 반발 매수가 나타나며 혼조세를 보였다. 나스닥은 1.1% 상승으로 마감했다.",
+    "stocks": [
+      {
+        "code": "CCMP",
+        "name": "NASDAQ Composite",
+        "market": "us",
+        "chg": 1.1
+      }
+    ]
+  },
+  {
+    "id": "975346a037",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"원전주 충분히 떨어졌다\"…투자전략 다시 짜보니",
+    "link": "https://www.hankyung.com/article/202612114710i",
+    "time": "07:00",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "385914b5a4",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "한국 수도권 경제집중 OECD 1위…지방 낙후에 GDP 8% 삭제",
+    "link": "https://www.hankyung.com/article/202612114928i",
+    "time": "07:00",
+    "summary": "한국의 수도권 경제집중도가 OECD 국가 중 1위를 기록했으며, 지방 낙후로 인해 국내총생산(GDP)의 약 8%가 손실되고 있는 것으로 나타났다. 이는 지역경제 불균형이 국가 경제에 미치는 부정적 영향이 상당함을 시사한다.",
+    "stocks": []
+  },
+  {
+    "id": "bff9327ab5",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
+    "link": "https://www.hankyung.com/article/202612125429i",
+    "time": "00:03",
+    "summary": "웰스파고는 S&P500이 7400선을 돌파할 때까지 매도세가 지속될 것으로 예상했다. 현재 미국 주식시장의 약세 추세가 계속될 가능성을 제시하고 있다.",
+    "stocks": [
+      {
+        "code": "^GSPC",
+        "name": "S&P 500",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "dd0294750b",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+    "link": "https://www.mk.co.kr/news/stock/12232543",
+    "time": "10:29",
+    "summary": "미국 증시의 야간거래 첫 주에 반도체 및 레버리지 ETF를 중심으로 약 53조원대의 거래가 이루어졌다. SOXL, 엔비디아, SOXS, 마이크론 순으로 거래대금이 많았으며, 이들이 전체 야간거래의 0.6~1.0%를 차지했다.",
+    "stocks": [
+      {
+        "code": "SOXL",
+        "name": "Direxion Daily Semiconductor Bull 3X Shares",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "SOXS",
+        "name": "Direxion Daily Semiconductor Bear 3X Shares",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "a99f4e8b63",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+    "link": "https://www.mk.co.kr/news/stock/12232534",
+    "time": "10:04",
+    "summary": "지난 10년간 헬스케어와 반도체 업종이 우세를 보인 반면 금융주는 부진했다. 연말연초 증시 회복 가능성이 제기되면서 순환매와 산타랠리 현상에 대한 추격 매수 경계가 필요하다.",
+    "stocks": []
+  },
+  {
+    "id": "e640318021",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+    "link": "https://www.mk.co.kr/news/stock/12232450",
+    "time": "06:12",
+    "summary": "올해 상반기 1만 포인트 돌파를 목표로 했던 코스피가 AI 투자 불안과 미국 긴축 우려로 목표치를 계속 하향 조정하고 있다. 증권사들이 내년 코스피 전망을 4000포인트 대로 대폭 낮추면서 변동성 장세가 이어질 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "1c09247603",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+    "time": "16:40",
+    "summary": "중국이 펜타닐 전구물질 불법 거래와 관련된 4건의 사건에서 26명의 용의자를 체포했다고 신화통신이 보도했다. 체포된 용의자 중에는 펜타닐 전구물질을 광고한 2개 회사도 포함되어 있다. 이는 시진핑 주석의 미국 방문을 앞두고 진행된 단속으로 보인다.",
+    "stocks": []
+  },
+  {
+    "id": "3351987e2b",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+    "time": "18:00",
+    "summary": "유럽 주식이 AI 변동성에 대한 헤지 역할을 하며 올해 아웃퍼폼했으나, BlackRock과 Pictet 등 주요 자산운용사는 2027년에도 같은 성과가 반복되기 어려울 것으로 전망하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "b6874bbe6d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+    "time": "09:12",
+    "summary": "빅로(Big Law)가 사상 최고의 수익성을 기록하고 있음에도 불구하고 Yale 교수 John Morley는 파트너십 구조에 내재된 악순환 역학이 법률회사 붕괴의 원인이라고 주장한다. 민주당이 물가 인상률을 중심으로 의회에서 승리했지만, Steven Rattner는 이 문제들이 유권자들이 생각하는 것보다 더 깊고 오래되고 해결하기 어렵다고 경고한다.",
+    "stocks": []
+  },
+  {
+    "id": "a49094a033",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
+    "time": "07:24",
+    "summary": "샤넬의 리나 네어 CEO는 분기별 실적이 아닌 장기 비전에 중점을 두고 있다고 밝혔다. 샤넬은 지난 10년간 매출을 193억 달러로 두 배 증가시키며 장인정신, 창의적 인재, 부티크에 투자하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "92461203c6",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Inside Nike’s Basketball Strategy With Karie Conner",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
+    "time": "07:12",
+    "summary": "Nike의 글로벌 농구 사업 담당 VP 겸 GM인 Karie Conner이 Bloomberg와의 인터뷰에서 회사의 농구 전략, 중국 시장 현황, 그리고 경쟁 우위 유지 방안에 대해 논의했다. 나이키는 농구 종목에서의 전략적 위치를 강화하고 주요 시장에서의 경쟁력을 유지하기 위한 다양한 계획을 추진 중이다.",
+    "stocks": [
+      {
+        "code": "NKE",
+        "name": "Nike",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6dedd78674",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
+    "time": "06:25",
+    "summary": "Netflix가 약 40억 달러 규모의 월드컵 방송 중계권 거래를 체결한 것으로 보도되면서 주가가 상승했다. 이 거래는 Netflix의 스포츠 콘텐츠 확대 전략의 일환으로 평가된다.",
+    "stocks": [
+      {
+        "code": "NFLX",
+        "name": "Netflix",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ccce030a89",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
+    "time": "06:16",
+    "summary": "클로디아 삼 뉴센추리 어드바이저스 최고경제학자는 연방준비제도의 금리 인상 결정을 지지하면서도 인플레이션 퇴치가 아직 끝나지 않았다고 주장했습니다. 그녀는 인플레이션이 계속 높게 유지된다면 연준이 추가 금리 인상을 준비해야 한다고 강조했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "6759f4ec0f",
+    "market": "us",
+    "source": "CNBC",
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "time": "04:52",
+    "summary": "미국 연방준비제도의 굴스비(Goolsbee) 의장은 인플레이션이 악화되고 있다고 우려를 표했으며, 월러(Waller) 의장은 추가 금리 인상을 주장하고 있다. 굴스비는 서비스 부문 인플레이션과 인공지능 인프라 구축과 관련된 항목들을 특히 우려 사항으로 지적했다.",
+    "stocks": []
+  },
+  {
+    "id": "11ba9fdf11",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
+    "link": "https://www.nasdaq.com/articles/shopify-stock-just-rallied-more-20-under-3-weeks-history-says-what-its-other-fast-rallies",
+    "time": "19:03",
+    "summary": "Shopify 주식이 11월 20일 종가 이후 11거래일 동안 약 22% 상승했다. 뉴스는 역사적 사례를 통해 이러한 빠른 랠리 이후의 주가 움직임을 분석하고 있다.",
+    "stocks": [
+      {
+        "code": "SHOP",
+        "name": "Shopify",
+        "market": "us",
+        "chg": 22.0
+      }
+    ]
+  },
+  {
+    "id": "ee6a4d518e",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year.",
+    "link": "https://www.nasdaq.com/articles/cathie-wood-goes-bargain-hunting-3-ai-stocks-shes-buying-new-year",
+    "time": "18:30",
+    "summary": "캐시 우드는 혁신 기업에 투자하고 장기적으로 보유하는 전략을 선호한다. 연말을 앞두고 AI 관련 저평가 종목 3개를 매수하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "7bd7ad9960",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Is UiPath Stock a Buy for 2027?",
+    "link": "https://www.nasdaq.com/articles/uipath-stock-buy-2027",
+    "time": "18:28",
+    "summary": "UiPath 주가는 하락했으나 높은 수익률과 고객 유지율을 지속적으로 기록하고 있다. 2027년 투자 대상으로서의 가치를 평가하는 기사이다.",
+    "stocks": [
+      {
+        "code": "PATH",
+        "name": "UiPath",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
