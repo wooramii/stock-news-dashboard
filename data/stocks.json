@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:49+09:00",
+  "updatedAt": "2026-12-14T18:14+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -5755,6 +5755,11 @@
     {
       "code": "153490",
       "name": "우리이앤엘하루틴",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "0227D0",
+      "name": "우리투자제1호스팩",
       "market": "KOSDAQ"
     },
     {

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "ff135727e7",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "금리 오르는데 주가 빠지는 은행주…\"수익성 개선 지연\" VS \"주주환원율 8%, 저평가 과도\"",
+    "link": "https://www.hankyung.com/article/202612148994i",
+    "time": "16:34",
+    "summary": "금리 상승 환경에서 은행주가 하락하고 있으며, 순이익 개선이 지연되고 있다는 평가와 주주환원율 8%의 저평가 논쟁이 대립하고 있다. 금리 인상이 은행의 순이익 개선으로 이어지지 못하면서 은행주의 약세가 계속될 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "ccdc75555a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "국제유가 급락세에…한전 주가 6.79% 상승",
+    "link": "https://www.hankyung.com/article/202612148895i",
+    "time": "16:16",
+    "summary": "국제유가가 급락하면서 한국전력공사(한전) 주가가 6.79% 상승했다. 유가 하락은 전기료 인상 압력 완화로 이어져 한전의 수익성 개선 전망을 높이고 있다.",
+    "stocks": [
+      {
+        "code": "015760",
+        "name": "한국전력공사",
+        "market": "kr",
+        "chg": 6.79
+      }
+    ]
+  },
+  {
+    "id": "1dc84fd647",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"코스피 V자 반등 어렵다\"…의외의 복병 알고보니",
+    "link": "https://www.hankyung.com/article/202612148887i",
+    "time": "16:09",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "54a9d88820",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[포토] 코스피 5130선 안착…코스닥 3.71% 급등",
+    "link": "https://www.hankyung.com/article/202612148932i",
+    "time": "16:06",
+    "summary": "코스피가 5130선에 안착하며 안정적인 흐름을 보였다. 코스닥은 3.71% 급등하며 강세를 나타냈다.",
+    "stocks": []
+  },
+  {
+    "id": "a7a8b74a79",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마감시황] 외인 '팔자'에도 코스피 1.32% 상승…코스닥 3.71%↑",
+    "link": "https://www.hankyung.com/article/202612148802i",
+    "time": "16:02",
+    "summary": "외인의 순매도에도 불구하고 코스피가 1.32% 상승하며 강세를 보였다. 코스닥은 더욱 큰 낙폭 없이 3.71% 상승하며 긍정적인 마감을 기록했다.",
+    "stocks": []
+  },
+  {
+    "id": "22e560c69b",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "주가누르기방지법 통과···저PBR 상장사 오너들이 당장 점검해야 할 4가지",
+    "link": "https://www.hankyung.com/article/202612114370i",
+    "time": "15:51",
+    "summary": "주가누르기방지법이 통과되어 저PBR 상장사 오너들이 대응 방안을 마련해야 한다. 오너들은 주가관련 4가지 사항을 긴급점검할 필요가 있다.",
+    "stocks": []
+  },
+  {
+    "id": "c2e50d41f0",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 1%대 올라 5100선 회복…외국인은 7거래일째 팔았다",
+    "link": "https://www.hankyung.com/article/2026121488546",
+    "time": "15:48",
+    "summary": "코스피가 1%대 상승하며 5100선을 회복했다. 외국인은 7거래일째 순매도를 이어가고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "bab6ba292d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "매출 400억 식자재 유통업체 매물로",
+    "link": "https://www.hankyung.com/article/2026121478681",
+    "time": "15:27",
+    "summary": "매출 400억 규모의 식자재 유통업체가 매물로 나왔다. 구체적인 기업명과 세부 정보는 제공되지 않았다.",
+    "stocks": []
+  },
+  {
+    "id": "be4c5375c0",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "서학 초고수, 반도체 지수 상승에 베팅…마이크론·엔비디아 샀다",
+    "link": "https://www.hankyung.com/article/202612148362i",
+    "time": "14:27",
+    "summary": "서학 초고수 투자자가 반도체 지수 상승에 베팅하여 마이크론과 엔비디아 주식을 매수했다. 반도체 섹터의 강세를 예상하고 주요 기업들에 투자 포지션을 취한 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "08245e1367",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "토큰 값 상승, 반도체주 반등 이끌까…\"마이크론 실적이 첫 가늠자\"",
+    "link": "https://www.hankyung.com/article/202612148445i",
+    "time": "14:13",
+    "summary": "토큰 값 상승으로 반도체주가 반등할 가능성이 제시되고 있으며, 마이크론의 실적이 반도체 산업의 향후 방향을 가늠하는 중요한 지표로 주목받고 있다.",
+    "stocks": [
+      {
+        "code": "MU",
+        "name": "마이크론",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "00f6c5e415",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Odd Lots: Lina Khan on the Right Way to Regulate AI (Podcast)",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-14/odd-lots-lina-khan-on-the-right-way-to-regulate-ai-podcast",
+    "time": "18:00",
+    "summary": "FTC 의장 리나 칸이 AI 규제에 대한 견해를 논의한 팟캐스트 에피소드이다. 2023년 이후 ChatGPT 등 AI 기술의 급속한 발전으로 경제 환경이 크게 변화했으며, 현재 뉴욕시 경제개발공사 의장으로서의 그녀의 활동이 소개된다.",
+    "stocks": []
+  },
+  {
+    "id": "394865eb3f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Nissan CEO Debuts Revamped Skyline as Automaker Seeks Turnaround",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/nissan-ceo-bets-on-revamped-skyline-to-drive-turnaround-video",
+    "time": "17:52",
+    "summary": "닛산이 CEO 이반 에스피노사의 가속화된 제조 전략 하에서 개발한 새로운 스카이라인 스포츠 세단을 공개했다. 개발 기간을 기존 50개월에서 26개월로 단축한 이 모델은 닛산이 수십 년 만의 최악의 재정 위기에서 벗어나기 위한 턴어라운드 전략의 일환이다.",
+    "stocks": [
+      {
+        "code": "NSANY",
+        "name": "Nissan Motor",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "e0ccde5a59",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stocks on Lookout for Capitulation Event: Market Analysis",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/stocks-on-lookout-for-capitulation-event-3-minutes-mliv-video",
+    "time": "17:48",
+    "summary": "블룸버그의 주요 거래 개장 분석에서 애널리스트와 투자자들이 주식시장의 주요 테마를 분석하고 있습니다. 현재 시장은 자본의 항복 신호(Capitulation Event)를 주시하고 있는 상황입니다.",
+    "stocks": []
+  },
+  {
+    "id": "4dbd3bf52d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 14",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
+    "time": "08:02",
+    "summary": "유가가 금요일 4개월 최저치에서 반등했습니다. 공급 과잉 우려가 호르무즈 해협 공격 우려를 압도하면서 유가는 소폭 상승했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "075a2e1c82",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stock Rebound Gains Steam at Start of Busy Week: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+    "time": "07:06",
+    "summary": "주식시장이 활발한 한 주의 시작을 긍정적으로 출발하고 있으며, 하락했던 종목들에 대한 매수세가 이어지면서 반등세를 확대하고 있다. 투자자들은 추가 상승을 기대하며 저평가 종목들에 베팅하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "4d5ac6de76",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Markets Expect ECB Hike Thursday as Europe's Inflation Climbs",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/markets-expect-ecb-hike-as-europe-s-inflation-climbs-video",
+    "time": "17:35",
+    "summary": "유럽중앙은행(ECB)이 목요일 금리 인상을 거의 확실히 단행할 것으로 예상된다. 다만 3월 회의에서 유럽의 상승하는 인플레이션을 억제하기 위한 추가 조치를 취할지는 여전히 불확실한 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "f908a89f2e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "India Court Rejects Volkswagen Plea in $1.2 Billion Tax Case",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
+    "time": "16:23",
+    "summary": "폭스바겐의 인도 현지 법인이 약 110억 루피(12억 달러) 규모의 세금 징수 요구에 대한 소송에서 패소했다. 인도 법원의 판결로 폭스바겐의 인도 사업 부활 계획이 복잡해질 것으로 예상된다.",
+    "stocks": [
+      {
+        "code": "VOW3",
+        "name": "Volkswagen",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "679072a52f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Saffron: New UAE Index to Help Capital Inflows",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/saffron-new-uae-index-to-help-capital-inflows-video",
+    "time": "17:18",
+    "summary": "UAE가 FTSE Russell과 함께 새로운 주식시장 지수를 출범했으며, 이는 투자자들에게 UAE 자본시장의 통합 벤치마크를 제공할 목표로 개발되었다. 이 지수는 기존의 양개 거래소 벤치마크와 함께 운영될 예정이다.",
+    "stocks": []
+  },
+  {
+    "id": "2068aa0c75",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Energy Aspects Says Oil Market 'Precariously Balanced'",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
+    "time": "17:13",
+    "summary": "Energy Aspects의 창립자 Amrita Sen은 현재 석유 시장이 과잉공급 상태가 아니라 균형이 불안정한 상태라고 주장했다. 그녀는 블룸버그 텔레비전에 출연해 석유 시장의 미묘한 균형 상태를 강조했다.",
+    "stocks": []
+  },
+  {
+    "id": "0f2b95e013",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Five Questions With Skyroot CEO Pawan Chandana",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/five-questions-with-skyroot-ceo-pawan-chandana-video",
+    "time": "17:10",
+    "summary": "인도 최초의 민간 우주 기업 스카이루트의 CEO 파완 쿠마르 찬다나가 로켓 발사 성공 후 나렌드라 모디 총리와 나눈 대화를 소개하는 인터뷰 기사이다. 블룸버그가 뭄바이에서 개최한 구독자 행사에서 메나카 도시가 진행한 '5가지 질문' 세션이다.",
+    "stocks": []
+  }
+]
