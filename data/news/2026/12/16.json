@@ -1,0 +1,258 @@
+[
+  {
+    "id": "fd3a3bb735",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Nasdaq 100 Movers: MSTR, HONIV",
+    "link": "https://www.nasdaq.com/articles/nasdaq-100-movers-mstr-honiv-0",
+    "time": "00:21",
+    "summary": "나스닥 100 지수에서 Honeywell International이 장초반 거래에서 7.5% 상승으로 최고 상승종목을 기록했습니다. 올해 들어 Honeywell International은 42.2%의 상승률을 보이고 있습니다.",
+    "stocks": [
+      {
+        "code": "HON",
+        "name": "Honeywell International",
+        "market": "us",
+        "chg": 7.5
+      }
+    ]
+  },
+  {
+    "id": "516aa574ff",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+    "link": "https://www.nasdaq.com/articles/amazon-alphabet-and-meta-platforms-spent-163-billion-ai-capex-1-quarter-depreciation-bill",
+    "time": "00:20",
+    "summary": "Amazon, Alphabet, Meta가 1분기에 AI 자본지출로 1,630억 달러를 투자했으나, 감가상각비가 수익보다 빠르게 증가하고 있다. 세 거대 기술기업 모두 감가상각이 이미 수익 성장률을 초과하는 상황에 직면하고 있다.",
+    "stocks": [
+      {
+        "code": "AMZN",
+        "name": "Amazon",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "GOOGL",
+        "name": "Alphabet",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "META",
+        "name": "Meta Platforms",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "741892d5a9",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "S&P 500 Movers: RDDT, ORCL",
+    "link": "https://www.nasdaq.com/articles/sp-500-movers-rddt-orcl",
+    "time": "00:16",
+    "summary": "미국 S&P 500 지수에서 오라클이 장중 8.3% 상승하며 최고 상승종목으로 올랐다. 반면 레딧은 최악의 하락종목으로 나타났으며, 오라클은 연초 대비 45.2%의 손실을 기록하고 있다.",
+    "stocks": [
+      {
+        "code": "ORCL",
+        "name": "Oracle",
+        "market": "us",
+        "chg": 8.3
+      },
+      {
+        "code": "RDDT",
+        "name": "Reddit",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "e84bc8fd28",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Kestra Medical (KMTS) Q2 2027 Earnings Call Transcript",
+    "link": "https://www.nasdaq.com/articles/kestra-medical-kmts-q2-2027-earnings-call-transcript",
+    "time": "00:15",
+    "summary": "Kestra Medical(KMTS)의 2027년 2분기 실적 콜 기록에 대한 뉴스입니다. 제공된 텍스트에 구체적인 실적 수치나 시장 반응 정보가 부족합니다.",
+    "stocks": [
+      {
+        "code": "KMTS",
+        "name": "Kestra Medical",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "1645917d6d",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript",
+    "link": "https://www.nasdaq.com/articles/oracle-orcl-q2-2027-earnings-call-transcript",
+    "time": "00:15",
+    "summary": "Oracle의 2027년 2분기 실적 발표 관련 기사입니다. 뉴스 본문이 불완전하여 구체적인 실적 내용을 확인할 수 없습니다.",
+    "stocks": [
+      {
+        "code": "ORCL",
+        "name": "Oracle",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "e5749d9fb2",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Ex-Div Reminder for T. Rowe Price Group (TROW)",
+    "link": "https://www.nasdaq.com/articles/ex-div-reminder-t-rowe-price-group-trow",
+    "time": "00:15",
+    "summary": "T. Rowe Price Group(TROW)이 2026년 12월 16일 배당금 지급 기준일을 맞이한다. 분기 배당금은 주당 1.30달러이며, 최근 주가 95.06달러 대비 배당 수익률을 제공한다.",
+    "stocks": [
+      {
+        "code": "TROW",
+        "name": "T. Rowe Price Group Inc",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "177e07f08d",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Reminder - Angel Oak Financial Strategies Income Term Trust C (FINS) Goes Ex-Dividend Soon",
+    "link": "https://www.nasdaq.com/articles/reminder-angel-oak-financial-strategies-income-term-trust-c-fins-goes-ex-dividend-soon",
+    "time": "00:15",
+    "summary": "Angel Oak Financial Strategies Income Term Trust C(FINS)가 12월 17일 배당락일을 맞이하며 월간 배당금 $0.115를 지급한다. 최근 주가 $11.34 기준으로 배당수익률을 제공하는 소식이다.",
+    "stocks": [
+      {
+        "code": "FINS",
+        "name": "Angel Oak Financial Strategies Income Term Trust C",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "18f08a7cf8",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Ex-Div Reminder for Clough Global Opportunities Fund (GLO)",
+    "link": "https://www.nasdaq.com/articles/ex-div-reminder-clough-global-opportunities-fund-glo",
+    "time": "00:15",
+    "summary": "Clough Global Opportunities Fund(GLO)가 2026년 12월 17일 배당락일을 맞이하며, 월간 배당금 $0.0537을 지급한다. 최근 주가 $5.07 기준으로 배당수익률을 계산할 수 있다.",
+    "stocks": [
+      {
+        "code": "GLO",
+        "name": "Clough Global Opportunities Fund",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "dbb7cb15b3",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Reminder - Pearl Diver Credit Company (PDCC) Goes Ex-Dividend Soon",
+    "link": "https://www.nasdaq.com/articles/reminder-pearl-diver-credit-company-pdcc-goes-ex-dividend-soon",
+    "time": "00:15",
+    "summary": "Pearl Diver Credit Company Inc(PDCC)가 12월 17일 배당 기준일을 맞이한다. 월배당금 $0.13을 12월 31일에 지급할 예정이며, 최근 주가 $6.85 기준으로 배당수익률을 제공한다.",
+    "stocks": [
+      {
+        "code": "PDCC",
+        "name": "Pearl Diver Credit Company Inc",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "3de091e361",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Cash Dividend On The Way From Telephone & Data Systems (TDS)",
+    "link": "https://www.nasdaq.com/articles/cash-dividend-way-telephone-data-systems-tds",
+    "time": "00:14",
+    "summary": "Telephone & Data Systems Inc(TDS)가 12월 16일에 배당락일을 맞이하며 주당 0.04달러의 분기 배당금을 12월 31일에 지급할 예정이다. 최근 주가 32.87달러 기준으로 배당수익률을 제공한다.",
+    "stocks": [
+      {
+        "code": "TDS",
+        "name": "Telephone & Data Systems Inc",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7d5cb69325",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "FS KKR Capital About To Put More Money In Your Pocket (FSK)",
+    "link": "https://www.nasdaq.com/articles/fs-kkr-capital-about-put-more-money-your-pocket-fsk",
+    "time": "00:14",
+    "summary": "FS KKR Capital Corp(FSK)이 12월 16일 배당락일을 맞이하여 주당 0.44달러의 분기 배당금을 지급할 예정이다. 최근 주가 10.97달러 기준으로 배당수익률을 제공할 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "FSK",
+        "name": "FS KKR Capital Corp",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "c92c989a6d",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Mercury General About To Put More Money In Your Pocket (MCY)",
+    "link": "https://www.nasdaq.com/articles/mercury-general-about-put-more-money-your-pocket-mcy",
+    "time": "00:14",
+    "summary": "머큐리 제너럴(MCY)이 2026년 12월 17일 배당락일을 맞아 주당 $0.3175의 분기 배당금을 지급한다. 최근 주가 $74.14 기준으로 배당수익률을 제공할 예정이다.",
+    "stocks": [
+      {
+        "code": "MCY",
+        "name": "Mercury General Corp.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "39a06ba93f",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Cash Dividend On The Way From Horace Mann Educators (HMN)",
+    "link": "https://www.nasdaq.com/articles/cash-dividend-way-horace-mann-educators-hmn",
+    "time": "00:14",
+    "summary": "Horace Mann Educators Corp(HMN)이 2026년 12월 16일 배당락일을 맞이하여 주당 $0.36의 분기 배당금을 지급할 예정이다. 최근 주가 $46.03 기준으로 배당 수익률을 계산할 수 있다.",
+    "stocks": [
+      {
+        "code": "HMN",
+        "name": "Horace Mann Educators Corp.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "af8c4acc43",
+    "market": "us",
+    "source": "Nasdaq",
+    "title": "Ex-Div Reminder for Academy Sports & Outdoors (ASO)",
+    "link": "https://www.nasdaq.com/articles/ex-div-reminder-academy-sports-outdoors-aso",
+    "time": "00:14",
+    "summary": "Academy Sports & Outdoors Inc(ASO)가 2026년 12월 17일 배당락일을 앞두고 있으며, 주당 $0.15의 분기 배당금을 2027년 1월 14일에 지급할 예정이다. 현재 주가 $58.63 기준으로 배당수익률을 제공한다.",
+    "stocks": [
+      {
+        "code": "ASO",
+        "name": "Academy Sports & Outdoors Inc",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
