@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:14+09:00",
+  "updatedAt": "2026-12-16T00:29+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -3158,9 +3158,9 @@
     "SP500": {
       "name": "S&P 500",
       "market": "INDEX",
-      "price": 6977.79,
+      "price": 6967.73,
       "prevClose": 6984.58,
-      "chg": -0.1,
+      "chg": -0.24,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -3283,7 +3283,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 6977.79
+            "close": 6967.73
           }
         ],
         "weekly": [
@@ -3389,7 +3389,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 6977.79
+            "close": 6967.73
           }
         ],
         "monthly": [
@@ -3487,7 +3487,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 6977.79
+            "close": 6967.73
           }
         ]
       }
@@ -3495,9 +3495,9 @@
     "NASDAQ": {
       "name": "나스닥",
       "market": "INDEX",
-      "price": 23403.479,
+      "price": 23365.662,
       "prevClose": 23308.75,
-      "chg": 0.41,
+      "chg": 0.24,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -3620,7 +3620,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 23403.48
+            "close": 23365.66
           }
         ],
         "weekly": [
@@ -3726,7 +3726,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 23403.48
+            "close": 23365.66
           }
         ],
         "monthly": [
@@ -3824,7 +3824,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 23403.48
+            "close": 23365.66
           }
         ]
       }
@@ -3832,9 +3832,9 @@
     "DOW": {
       "name": "다우",
       "market": "INDEX",
-      "price": 48219.88,
+      "price": 48174.5,
       "prevClose": 48499.55,
-      "chg": -0.58,
+      "chg": -0.67,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -3957,7 +3957,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48219.88
+            "close": 48174.5
           }
         ],
         "weekly": [
@@ -4063,7 +4063,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48219.88
+            "close": 48174.5
           }
         ],
         "monthly": [
@@ -4161,7 +4161,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48219.88
+            "close": 48174.5
           }
         ]
       }
@@ -7465,9 +7465,9 @@
     "AAPL": {
       "name": "Apple",
       "market": "NASDAQ",
-      "price": 330.37,
+      "price": 329.38,
       "prevClose": 332.67,
-      "chg": -0.69,
+      "chg": -0.99,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -7603,7 +7603,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 330.37
+            "close": 329.38
           }
         ],
         "weekly": [
@@ -7709,7 +7709,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 330.37
+            "close": 329.38
           }
         ],
         "monthly": [
@@ -7807,7 +7807,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 330.37
+            "close": 329.38
           }
         ]
       }
@@ -7815,9 +7815,9 @@
     "NVDA": {
       "name": "NVIDIA",
       "market": "NASDAQ",
-      "price": 122.325,
+      "price": 121.15,
       "prevClose": 123.62,
-      "chg": -1.05,
+      "chg": -2.0,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -7953,7 +7953,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.32
+            "close": 121.15
           }
         ],
         "weekly": [
@@ -8059,7 +8059,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.32
+            "close": 121.15
           }
         ],
         "monthly": [
@@ -8157,7 +8157,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.32
+            "close": 121.15
           }
         ]
       }
@@ -8165,9 +8165,9 @@
     "MSFT": {
       "name": "Microsoft",
       "market": "NASDAQ",
-      "price": 431.465,
+      "price": 430.76,
       "prevClose": 428.19,
-      "chg": 0.76,
+      "chg": 0.6,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -8303,7 +8303,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 431.46
+            "close": 430.76
           }
         ],
         "weekly": [
@@ -8409,7 +8409,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 431.46
+            "close": 430.76
           }
         ],
         "monthly": [
@@ -8507,7 +8507,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 431.46
+            "close": 430.76
           }
         ]
       }
@@ -8515,9 +8515,9 @@
     "META": {
       "name": "Meta",
       "market": "NASDAQ",
-      "price": 668.64,
+      "price": 668.31,
       "prevClose": 659.14,
-      "chg": 1.44,
+      "chg": 1.39,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -8653,7 +8653,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 668.64
+            "close": 668.31
           }
         ],
         "weekly": [
@@ -8759,7 +8759,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 668.64
+            "close": 668.31
           }
         ],
         "monthly": [
@@ -8857,7 +8857,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 668.64
+            "close": 668.31
           }
         ]
       }
@@ -8865,9 +8865,9 @@
     "GOOGL": {
       "name": "Alphabet",
       "market": "NASDAQ",
-      "price": 267.215,
+      "price": 266.6,
       "prevClose": 266.59,
-      "chg": 0.23,
+      "chg": 0.0,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -9003,7 +9003,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 267.21
+            "close": 266.6
           }
         ],
         "weekly": [
@@ -9109,7 +9109,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 267.21
+            "close": 266.6
           }
         ],
         "monthly": [
@@ -9207,7 +9207,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 267.21
+            "close": 266.6
           }
         ]
       }
@@ -9215,9 +9215,9 @@
     "AMZN": {
       "name": "Amazon",
       "market": "NASDAQ",
-      "price": 254.625,
+      "price": 255.36,
       "prevClose": 253.28,
-      "chg": 0.53,
+      "chg": 0.82,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -9353,7 +9353,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 254.62
+            "close": 255.36
           }
         ],
         "weekly": [
@@ -9459,7 +9459,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 254.62
+            "close": 255.36
           }
         ],
         "monthly": [
@@ -9557,7 +9557,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 254.62
+            "close": 255.36
           }
         ]
       }
@@ -9565,9 +9565,9 @@
     "TSLA": {
       "name": "Tesla",
       "market": "NASDAQ",
-      "price": 374.66,
+      "price": 371.03,
       "prevClose": 362.57,
-      "chg": 3.33,
+      "chg": 2.33,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -9703,7 +9703,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 374.66
+            "close": 371.03
           }
         ],
         "weekly": [
@@ -9809,7 +9809,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 374.66
+            "close": 371.03
           }
         ],
         "monthly": [
@@ -9907,7 +9907,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 374.66
+            "close": 371.03
           }
         ]
       }
@@ -9915,9 +9915,9 @@
     "SKHY": {
       "name": "SK하이닉스 ADR",
       "market": "NASDAQ",
-      "price": 122.25,
+      "price": 121.85,
       "prevClose": 124.14,
-      "chg": -1.52,
+      "chg": -1.84,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -10053,7 +10053,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.25
+            "close": 121.85
           }
         ],
         "weekly": [
@@ -10151,7 +10151,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.25
+            "close": 121.85
           }
         ],
         "monthly": [
@@ -10177,7 +10177,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.25
+            "close": 121.85
           }
         ]
       }
@@ -12972,9 +12972,9 @@
     "DLTR": {
       "name": "미국판 다이소",
       "market": "US",
-      "price": 145.38,
+      "price": 145.24,
       "prevClose": 145.93,
-      "chg": -0.38,
+      "chg": -0.47,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -13110,7 +13110,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 145.38
+            "close": 145.24
           }
         ],
         "weekly": [
@@ -13216,7 +13216,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 145.38
+            "close": 145.24
           }
         ],
         "monthly": [
@@ -13314,7 +13314,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 145.38
+            "close": 145.24
           }
         ]
       }
@@ -14022,9 +14022,9 @@
     "MO": {
       "name": "Altria Group Inc.",
       "market": "US",
-      "price": 75.735,
+      "price": 75.6,
       "prevClose": 75.9,
-      "chg": -0.22,
+      "chg": -0.4,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -14147,7 +14147,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 75.74
+            "close": 75.6
           }
         ],
         "weekly": [
@@ -14253,7 +14253,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 75.74
+            "close": 75.6
           }
         ],
         "monthly": [
@@ -14351,7 +14351,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 75.74
+            "close": 75.6
           }
         ]
       }
@@ -16109,9 +16109,9 @@
     "RUN": {
       "name": "Brooks Running",
       "market": "US",
-      "price": 7.12,
+      "price": 7.095,
       "prevClose": 7.09,
-      "chg": 0.42,
+      "chg": 0.07,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -16247,7 +16247,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 7.12
+            "close": 7.09
           }
         ],
         "weekly": [
@@ -16353,7 +16353,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 7.12
+            "close": 7.09
           }
         ],
         "monthly": [
@@ -16451,7 +16451,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 7.12
+            "close": 7.09
           }
         ]
       }
@@ -18209,9 +18209,9 @@
     "PBR": {
       "name": "Petrobras",
       "market": "US",
-      "price": 15.31,
+      "price": 15.315,
       "prevClose": 15.42,
-      "chg": -0.71,
+      "chg": -0.68,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -18574,9 +18574,9 @@
     "MU": {
       "name": "마이크론",
       "market": "US",
-      "price": 763.54,
+      "price": 762.69,
       "prevClose": 739.65,
-      "chg": 3.23,
+      "chg": 3.11,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -18712,7 +18712,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 763.54
+            "close": 762.69
           }
         ],
         "weekly": [
@@ -18818,7 +18818,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 763.54
+            "close": 762.69
           }
         ],
         "monthly": [
@@ -18916,7 +18916,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 763.54
+            "close": 762.69
           }
         ]
       }
@@ -19274,9 +19274,9 @@
     "L": {
       "name": "Loblaw Companies",
       "market": "US",
-      "price": 103.245,
+      "price": 103.005,
       "prevClose": 103.43,
-      "chg": -0.18,
+      "chg": -0.41,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -19399,7 +19399,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 103.25
+            "close": 103.0
           }
         ],
         "weekly": [
@@ -19505,7 +19505,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 103.25
+            "close": 103.0
           }
         ],
         "monthly": [
@@ -19603,7 +19603,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 103.25
+            "close": 103.0
           }
         ]
       }
@@ -19611,9 +19611,9 @@
     "FCNCA": {
       "name": "First Citizens BancShares Inc.",
       "market": "US",
-      "price": 1900.255,
+      "price": 1903.22,
       "prevClose": 1923.49,
-      "chg": -1.21,
+      "chg": -1.05,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -19749,7 +19749,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1900.26
+            "close": 1903.22
           }
         ],
         "weekly": [
@@ -19855,7 +19855,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1900.26
+            "close": 1903.22
           }
         ],
         "monthly": [
@@ -19953,7 +19953,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1900.26
+            "close": 1903.22
           }
         ]
       }
@@ -19961,9 +19961,9 @@
     "ACN": {
       "name": "Accenture",
       "market": "US",
-      "price": 227.59,
+      "price": 227.96,
       "prevClose": 233.94,
-      "chg": -2.71,
+      "chg": -2.56,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -20086,7 +20086,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 227.59
+            "close": 227.96
           }
         ],
         "weekly": [
@@ -20192,7 +20192,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 227.59
+            "close": 227.96
           }
         ],
         "monthly": [
@@ -20290,7 +20290,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 227.59
+            "close": 227.96
           }
         ]
       }
@@ -20298,9 +20298,9 @@
     "INTU": {
       "name": "Intuit",
       "market": "US",
-      "price": 271.12,
+      "price": 272.325,
       "prevClose": 276.06,
-      "chg": -1.79,
+      "chg": -1.35,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -20436,7 +20436,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 271.12
+            "close": 272.33
           }
         ],
         "weekly": [
@@ -20542,7 +20542,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 271.12
+            "close": 272.33
           }
         ],
         "monthly": [
@@ -20640,7 +20640,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 271.12
+            "close": 272.33
           }
         ]
       }
@@ -21348,9 +21348,9 @@
     "GS": {
       "name": "Goldman Sachs Group Inc.",
       "market": "US",
-      "price": 773.095,
+      "price": 773.3,
       "prevClose": 778.32,
-      "chg": -0.67,
+      "chg": -0.64,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -21473,7 +21473,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 773.09
+            "close": 773.3
           }
         ],
         "weekly": [
@@ -21579,7 +21579,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 773.09
+            "close": 773.3
           }
         ],
         "monthly": [
@@ -21677,7 +21677,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 773.09
+            "close": 773.3
           }
         ]
       }
@@ -22399,9 +22399,9 @@
     "WMT": {
       "name": "Walmart",
       "market": "US",
-      "price": 122.35,
+      "price": 122.18,
       "prevClose": 122.6,
-      "chg": -0.2,
+      "chg": -0.34,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -22537,7 +22537,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.35
+            "close": 122.18
           }
         ],
         "weekly": [
@@ -22643,7 +22643,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.35
+            "close": 122.18
           }
         ],
         "monthly": [
@@ -22741,7 +22741,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 122.35
+            "close": 122.18
           }
         ]
       }
@@ -22749,9 +22749,9 @@
     "TGT": {
       "name": "Target",
       "market": "US",
-      "price": 162.14,
+      "price": 162.442,
       "prevClose": 162.87,
-      "chg": -0.45,
+      "chg": -0.26,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -22874,7 +22874,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 162.14
+            "close": 162.44
           }
         ],
         "weekly": [
@@ -22980,7 +22980,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 162.14
+            "close": 162.44
           }
         ],
         "monthly": [
@@ -23078,7 +23078,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 162.14
+            "close": 162.44
           }
         ]
       }
@@ -23086,9 +23086,9 @@
     "CMG": {
       "name": "Chipotle",
       "market": "US",
-      "price": 37.39,
+      "price": 37.445,
       "prevClose": 37.69,
-      "chg": -0.8,
+      "chg": -0.65,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -23211,7 +23211,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.39
+            "close": 37.44
           }
         ],
         "weekly": [
@@ -23317,7 +23317,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.39
+            "close": 37.44
           }
         ],
         "monthly": [
@@ -23415,7 +23415,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.39
+            "close": 37.44
           }
         ]
       }
@@ -23423,9 +23423,9 @@
     "LULU": {
       "name": "Lululemon",
       "market": "US",
-      "price": 91.379,
+      "price": 91.05,
       "prevClose": 93.58,
-      "chg": -2.35,
+      "chg": -2.7,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -23561,7 +23561,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.38
+            "close": 91.05
           }
         ],
         "weekly": [
@@ -23667,7 +23667,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.38
+            "close": 91.05
           }
         ],
         "monthly": [
@@ -23765,7 +23765,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.38
+            "close": 91.05
           }
         ]
       }
@@ -23773,9 +23773,9 @@
     "TGLS": {
       "name": "Tecnoglass",
       "market": "US",
-      "price": 53.82,
+      "price": 54.155,
       "prevClose": 54.77,
-      "chg": -1.73,
+      "chg": -1.12,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -23898,7 +23898,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.82
+            "close": 54.15
           }
         ],
         "weekly": [
@@ -24004,7 +24004,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.82
+            "close": 54.15
           }
         ],
         "monthly": [
@@ -24102,7 +24102,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.82
+            "close": 54.15
           }
         ]
       }
@@ -24110,9 +24110,9 @@
     "PEP": {
       "name": "PepsiCo",
       "market": "US",
-      "price": 138.47,
+      "price": 137.875,
       "prevClose": 138.81,
-      "chg": -0.24,
+      "chg": -0.67,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -24248,7 +24248,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 138.47
+            "close": 137.88
           }
         ],
         "weekly": [
@@ -24354,7 +24354,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 138.47
+            "close": 137.88
           }
         ],
         "monthly": [
@@ -24452,7 +24452,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 138.47
+            "close": 137.88
           }
         ]
       }
@@ -24460,9 +24460,9 @@
     "PLTR": {
       "name": "Palantir Technologies",
       "market": "US",
-      "price": 177.835,
+      "price": 178.8,
       "prevClose": 175.89,
-      "chg": 1.11,
+      "chg": 1.65,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -24598,7 +24598,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 177.84
+            "close": 178.8
           }
         ],
         "weekly": [
@@ -24704,7 +24704,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 177.84
+            "close": 178.8
           }
         ],
         "monthly": [
@@ -24802,7 +24802,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 177.84
+            "close": 178.8
           }
         ]
       }
@@ -25860,9 +25860,9 @@
     "WDS": {
       "name": "Woodside Energy",
       "market": "US",
-      "price": 20.28,
+      "price": 20.21,
       "prevClose": 20.44,
-      "chg": -0.78,
+      "chg": -1.13,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -25985,7 +25985,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 20.28
+            "close": 20.21
           }
         ],
         "weekly": [
@@ -26091,7 +26091,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 20.28
+            "close": 20.21
           }
         ],
         "monthly": [
@@ -26189,7 +26189,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 20.28
+            "close": 20.21
           }
         ]
       }
@@ -26197,9 +26197,9 @@
     "BHP": {
       "name": "BHP Group",
       "market": "US",
-      "price": 71.14,
+      "price": 71.08,
       "prevClose": 70.71,
-      "chg": 0.61,
+      "chg": 0.52,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -26322,7 +26322,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 71.14
+            "close": 71.08
           }
         ],
         "weekly": [
@@ -26428,7 +26428,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 71.14
+            "close": 71.08
           }
         ],
         "monthly": [
@@ -26526,7 +26526,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 71.14
+            "close": 71.08
           }
         ]
       }
@@ -28298,9 +28298,9 @@
     "ASML": {
       "name": "ASML Holding",
       "market": "US",
-      "price": 1285.11,
+      "price": 1290.7,
       "prevClose": 1271.57,
-      "chg": 1.06,
+      "chg": 1.5,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -28436,7 +28436,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1285.11
+            "close": 1290.7
           }
         ],
         "weekly": [
@@ -28542,7 +28542,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1285.11
+            "close": 1290.7
           }
         ],
         "monthly": [
@@ -28640,7 +28640,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1285.11
+            "close": 1290.7
           }
         ]
       }
@@ -28648,9 +28648,9 @@
     "AMD": {
       "name": "AMD",
       "market": "US",
-      "price": 406.835,
+      "price": 409.8,
       "prevClose": 408.5,
-      "chg": -0.41,
+      "chg": 0.32,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -28786,7 +28786,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 406.84
+            "close": 409.8
           }
         ],
         "weekly": [
@@ -28892,7 +28892,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 406.84
+            "close": 409.8
           }
         ],
         "monthly": [
@@ -28990,7 +28990,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 406.84
+            "close": 409.8
           }
         ]
       }
@@ -28998,9 +28998,9 @@
     "AVGO": {
       "name": "Broadcom",
       "market": "US",
-      "price": 352.305,
+      "price": 352.345,
       "prevClose": 348.12,
-      "chg": 1.2,
+      "chg": 1.21,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -29136,7 +29136,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 352.3
+            "close": 352.35
           }
         ],
         "weekly": [
@@ -29242,7 +29242,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 352.3
+            "close": 352.35
           }
         ],
         "monthly": [
@@ -29340,7 +29340,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 352.3
+            "close": 352.35
           }
         ]
       }
@@ -29348,9 +29348,9 @@
     "AXP": {
       "name": "American Express",
       "market": "US",
-      "price": 295.76,
+      "price": 295.0,
       "prevClose": 300.11,
-      "chg": -1.45,
+      "chg": -1.7,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -29473,7 +29473,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 295.76
+            "close": 295.0
           }
         ],
         "weekly": [
@@ -29579,7 +29579,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 295.76
+            "close": 295.0
           }
         ],
         "monthly": [
@@ -29677,7 +29677,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 295.76
+            "close": 295.0
           }
         ]
       }
@@ -29685,9 +29685,9 @@
     "SPGI": {
       "name": "S&P Global",
       "market": "US",
-      "price": 445.28,
+      "price": 445.49,
       "prevClose": 446.66,
-      "chg": -0.31,
+      "chg": -0.26,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -29810,7 +29810,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 445.28
+            "close": 445.49
           }
         ],
         "weekly": [
@@ -29916,7 +29916,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 445.28
+            "close": 445.49
           }
         ],
         "monthly": [
@@ -30014,7 +30014,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 445.28
+            "close": 445.49
           }
         ]
       }
@@ -30022,9 +30022,9 @@
     "ELAN": {
       "name": "Elanco Animal Health",
       "market": "US",
-      "price": 27.78,
+      "price": 27.66,
       "prevClose": 27.96,
-      "chg": -0.64,
+      "chg": -1.07,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -30147,7 +30147,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.78
+            "close": 27.66
           }
         ],
         "weekly": [
@@ -30253,7 +30253,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.78
+            "close": 27.66
           }
         ],
         "monthly": [
@@ -30351,7 +30351,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.78
+            "close": 27.66
           }
         ]
       }
@@ -30359,9 +30359,9 @@
     "FIGS": {
       "name": "FIGS, Inc.",
       "market": "US",
-      "price": 21.33,
+      "price": 21.29,
       "prevClose": 21.41,
-      "chg": -0.37,
+      "chg": -0.56,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -30484,7 +30484,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 21.33
+            "close": 21.29
           }
         ],
         "weekly": [
@@ -30590,7 +30590,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 21.33
+            "close": 21.29
           }
         ],
         "monthly": [
@@ -30688,7 +30688,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 21.33
+            "close": 21.29
           }
         ]
       }
@@ -30696,9 +30696,9 @@
     "ABNB": {
       "name": "Airbnb",
       "market": "US",
-      "price": 184.445,
+      "price": 183.46,
       "prevClose": 185.78,
-      "chg": -0.72,
+      "chg": -1.25,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -30834,7 +30834,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 184.45
+            "close": 183.46
           }
         ],
         "weekly": [
@@ -30940,7 +30940,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 184.45
+            "close": 183.46
           }
         ],
         "monthly": [
@@ -31038,7 +31038,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 184.45
+            "close": 183.46
           }
         ]
       }
@@ -31046,9 +31046,9 @@
     "ORCL": {
       "name": "Oracle",
       "market": "US",
-      "price": 107.83,
+      "price": 107.19,
       "prevClose": 98.6,
-      "chg": 9.36,
+      "chg": 8.71,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -31171,7 +31171,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 107.83
+            "close": 107.19
           }
         ],
         "weekly": [
@@ -31277,7 +31277,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 107.83
+            "close": 107.19
           }
         ],
         "monthly": [
@@ -31375,7 +31375,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 107.83
+            "close": 107.19
           }
         ]
       }
@@ -31733,9 +31733,9 @@
     "LIDR": {
       "name": "AEye",
       "market": "US",
-      "price": 0.6206,
+      "price": 0.611,
       "prevClose": 0.65,
-      "chg": -4.52,
+      "chg": -6.0,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -31871,7 +31871,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.62
+            "close": 0.61
           }
         ],
         "weekly": [
@@ -31977,7 +31977,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.62
+            "close": 0.61
           }
         ],
         "monthly": [
@@ -32075,7 +32075,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.62
+            "close": 0.61
           }
         ]
       }
@@ -32083,9 +32083,9 @@
     "OPHC": {
       "name": "옵티뭄뱅크 홀딩스",
       "market": "US",
-      "price": 7.55,
+      "price": 7.41,
       "prevClose": 7.42,
-      "chg": 1.75,
+      "chg": -0.13,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -32208,7 +32208,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 7.55
+            "close": 7.41
           }
         ],
         "weekly": [
@@ -32314,7 +32314,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 7.55
+            "close": 7.41
           }
         ],
         "monthly": [
@@ -32412,7 +32412,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 7.55
+            "close": 7.41
           }
         ]
       }
@@ -35220,9 +35220,9 @@
     "PG": {
       "name": "Procter & Gamble",
       "market": "US",
-      "price": 172.32,
+      "price": 172.25,
       "prevClose": 172.72,
-      "chg": -0.23,
+      "chg": -0.27,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -35345,7 +35345,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 172.32
+            "close": 172.25
           }
         ],
         "weekly": [
@@ -35451,7 +35451,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 172.32
+            "close": 172.25
           }
         ],
         "monthly": [
@@ -35549,7 +35549,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 172.32
+            "close": 172.25
           }
         ]
       }
@@ -35907,9 +35907,9 @@
     "SOXL": {
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
       "market": "US",
-      "price": 31.12,
+      "price": 31.351,
       "prevClose": 30.71,
-      "chg": 1.34,
+      "chg": 2.09,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -36032,7 +36032,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.12
+            "close": 31.35
           }
         ],
         "weekly": [
@@ -36138,7 +36138,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.12
+            "close": 31.35
           }
         ],
         "monthly": [
@@ -36236,7 +36236,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.12
+            "close": 31.35
           }
         ]
       }
@@ -36244,9 +36244,9 @@
     "LLY": {
       "name": "Eli Lilly",
       "market": "US",
-      "price": 1355.09,
+      "price": 1358.46,
       "prevClose": 1363.35,
-      "chg": -0.61,
+      "chg": -0.36,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -36369,7 +36369,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1355.09
+            "close": 1358.46
           }
         ],
         "weekly": [
@@ -36475,7 +36475,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1355.09
+            "close": 1358.46
           }
         ],
         "monthly": [
@@ -36573,7 +36573,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1355.09
+            "close": 1358.46
           }
         ]
       }
@@ -36581,9 +36581,9 @@
     "SHOP": {
       "name": "Shopify",
       "market": "US",
-      "price": 169.97,
+      "price": 171.255,
       "prevClose": 164.23,
-      "chg": 3.5,
+      "chg": 4.28,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -36719,7 +36719,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 169.97
+            "close": 171.26
           }
         ],
         "weekly": [
@@ -36825,7 +36825,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 169.97
+            "close": 171.26
           }
         ],
         "monthly": [
@@ -36923,7 +36923,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 169.97
+            "close": 171.26
           }
         ]
       }
@@ -36931,9 +36931,9 @@
     "SCHD": {
       "name": "Schwab U.S. Dividend Equity ETF",
       "market": "US",
-      "price": 33.44,
+      "price": 33.385,
       "prevClose": 33.63,
-      "chg": -0.56,
+      "chg": -0.73,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -37056,7 +37056,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 33.44
+            "close": 33.38
           }
         ],
         "weekly": [
@@ -37162,7 +37162,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 33.44
+            "close": 33.38
           }
         ],
         "monthly": [
@@ -37260,7 +37260,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 33.44
+            "close": 33.38
           }
         ]
       }
@@ -37268,9 +37268,9 @@
     "GDDY": {
       "name": "GoDaddy",
       "market": "US",
-      "price": 102.65,
+      "price": 102.24,
       "prevClose": 102.16,
-      "chg": 0.48,
+      "chg": 0.08,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -37393,7 +37393,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 102.65
+            "close": 102.24
           }
         ],
         "weekly": [
@@ -37499,7 +37499,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 102.65
+            "close": 102.24
           }
         ],
         "monthly": [
@@ -37597,7 +37597,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 102.65
+            "close": 102.24
           }
         ]
       }
@@ -37605,9 +37605,9 @@
     "JOBY": {
       "name": "Joby Aviation",
       "market": "US",
-      "price": 3.485,
+      "price": 3.51,
       "prevClose": 3.65,
-      "chg": -4.52,
+      "chg": -3.84,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -37730,7 +37730,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 3.48
+            "close": 3.51
           }
         ],
         "weekly": [
@@ -37836,7 +37836,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 3.48
+            "close": 3.51
           }
         ],
         "monthly": [
@@ -37934,7 +37934,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 3.48
+            "close": 3.51
           }
         ]
       }
@@ -37942,9 +37942,9 @@
     "IEMG": {
       "name": "iShares Core MSCI Emerging Markets ETF",
       "market": "US",
-      "price": 67.1,
+      "price": 67.14,
       "prevClose": 69.02,
-      "chg": -2.78,
+      "chg": -2.72,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -38067,7 +38067,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 67.1
+            "close": 67.14
           }
         ],
         "weekly": [
@@ -38173,7 +38173,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 67.1
+            "close": 67.14
           }
         ],
         "monthly": [
@@ -38271,7 +38271,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 67.1
+            "close": 67.14
           }
         ]
       }
@@ -38279,9 +38279,9 @@
     "EEM": {
       "name": "iShares MSCI Emerging Markets ETF",
       "market": "US",
-      "price": 55.03,
+      "price": 55.06,
       "prevClose": 56.46,
-      "chg": -2.53,
+      "chg": -2.48,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -38404,7 +38404,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 55.03
+            "close": 55.06
           }
         ],
         "weekly": [
@@ -38510,7 +38510,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 55.03
+            "close": 55.06
           }
         ],
         "monthly": [
@@ -38608,7 +38608,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 55.03
+            "close": 55.06
           }
         ]
       }
@@ -38616,9 +38616,9 @@
     "FDX": {
       "name": "FedEx",
       "market": "US",
-      "price": 294.244,
+      "price": 293.02,
       "prevClose": 294.15,
-      "chg": 0.03,
+      "chg": -0.38,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -38741,7 +38741,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 294.24
+            "close": 293.02
           }
         ],
         "weekly": [
@@ -38847,7 +38847,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 294.24
+            "close": 293.02
           }
         ],
         "monthly": [
@@ -38945,7 +38945,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 294.24
+            "close": 293.02
           }
         ]
       }
@@ -38953,9 +38953,9 @@
     "UPS": {
       "name": "United Parcel Service",
       "market": "US",
-      "price": 108.57,
+      "price": 108.09,
       "prevClose": 108.59,
-      "chg": -0.02,
+      "chg": -0.46,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -39078,7 +39078,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 108.57
+            "close": 108.09
           }
         ],
         "weekly": [
@@ -39184,7 +39184,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 108.57
+            "close": 108.09
           }
         ],
         "monthly": [
@@ -39282,7 +39282,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 108.57
+            "close": 108.09
           }
         ]
       }
@@ -39290,9 +39290,9 @@
     "BA": {
       "name": "Boeing",
       "market": "US",
-      "price": 151.59,
+      "price": 151.65,
       "prevClose": 151.17,
-      "chg": 0.28,
+      "chg": 0.32,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -39415,7 +39415,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 151.59
+            "close": 151.65
           }
         ],
         "weekly": [
@@ -39521,7 +39521,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 151.59
+            "close": 151.65
           }
         ],
         "monthly": [
@@ -39619,7 +39619,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 151.59
+            "close": 151.65
           }
         ]
       }
@@ -39627,9 +39627,9 @@
     "HDV": {
       "name": "iShares Core High Dividend ETF",
       "market": "US",
-      "price": 29.2558,
+      "price": 29.215,
       "prevClose": 29.51,
-      "chg": -0.86,
+      "chg": -1.0,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -39752,7 +39752,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 29.26
+            "close": 29.22
           }
         ],
         "weekly": [
@@ -39858,7 +39858,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 29.26
+            "close": 29.22
           }
         ],
         "monthly": [
@@ -39956,7 +39956,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 29.26
+            "close": 29.22
           }
         ]
       }
@@ -39964,9 +39964,9 @@
     "NOBL": {
       "name": "ProShares S&P 500 Dividend Aristocrats ETF",
       "market": "US",
-      "price": 57.96,
+      "price": 57.85,
       "prevClose": 58.24,
-      "chg": -0.48,
+      "chg": -0.67,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -40089,7 +40089,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 57.96
+            "close": 57.85
           }
         ],
         "weekly": [
@@ -40195,7 +40195,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 57.96
+            "close": 57.85
           }
         ],
         "monthly": [
@@ -40293,7 +40293,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 57.96
+            "close": 57.85
           }
         ]
       }
@@ -40301,9 +40301,9 @@
     "RMR": {
       "name": "Remarkable Group",
       "market": "US",
-      "price": 16.515,
+      "price": 16.365,
       "prevClose": 16.46,
-      "chg": 0.33,
+      "chg": -0.58,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -40439,7 +40439,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 16.51
+            "close": 16.36
           }
         ],
         "weekly": [
@@ -40545,7 +40545,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 16.51
+            "close": 16.36
           }
         ],
         "monthly": [
@@ -40643,7 +40643,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 16.51
+            "close": 16.36
           }
         ]
       }
@@ -40651,9 +40651,9 @@
     "LMND": {
       "name": "Lument Finance",
       "market": "US",
-      "price": 35.22,
+      "price": 35.41,
       "prevClose": 34.84,
-      "chg": 1.09,
+      "chg": 1.64,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -40776,7 +40776,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 35.22
+            "close": 35.41
           }
         ],
         "weekly": [
@@ -40882,7 +40882,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 35.22
+            "close": 35.41
           }
         ],
         "monthly": [
@@ -40980,7 +40980,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 35.22
+            "close": 35.41
           }
         ]
       }
@@ -41325,9 +41325,9 @@
     "IQ": {
       "name": "iQiyi",
       "market": "US",
-      "price": 0.5247,
+      "price": 0.5296,
       "prevClose": 0.53,
-      "chg": -1.0,
+      "chg": -0.08,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -41463,7 +41463,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.52
+            "close": 0.53
           }
         ],
         "weekly": [
@@ -41569,7 +41569,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.52
+            "close": 0.53
           }
         ],
         "monthly": [
@@ -41667,7 +41667,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.52
+            "close": 0.53
           }
         ]
       }
@@ -41675,9 +41675,9 @@
     "RUM": {
       "name": "RUM Group",
       "market": "US",
-      "price": 4.15,
+      "price": 4.248,
       "prevClose": 4.04,
-      "chg": 2.72,
+      "chg": 5.15,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -41813,7 +41813,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 4.15
+            "close": 4.25
           }
         ],
         "weekly": [
@@ -41919,7 +41919,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 4.15
+            "close": 4.25
           }
         ],
         "monthly": [
@@ -42017,7 +42017,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 4.15
+            "close": 4.25
           }
         ]
       }
@@ -44125,9 +44125,9 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "market": "US",
-      "price": 256.196,
+      "price": 256.345,
       "prevClose": 259.54,
-      "chg": -1.29,
+      "chg": -1.23,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -44250,7 +44250,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 256.2
+            "close": 256.35
           }
         ],
         "weekly": [
@@ -44356,7 +44356,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 256.2
+            "close": 256.35
           }
         ],
         "monthly": [
@@ -44454,7 +44454,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 256.2
+            "close": 256.35
           }
         ]
       }
@@ -44462,9 +44462,9 @@
     "CRWD": {
       "name": "CrowdStrike",
       "market": "US",
-      "price": 228.3,
+      "price": 229.84,
       "prevClose": 227.34,
-      "chg": 0.42,
+      "chg": 1.1,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -44600,7 +44600,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 228.3
+            "close": 229.84
           }
         ],
         "weekly": [
@@ -44706,7 +44706,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 228.3
+            "close": 229.84
           }
         ],
         "monthly": [
@@ -44804,7 +44804,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 228.3
+            "close": 229.84
           }
         ]
       }
@@ -44812,9 +44812,9 @@
     "ZS": {
       "name": "Zscaler",
       "market": "US",
-      "price": 254.56,
+      "price": 256.44,
       "prevClose": 253.71,
-      "chg": 0.34,
+      "chg": 1.08,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -44950,7 +44950,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 254.56
+            "close": 256.44
           }
         ],
         "weekly": [
@@ -45056,7 +45056,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 254.56
+            "close": 256.44
           }
         ],
         "monthly": [
@@ -45154,7 +45154,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 254.56
+            "close": 256.44
           }
         ]
       }
@@ -45162,9 +45162,9 @@
     "VOO": {
       "name": "Vanguard S&P 500 ETF",
       "market": "US",
-      "price": 639.675,
+      "price": 639.245,
       "prevClose": 641.02,
-      "chg": -0.21,
+      "chg": -0.28,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -45287,7 +45287,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 639.67
+            "close": 639.24
           }
         ],
         "weekly": [
@@ -45393,7 +45393,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 639.67
+            "close": 639.24
           }
         ],
         "monthly": [
@@ -45491,7 +45491,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 639.67
+            "close": 639.24
           }
         ]
       }
@@ -45849,9 +45849,9 @@
     "RENT": {
       "name": "Rent the Runway",
       "market": "US",
-      "price": 0.935,
+      "price": 0.921,
       "prevClose": 0.9,
-      "chg": 3.89,
+      "chg": 2.33,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -45987,7 +45987,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.93
+            "close": 0.92
           }
         ],
         "weekly": [
@@ -46093,7 +46093,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.93
+            "close": 0.92
           }
         ],
         "monthly": [
@@ -46191,7 +46191,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.93
+            "close": 0.92
           }
         ]
       }
@@ -46199,9 +46199,9 @@
     "BLK": {
       "name": "BlackRock",
       "market": "US",
-      "price": 1071.52,
+      "price": 1068.56,
       "prevClose": 1072.26,
-      "chg": -0.07,
+      "chg": -0.35,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -46324,7 +46324,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1071.52
+            "close": 1068.56
           }
         ],
         "weekly": [
@@ -46430,7 +46430,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1071.52
+            "close": 1068.56
           }
         ],
         "monthly": [
@@ -46528,7 +46528,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1071.52
+            "close": 1068.56
           }
         ]
       }
@@ -46536,9 +46536,9 @@
     "VG": {
       "name": "Vanguard",
       "market": "US",
-      "price": 10.425,
+      "price": 10.41,
       "prevClose": 10.53,
-      "chg": -1.0,
+      "chg": -1.14,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -46661,7 +46661,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 10.43
+            "close": 10.41
           }
         ],
         "weekly": [
@@ -46767,7 +46767,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 10.43
+            "close": 10.41
           }
         ],
         "monthly": [
@@ -46865,7 +46865,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 10.43
+            "close": 10.41
           }
         ]
       }
@@ -46873,9 +46873,9 @@
     "BKNG": {
       "name": "Booking Holdings",
       "market": "US",
-      "price": 149.04,
+      "price": 148.26,
       "prevClose": 151.4,
-      "chg": -1.56,
+      "chg": -2.07,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -47011,7 +47011,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.04
+            "close": 148.26
           }
         ],
         "weekly": [
@@ -47117,7 +47117,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.04
+            "close": 148.26
           }
         ],
         "monthly": [
@@ -47215,7 +47215,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.04
+            "close": 148.26
           }
         ]
       }
@@ -47223,9 +47223,9 @@
     "GME": {
       "name": "GameStop",
       "market": "US",
-      "price": 20.95,
+      "price": 21.04,
       "prevClose": 20.17,
-      "chg": 3.87,
+      "chg": 4.31,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -47348,7 +47348,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 20.95
+            "close": 21.04
           }
         ],
         "weekly": [
@@ -47454,7 +47454,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 20.95
+            "close": 21.04
           }
         ],
         "monthly": [
@@ -47552,7 +47552,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 20.95
+            "close": 21.04
           }
         ]
       }
@@ -47560,9 +47560,9 @@
     "CHWY": {
       "name": "Chewy",
       "market": "US",
-      "price": 27.335,
+      "price": 27.191,
       "prevClose": 27.56,
-      "chg": -0.82,
+      "chg": -1.34,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -47685,7 +47685,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.33
+            "close": 27.19
           }
         ],
         "weekly": [
@@ -47791,7 +47791,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.33
+            "close": 27.19
           }
         ],
         "monthly": [
@@ -47889,7 +47889,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.33
+            "close": 27.19
           }
         ]
       }
@@ -47897,9 +47897,9 @@
     "SNDK": {
       "name": "Sandisk",
       "market": "US",
-      "price": 84.21,
+      "price": 84.275,
       "prevClose": 86.2,
-      "chg": -2.31,
+      "chg": -2.23,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -48035,7 +48035,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 84.21
+            "close": 84.28
           }
         ],
         "weekly": [
@@ -48141,7 +48141,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 84.21
+            "close": 84.28
           }
         ],
         "monthly": [
@@ -48235,7 +48235,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 84.21
+            "close": 84.28
           }
         ]
       }
@@ -48243,9 +48243,9 @@
     "AAP": {
       "name": "Advance Auto Parts",
       "market": "US",
-      "price": 37.355,
+      "price": 37.07,
       "prevClose": 38.18,
-      "chg": -2.16,
+      "chg": -2.91,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -48368,7 +48368,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.35
+            "close": 37.07
           }
         ],
         "weekly": [
@@ -48474,7 +48474,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.35
+            "close": 37.07
           }
         ],
         "monthly": [
@@ -48572,7 +48572,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.35
+            "close": 37.07
           }
         ]
       }
@@ -48580,9 +48580,9 @@
     "CVNA": {
       "name": "코어위브",
       "market": "US",
-      "price": 78.31,
+      "price": 77.98,
       "prevClose": 78.21,
-      "chg": 0.13,
+      "chg": -0.29,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -48705,7 +48705,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.31
+            "close": 77.98
           }
         ],
         "weekly": [
@@ -48811,7 +48811,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.31
+            "close": 77.98
           }
         ],
         "monthly": [
@@ -48909,7 +48909,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.31
+            "close": 77.98
           }
         ]
       }
@@ -48917,9 +48917,9 @@
     "MGNI": {
       "name": "Magnite",
       "market": "US",
-      "price": 30.28,
+      "price": 30.13,
       "prevClose": 30.45,
-      "chg": -0.56,
+      "chg": -1.05,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -49055,7 +49055,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 30.28
+            "close": 30.13
           }
         ],
         "weekly": [
@@ -49161,7 +49161,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 30.28
+            "close": 30.13
           }
         ],
         "monthly": [
@@ -49259,7 +49259,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 30.28
+            "close": 30.13
           }
         ]
       }
@@ -49267,9 +49267,9 @@
     "RDDT": {
       "name": "Reddit",
       "market": "US",
-      "price": 92.122,
+      "price": 92.09,
       "prevClose": 94.11,
-      "chg": -2.11,
+      "chg": -2.15,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -49392,7 +49392,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 92.12
+            "close": 92.09
           }
         ],
         "weekly": [
@@ -49498,7 +49498,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 92.12
+            "close": 92.09
           }
         ],
         "monthly": [
@@ -49596,7 +49596,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 92.12
+            "close": 92.09
           }
         ]
       }
@@ -49604,9 +49604,9 @@
     "CPNG": {
       "name": "Coupang",
       "market": "US",
-      "price": 17.35,
+      "price": 17.445,
       "prevClose": 17.47,
-      "chg": -0.69,
+      "chg": -0.14,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -49729,7 +49729,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 17.35
+            "close": 17.44
           }
         ],
         "weekly": [
@@ -49835,7 +49835,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 17.35
+            "close": 17.44
           }
         ],
         "monthly": [
@@ -49933,7 +49933,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 17.35
+            "close": 17.44
           }
         ]
       }
@@ -49941,9 +49941,9 @@
     "VDC": {
       "name": "Vanguard Consumer Staples ETF",
       "market": "US",
-      "price": 242.8,
+      "price": 242.25,
       "prevClose": 243.38,
-      "chg": -0.24,
+      "chg": -0.46,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -50066,7 +50066,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 242.8
+            "close": 242.25
           }
         ],
         "weekly": [
@@ -50172,7 +50172,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 242.8
+            "close": 242.25
           }
         ],
         "monthly": [
@@ -50270,7 +50270,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 242.8
+            "close": 242.25
           }
         ]
       }
@@ -50278,9 +50278,9 @@
     "RSPS": {
       "name": "Invesco S&P 500 Equal Weight Consumer Staples ETF",
       "market": "US",
-      "price": 31.5,
+      "price": 31.45,
       "prevClose": 31.61,
-      "chg": -0.35,
+      "chg": -0.51,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -50403,7 +50403,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.5
+            "close": 31.45
           }
         ],
         "weekly": [
@@ -50509,7 +50509,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.5
+            "close": 31.45
           }
         ],
         "monthly": [
@@ -50607,7 +50607,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.5
+            "close": 31.45
           }
         ]
       }
@@ -50615,9 +50615,9 @@
     "NVO": {
       "name": "Novo Nordisk",
       "market": "US",
-      "price": 39.17,
+      "price": 39.29,
       "prevClose": 39.51,
-      "chg": -0.86,
+      "chg": -0.56,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -50740,7 +50740,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 39.17
+            "close": 39.29
           }
         ],
         "weekly": [
@@ -50846,7 +50846,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 39.17
+            "close": 39.29
           }
         ],
         "monthly": [
@@ -50944,7 +50944,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 39.17
+            "close": 39.29
           }
         ]
       }
@@ -50952,9 +50952,9 @@
     "PFE": {
       "name": "Pfizer",
       "market": "US",
-      "price": 26.795,
+      "price": 26.755,
       "prevClose": 27.96,
-      "chg": -4.17,
+      "chg": -4.31,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -51077,7 +51077,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 26.8
+            "close": 26.75
           }
         ],
         "weekly": [
@@ -51183,7 +51183,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 26.8
+            "close": 26.75
           }
         ],
         "monthly": [
@@ -51281,7 +51281,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 26.8
+            "close": 26.75
           }
         ]
       }
@@ -51289,9 +51289,9 @@
     "NUTX": {
       "name": "Nutex Health",
       "market": "US",
-      "price": 149.68,
+      "price": 148.33,
       "prevClose": 151.89,
-      "chg": -1.46,
+      "chg": -2.34,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -51427,7 +51427,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.68
+            "close": 148.33
           }
         ],
         "weekly": [
@@ -51533,7 +51533,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.68
+            "close": 148.33
           }
         ],
         "monthly": [
@@ -51631,7 +51631,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.68
+            "close": 148.33
           }
         ]
       }
@@ -51639,9 +51639,9 @@
     "VIG": {
       "name": "Vanguard Dividend Appreciation ETF",
       "market": "US",
-      "price": 235.07,
+      "price": 235.085,
       "prevClose": 236.32,
-      "chg": -0.53,
+      "chg": -0.52,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -51764,7 +51764,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 235.07
+            "close": 235.09
           }
         ],
         "weekly": [
@@ -51870,7 +51870,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 235.07
+            "close": 235.09
           }
         ],
         "monthly": [
@@ -51968,7 +51968,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 235.07
+            "close": 235.09
           }
         ]
       }
@@ -51976,9 +51976,9 @@
     "MCHP": {
       "name": "Microchip Technology",
       "market": "US",
-      "price": 57.3,
+      "price": 57.37,
       "prevClose": 56.66,
-      "chg": 1.13,
+      "chg": 1.25,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -52114,7 +52114,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 57.3
+            "close": 57.37
           }
         ],
         "weekly": [
@@ -52220,7 +52220,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 57.3
+            "close": 57.37
           }
         ],
         "monthly": [
@@ -52318,7 +52318,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 57.3
+            "close": 57.37
           }
         ]
       }
@@ -52326,9 +52326,9 @@
     "DIS": {
       "name": "Disney",
       "market": "US",
-      "price": 131.97,
+      "price": 131.805,
       "prevClose": 132.21,
-      "chg": -0.18,
+      "chg": -0.31,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -52451,7 +52451,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 131.97
+            "close": 131.8
           }
         ],
         "weekly": [
@@ -52557,7 +52557,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 131.97
+            "close": 131.8
           }
         ],
         "monthly": [
@@ -52655,7 +52655,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 131.97
+            "close": 131.8
           }
         ]
       }
@@ -54091,9 +54091,9 @@
     "XLU": {
       "name": "State Street Utilities Select Sector SPDR ETF",
       "market": "US",
-      "price": 42.31,
+      "price": 42.205,
       "prevClose": 42.15,
-      "chg": 0.38,
+      "chg": 0.13,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -54216,7 +54216,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 42.31
+            "close": 42.21
           }
         ],
         "weekly": [
@@ -54322,7 +54322,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 42.31
+            "close": 42.21
           }
         ],
         "monthly": [
@@ -54420,7 +54420,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 42.31
+            "close": 42.21
           }
         ]
       }
@@ -54428,9 +54428,9 @@
     "SO": {
       "name": "Southern Company",
       "market": "US",
-      "price": 92.315,
+      "price": 92.09,
       "prevClose": 92.4,
-      "chg": -0.09,
+      "chg": -0.34,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -54553,7 +54553,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 92.32
+            "close": 92.09
           }
         ],
         "weekly": [
@@ -54659,7 +54659,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 92.32
+            "close": 92.09
           }
         ],
         "monthly": [
@@ -54757,7 +54757,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 92.32
+            "close": 92.09
           }
         ]
       }
@@ -54765,9 +54765,9 @@
     "DUK": {
       "name": "Duke Energy",
       "market": "US",
-      "price": 126.79,
+      "price": 126.34,
       "prevClose": 126.66,
-      "chg": 0.1,
+      "chg": -0.25,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -54890,7 +54890,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 126.79
+            "close": 126.34
           }
         ],
         "weekly": [
@@ -54996,7 +54996,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 126.79
+            "close": 126.34
           }
         ],
         "monthly": [
@@ -55094,7 +55094,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 126.79
+            "close": 126.34
           }
         ]
       }
@@ -55102,9 +55102,9 @@
     "CEG": {
       "name": "Constellation Energy",
       "market": "US",
-      "price": 240.785,
+      "price": 243.134,
       "prevClose": 235.7,
-      "chg": 2.16,
+      "chg": 3.15,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -55240,7 +55240,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 240.79
+            "close": 243.13
           }
         ],
         "weekly": [
@@ -55346,7 +55346,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 240.79
+            "close": 243.13
           }
         ],
         "monthly": [
@@ -55444,7 +55444,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 240.79
+            "close": 243.13
           }
         ]
       }
@@ -55452,9 +55452,9 @@
     "PTNQ": {
       "name": "Pacer Trendpilot 100 ETF",
       "market": "US",
-      "price": 75.11,
+      "price": 75.06,
       "prevClose": 74.93,
-      "chg": 0.24,
+      "chg": 0.17,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -55577,7 +55577,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 75.11
+            "close": 75.06
           }
         ],
         "weekly": [
@@ -55683,7 +55683,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 75.11
+            "close": 75.06
           }
         ],
         "monthly": [
@@ -55781,7 +55781,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 75.11
+            "close": 75.06
           }
         ]
       }
@@ -55789,9 +55789,9 @@
     "ADI": {
       "name": "Analog Devices",
       "market": "US",
-      "price": 326.555,
+      "price": 326.72,
       "prevClose": 326.83,
-      "chg": -0.08,
+      "chg": -0.03,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -55927,7 +55927,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 326.55
+            "close": 326.72
           }
         ],
         "weekly": [
@@ -56033,7 +56033,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 326.55
+            "close": 326.72
           }
         ],
         "monthly": [
@@ -56131,7 +56131,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 326.55
+            "close": 326.72
           }
         ]
       }
@@ -56139,9 +56139,9 @@
     "TMUS": {
       "name": "T-Mobile US",
       "market": "US",
-      "price": 157.92,
+      "price": 157.47,
       "prevClose": 157.69,
-      "chg": 0.15,
+      "chg": -0.14,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -56277,7 +56277,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 157.92
+            "close": 157.47
           }
         ],
         "weekly": [
@@ -56383,7 +56383,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 157.92
+            "close": 157.47
           }
         ],
         "monthly": [
@@ -56481,7 +56481,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 157.92
+            "close": 157.47
           }
         ]
       }
@@ -56489,9 +56489,9 @@
     "SBUX": {
       "name": "Starbucks",
       "market": "US",
-      "price": 103.85,
+      "price": 103.575,
       "prevClose": 104.43,
-      "chg": -0.56,
+      "chg": -0.82,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -56627,7 +56627,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 103.85
+            "close": 103.57
           }
         ],
         "weekly": [
@@ -56733,7 +56733,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 103.85
+            "close": 103.57
           }
         ],
         "monthly": [
@@ -56831,7 +56831,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 103.85
+            "close": 103.57
           }
         ]
       }
@@ -56839,9 +56839,9 @@
     "AVUV": {
       "name": "Avantis U.S. Small Cap Value ETF",
       "market": "US",
-      "price": 110.05,
+      "price": 109.85,
       "prevClose": 110.57,
-      "chg": -0.47,
+      "chg": -0.65,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -56964,7 +56964,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 110.05
+            "close": 109.85
           }
         ],
         "weekly": [
@@ -57070,7 +57070,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 110.05
+            "close": 109.85
           }
         ],
         "monthly": [
@@ -57168,7 +57168,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 110.05
+            "close": 109.85
           }
         ]
       }
@@ -57176,9 +57176,9 @@
     "JNK": {
       "name": "State Street SPDR Bloomberg High Yield Bond ETF",
       "market": "US",
-      "price": 91.045,
+      "price": 91.015,
       "prevClose": 91.06,
-      "chg": -0.02,
+      "chg": -0.05,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -57301,7 +57301,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.04
+            "close": 91.01
           }
         ],
         "weekly": [
@@ -57407,7 +57407,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.04
+            "close": 91.01
           }
         ],
         "monthly": [
@@ -57505,7 +57505,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.04
+            "close": 91.01
           }
         ]
       }
@@ -57513,9 +57513,9 @@
     "SPLV": {
       "name": "Invesco S&P 500 Low Volatility ETF",
       "market": "US",
-      "price": 74.25,
+      "price": 74.08,
       "prevClose": 74.45,
-      "chg": -0.27,
+      "chg": -0.5,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -57638,7 +57638,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 74.25
+            "close": 74.08
           }
         ],
         "weekly": [
@@ -57744,7 +57744,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 74.25
+            "close": 74.08
           }
         ],
         "monthly": [
@@ -57842,7 +57842,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 74.25
+            "close": 74.08
           }
         ]
       }
@@ -57850,9 +57850,9 @@
     "IBIT": {
       "name": "iShares Bitcoin Trust",
       "market": "US",
-      "price": 25.28,
+      "price": 25.368,
       "prevClose": 26.3,
-      "chg": -3.88,
+      "chg": -3.54,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -57975,7 +57975,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 25.28
+            "close": 25.37
           }
         ],
         "weekly": [
@@ -58081,7 +58081,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 25.28
+            "close": 25.37
           }
         ],
         "monthly": [
@@ -58179,7 +58179,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 25.28
+            "close": 25.37
           }
         ]
       }
@@ -58187,9 +58187,9 @@
     "IGV": {
       "name": "iShares Expanded Tech-Software Sector ETF",
       "market": "US",
-      "price": 96.43,
+      "price": 96.74,
       "prevClose": 96.0,
-      "chg": 0.45,
+      "chg": 0.77,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -58312,7 +58312,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 96.43
+            "close": 96.74
           }
         ],
         "weekly": [
@@ -58418,7 +58418,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 96.43
+            "close": 96.74
           }
         ],
         "monthly": [
@@ -58516,7 +58516,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 96.43
+            "close": 96.74
           }
         ]
       }
@@ -58524,9 +58524,9 @@
     "ADBE": {
       "name": "Adobe",
       "market": "US",
-      "price": 200.25,
+      "price": 199.82,
       "prevClose": 204.93,
-      "chg": -2.28,
+      "chg": -2.49,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -58662,7 +58662,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 200.25
+            "close": 199.82
           }
         ],
         "weekly": [
@@ -58768,7 +58768,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 200.25
+            "close": 199.82
           }
         ],
         "monthly": [
@@ -58866,7 +58866,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 200.25
+            "close": 199.82
           }
         ]
       }
@@ -58874,9 +58874,9 @@
     "NOW": {
       "name": "ServiceNow",
       "market": "US",
-      "price": 77.21,
+      "price": 77.69,
       "prevClose": 77.99,
-      "chg": -1.0,
+      "chg": -0.38,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -58999,7 +58999,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 77.21
+            "close": 77.69
           }
         ],
         "weekly": [
@@ -59105,7 +59105,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 77.21
+            "close": 77.69
           }
         ],
         "monthly": [
@@ -59203,7 +59203,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 77.21
+            "close": 77.69
           }
         ]
       }
@@ -59211,9 +59211,9 @@
     "CDNS": {
       "name": "Cadence Design Systems",
       "market": "US",
-      "price": 304.39,
+      "price": 305.06,
       "prevClose": 305.74,
-      "chg": -0.44,
+      "chg": -0.22,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -59349,7 +59349,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 304.39
+            "close": 305.06
           }
         ],
         "weekly": [
@@ -59455,7 +59455,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 304.39
+            "close": 305.06
           }
         ],
         "monthly": [
@@ -59553,7 +59553,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 304.39
+            "close": 305.06
           }
         ]
       }
@@ -59561,9 +59561,9 @@
     "DFAX": {
       "name": "Dimensional World ex U.S. Core Equity 2 ETF",
       "market": "US",
-      "price": 33.11,
+      "price": 33.14,
       "prevClose": 33.54,
-      "chg": -1.28,
+      "chg": -1.19,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -59686,7 +59686,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 33.11
+            "close": 33.14
           }
         ],
         "weekly": [
@@ -59792,7 +59792,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 33.11
+            "close": 33.14
           }
         ],
         "monthly": [
@@ -59890,7 +59890,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 33.11
+            "close": 33.14
           }
         ]
       }
@@ -59898,9 +59898,9 @@
     "NVS": {
       "name": "Novartis",
       "market": "US",
-      "price": 148.96,
+      "price": 149.27,
       "prevClose": 149.52,
-      "chg": -0.37,
+      "chg": -0.17,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -60023,7 +60023,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 148.96
+            "close": 149.27
           }
         ],
         "weekly": [
@@ -60129,7 +60129,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 148.96
+            "close": 149.27
           }
         ],
         "monthly": [
@@ -60227,7 +60227,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 148.96
+            "close": 149.27
           }
         ]
       }
@@ -60235,9 +60235,9 @@
     "SHEL": {
       "name": "Shell",
       "market": "US",
-      "price": 91.0,
+      "price": 90.93,
       "prevClose": 92.28,
-      "chg": -1.39,
+      "chg": -1.46,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -60360,7 +60360,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.0
+            "close": 90.93
           }
         ],
         "weekly": [
@@ -60466,7 +60466,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.0
+            "close": 90.93
           }
         ],
         "monthly": [
@@ -60564,7 +60564,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 91.0
+            "close": 90.93
           }
         ]
       }
@@ -60572,9 +60572,9 @@
     "BP": {
       "name": "BP",
       "market": "US",
-      "price": 41.0,
+      "price": 40.92,
       "prevClose": 41.94,
-      "chg": -2.24,
+      "chg": -2.43,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -60697,7 +60697,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 41.0
+            "close": 40.92
           }
         ],
         "weekly": [
@@ -60803,7 +60803,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 41.0
+            "close": 40.92
           }
         ],
         "monthly": [
@@ -60901,7 +60901,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 41.0
+            "close": 40.92
           }
         ]
       }
@@ -60909,9 +60909,9 @@
     "DIA": {
       "name": "SPDR Dow Jones Industrial Average ETF Trust",
       "market": "US",
-      "price": 481.78,
+      "price": 482.09,
       "prevClose": 485.31,
-      "chg": -0.73,
+      "chg": -0.66,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -61034,7 +61034,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 481.78
+            "close": 482.09
           }
         ],
         "weekly": [
@@ -61140,7 +61140,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 481.78
+            "close": 482.09
           }
         ],
         "monthly": [
@@ -61238,7 +61238,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 481.78
+            "close": 482.09
           }
         ]
       }
@@ -61246,9 +61246,9 @@
     "TRV": {
       "name": "The Travelers Companies",
       "market": "US",
-      "price": 373.72,
+      "price": 374.58,
       "prevClose": 374.94,
-      "chg": -0.33,
+      "chg": -0.1,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -61371,7 +61371,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 373.72
+            "close": 374.58
           }
         ],
         "weekly": [
@@ -61477,7 +61477,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 373.72
+            "close": 374.58
           }
         ],
         "monthly": [
@@ -61575,7 +61575,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 373.72
+            "close": 374.58
           }
         ]
       }
@@ -61583,9 +61583,9 @@
     "SHW": {
       "name": "Sherwin-Williams",
       "market": "US",
-      "price": 341.53,
+      "price": 341.06,
       "prevClose": 343.46,
-      "chg": -0.56,
+      "chg": -0.7,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -61708,7 +61708,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 341.53
+            "close": 341.06
           }
         ],
         "weekly": [
@@ -61814,7 +61814,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 341.53
+            "close": 341.06
           }
         ],
         "monthly": [
@@ -61912,7 +61912,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 341.53
+            "close": 341.06
           }
         ]
       }
@@ -61920,9 +61920,9 @@
     "USHY": {
       "name": "iShares Broad USD High Yield Corporate Bond ETF",
       "market": "US",
-      "price": 35.085,
+      "price": 35.076,
       "prevClose": 35.09,
-      "chg": -0.01,
+      "chg": -0.04,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -62257,9 +62257,9 @@
     "SOXS": {
       "name": "Direxion Daily Semiconductor Bear 3X Shares",
       "market": "US",
-      "price": 53.22,
+      "price": 52.41,
       "prevClose": 53.47,
-      "chg": -0.47,
+      "chg": -1.98,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -62382,7 +62382,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.22
+            "close": 52.41
           }
         ],
         "weekly": [
@@ -62488,7 +62488,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.22
+            "close": 52.41
           }
         ],
         "monthly": [
@@ -62586,7 +62586,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.22
+            "close": 52.41
           }
         ]
       }
@@ -62594,9 +62594,9 @@
     "NKE": {
       "name": "Nike",
       "market": "US",
-      "price": 34.305,
+      "price": 34.155,
       "prevClose": 34.52,
-      "chg": -0.62,
+      "chg": -1.06,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -62719,7 +62719,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 34.31
+            "close": 34.15
           }
         ],
         "weekly": [
@@ -62825,7 +62825,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 34.31
+            "close": 34.15
           }
         ],
         "monthly": [
@@ -62923,7 +62923,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 34.31
+            "close": 34.15
           }
         ]
       }
@@ -62931,9 +62931,9 @@
     "NFLX": {
       "name": "Netflix",
       "market": "US",
-      "price": 58.24,
+      "price": 58.108,
       "prevClose": 59.41,
-      "chg": -1.97,
+      "chg": -2.19,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -63069,7 +63069,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 58.24
+            "close": 58.11
           }
         ],
         "weekly": [
@@ -63175,7 +63175,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 58.24
+            "close": 58.11
           }
         ],
         "monthly": [
@@ -63273,7 +63273,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 58.24
+            "close": 58.11
           }
         ]
       }
@@ -63281,9 +63281,9 @@
     "PATH": {
       "name": "UiPath",
       "market": "US",
-      "price": 9.13,
+      "price": 9.09,
       "prevClose": 9.2,
-      "chg": -0.76,
+      "chg": -1.2,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -63406,7 +63406,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 9.13
+            "close": 9.09
           }
         ],
         "weekly": [
@@ -63512,7 +63512,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 9.13
+            "close": 9.09
           }
         ],
         "monthly": [
@@ -63610,7 +63610,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 9.13
+            "close": 9.09
           }
         ]
       }
@@ -63618,9 +63618,9 @@
     "MRVL": {
       "name": "마벨",
       "market": "US",
-      "price": 150.735,
+      "price": 152.1,
       "prevClose": 147.51,
-      "chg": 2.19,
+      "chg": 3.11,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -63756,7 +63756,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 150.74
+            "close": 152.1
           }
         ],
         "weekly": [
@@ -63862,7 +63862,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 150.74
+            "close": 152.1
           }
         ],
         "monthly": [
@@ -63960,7 +63960,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 150.74
+            "close": 152.1
           }
         ]
       }
@@ -63968,9 +63968,9 @@
     "LUMN": {
       "name": "루멘텀",
       "market": "US",
-      "price": 4.345,
+      "price": 4.38,
       "prevClose": 4.38,
-      "chg": -0.8,
+      "chg": 0.0,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -64106,7 +64106,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 4.34
+            "close": 4.38
           }
         ],
         "weekly": [
@@ -64212,7 +64212,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 4.34
+            "close": 4.38
           }
         ],
         "monthly": [
@@ -64310,7 +64310,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 4.34
+            "close": 4.38
           }
         ]
       }
@@ -64668,9 +64668,9 @@
     "IGA": {
       "name": "Ingenia Communities Group",
       "market": "US",
-      "price": 9.77,
+      "price": 9.745,
       "prevClose": 9.76,
-      "chg": 0.1,
+      "chg": -0.15,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -64793,7 +64793,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 9.77
+            "close": 9.74
           }
         ],
         "weekly": [
@@ -64899,7 +64899,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 9.77
+            "close": 9.74
           }
         ],
         "monthly": [
@@ -64997,7 +64997,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 9.77
+            "close": 9.74
           }
         ]
       }
@@ -65005,9 +65005,9 @@
     "MSCI": {
       "name": "MSCI Inc.",
       "market": "US",
-      "price": 629.875,
+      "price": 630.507,
       "prevClose": 632.39,
-      "chg": -0.4,
+      "chg": -0.3,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -65130,7 +65130,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 629.88
+            "close": 630.51
           }
         ],
         "weekly": [
@@ -65236,7 +65236,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 629.88
+            "close": 630.51
           }
         ],
         "monthly": [
@@ -65334,7 +65334,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 629.88
+            "close": 630.51
           }
         ]
       }
@@ -66392,9 +66392,9 @@
     "HOOD": {
       "name": "Robinhood Markets",
       "market": "US",
-      "price": 65.28,
+      "price": 65.41,
       "prevClose": 66.95,
-      "chg": -2.49,
+      "chg": -2.3,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -66530,7 +66530,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 65.28
+            "close": 65.41
           }
         ],
         "weekly": [
@@ -66636,7 +66636,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 65.28
+            "close": 65.41
           }
         ],
         "monthly": [
@@ -66734,7 +66734,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 65.28
+            "close": 65.41
           }
         ]
       }
@@ -66742,9 +66742,9 @@
     "IONQ": {
       "name": "IonQ",
       "market": "US",
-      "price": 28.84,
+      "price": 29.09,
       "prevClose": 28.4,
-      "chg": 1.55,
+      "chg": 2.43,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -66867,7 +66867,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 28.84
+            "close": 29.09
           }
         ],
         "weekly": [
@@ -66973,7 +66973,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 28.84
+            "close": 29.09
           }
         ],
         "monthly": [
@@ -67071,7 +67071,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 28.84
+            "close": 29.09
           }
         ]
       }
@@ -67079,9 +67079,9 @@
     "MNY": {
       "name": "MoneyHero",
       "market": "US",
-      "price": 0.5325,
+      "price": 0.52,
       "prevClose": 0.52,
-      "chg": 2.4,
+      "chg": 0.0,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -67217,7 +67217,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.53
+            "close": 0.52
           }
         ],
         "weekly": [
@@ -67323,7 +67323,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.53
+            "close": 0.52
           }
         ],
         "monthly": [
@@ -67421,7 +67421,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.53
+            "close": 0.52
           }
         ]
       }
@@ -68116,9 +68116,9 @@
     "GNS": {
       "name": "Genius Sports",
       "market": "US",
-      "price": 0.391,
+      "price": 0.39,
       "prevClose": 0.4,
-      "chg": -2.25,
+      "chg": -2.5,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -68453,9 +68453,9 @@
     "ALNT": {
       "name": "Allient",
       "market": "US",
-      "price": 78.375,
+      "price": 78.04,
       "prevClose": 78.97,
-      "chg": -0.75,
+      "chg": -1.18,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -68591,7 +68591,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.38
+            "close": 78.04
           }
         ],
         "weekly": [
@@ -68697,7 +68697,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.38
+            "close": 78.04
           }
         ],
         "monthly": [
@@ -68795,7 +68795,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.38
+            "close": 78.04
           }
         ]
       }
@@ -68803,9 +68803,9 @@
     "OWL": {
       "name": "Blue Owl",
       "market": "US",
-      "price": 8.57,
+      "price": 8.54,
       "prevClose": 8.62,
-      "chg": -0.58,
+      "chg": -0.93,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -68928,7 +68928,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 8.57
+            "close": 8.54
           }
         ],
         "weekly": [
@@ -69034,7 +69034,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 8.57
+            "close": 8.54
           }
         ],
         "monthly": [
@@ -69132,7 +69132,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 8.57
+            "close": 8.54
           }
         ]
       }
@@ -69490,9 +69490,9 @@
     "EVGN": {
       "name": "Evogene",
       "market": "US",
-      "price": 0.301,
+      "price": 0.2974,
       "prevClose": 0.3,
-      "chg": 0.33,
+      "chg": -0.87,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -69840,9 +69840,9 @@
     "KR": {
       "name": "Kroger",
       "market": "US",
-      "price": 66.52,
+      "price": 66.35,
       "prevClose": 68.34,
-      "chg": -2.66,
+      "chg": -2.91,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -69965,7 +69965,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 66.52
+            "close": 66.35
           }
         ],
         "weekly": [
@@ -70071,7 +70071,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 66.52
+            "close": 66.35
           }
         ],
         "monthly": [
@@ -70169,7 +70169,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 66.52
+            "close": 66.35
           }
         ]
       }
@@ -70177,9 +70177,9 @@
     "AXON": {
       "name": "Axon Enterprise",
       "market": "US",
-      "price": 391.045,
+      "price": 391.28,
       "prevClose": 392.09,
-      "chg": -0.27,
+      "chg": -0.21,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -70315,7 +70315,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 391.05
+            "close": 391.28
           }
         ],
         "weekly": [
@@ -70421,7 +70421,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 391.05
+            "close": 391.28
           }
         ],
         "monthly": [
@@ -70519,7 +70519,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 391.05
+            "close": 391.28
           }
         ]
       }
@@ -70527,9 +70527,9 @@
     "DRS": {
       "name": "Leonardo DRS",
       "market": "US",
-      "price": 36.67,
+      "price": 36.765,
       "prevClose": 36.54,
-      "chg": 0.36,
+      "chg": 0.62,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -70665,7 +70665,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 36.67
+            "close": 36.76
           }
         ],
         "weekly": [
@@ -70771,7 +70771,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 36.67
+            "close": 36.76
           }
         ],
         "monthly": [
@@ -70869,7 +70869,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 36.67
+            "close": 36.76
           }
         ]
       }
@@ -70877,9 +70877,9 @@
     "MCD": {
       "name": "McDonald's",
       "market": "US",
-      "price": 284.81,
+      "price": 284.735,
       "prevClose": 287.52,
-      "chg": -0.94,
+      "chg": -0.97,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -71002,7 +71002,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 284.81
+            "close": 284.73
           }
         ],
         "weekly": [
@@ -71108,7 +71108,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 284.81
+            "close": 284.73
           }
         ],
         "monthly": [
@@ -71206,7 +71206,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 284.81
+            "close": 284.73
           }
         ]
       }
@@ -71214,9 +71214,9 @@
     "COO": {
       "name": "The Cooper Companies, Inc.",
       "market": "US",
-      "price": 59.17,
+      "price": 59.08,
       "prevClose": 59.77,
-      "chg": -1.0,
+      "chg": -1.15,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -71352,7 +71352,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 59.17
+            "close": 59.08
           }
         ],
         "weekly": [
@@ -71458,7 +71458,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 59.17
+            "close": 59.08
           }
         ],
         "monthly": [
@@ -71556,7 +71556,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 59.17
+            "close": 59.08
           }
         ]
       }
@@ -71564,9 +71564,9 @@
     "DOCU": {
       "name": "Docusign",
       "market": "US",
-      "price": 78.685,
+      "price": 78.98,
       "prevClose": 80.7,
-      "chg": -2.5,
+      "chg": -2.13,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -71702,7 +71702,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.68
+            "close": 78.98
           }
         ],
         "weekly": [
@@ -71808,7 +71808,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.68
+            "close": 78.98
           }
         ],
         "monthly": [
@@ -71906,7 +71906,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 78.68
+            "close": 78.98
           }
         ]
       }
@@ -71914,9 +71914,9 @@
     "PD": {
       "name": "PagerDuty, Inc.",
       "market": "US",
-      "price": 16.59,
+      "price": 16.475,
       "prevClose": 16.74,
-      "chg": -0.9,
+      "chg": -1.58,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -72039,7 +72039,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 16.59
+            "close": 16.48
           }
         ],
         "weekly": [
@@ -72145,7 +72145,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 16.59
+            "close": 16.48
           }
         ],
         "monthly": [
@@ -72243,7 +72243,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 16.59
+            "close": 16.48
           }
         ]
       }
@@ -72251,9 +72251,9 @@
     "CRSP": {
       "name": "CRISPR Therapeutics",
       "market": "US",
-      "price": 39.48,
+      "price": 39.55,
       "prevClose": 39.43,
-      "chg": 0.13,
+      "chg": 0.3,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -72389,7 +72389,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 39.48
+            "close": 39.55
           }
         ],
         "weekly": [
@@ -72495,7 +72495,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 39.48
+            "close": 39.55
           }
         ],
         "monthly": [
@@ -72593,7 +72593,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 39.48
+            "close": 39.55
           }
         ]
       }
@@ -72601,9 +72601,9 @@
     "FIVE": {
       "name": "Five Below",
       "market": "US",
-      "price": 191.24,
+      "price": 190.6,
       "prevClose": 191.89,
-      "chg": -0.34,
+      "chg": -0.67,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -72739,7 +72739,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 191.24
+            "close": 190.6
           }
         ],
         "weekly": [
@@ -72845,7 +72845,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 191.24
+            "close": 190.6
           }
         ],
         "monthly": [
@@ -72943,7 +72943,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 191.24
+            "close": 190.6
           }
         ]
       }
@@ -72951,9 +72951,9 @@
     "CVX": {
       "name": "Chevron",
       "market": "US",
-      "price": 195.3,
+      "price": 195.191,
       "prevClose": 196.88,
-      "chg": -0.8,
+      "chg": -0.86,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -73076,7 +73076,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 195.3
+            "close": 195.19
           }
         ],
         "weekly": [
@@ -73182,7 +73182,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 195.3
+            "close": 195.19
           }
         ],
         "monthly": [
@@ -73280,7 +73280,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 195.3
+            "close": 195.19
           }
         ]
       }
@@ -73288,9 +73288,9 @@
     "OXY": {
       "name": "Occidental Petroleum",
       "market": "US",
-      "price": 48.76,
+      "price": 48.855,
       "prevClose": 49.13,
-      "chg": -0.75,
+      "chg": -0.56,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -73413,7 +73413,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48.76
+            "close": 48.85
           }
         ],
         "weekly": [
@@ -73519,7 +73519,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48.76
+            "close": 48.85
           }
         ],
         "monthly": [
@@ -73617,7 +73617,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48.76
+            "close": 48.85
           }
         ]
       }
@@ -73625,9 +73625,9 @@
     "GEV": {
       "name": "GE Vernova",
       "market": "US",
-      "price": 718.19,
+      "price": 722.38,
       "prevClose": 703.58,
-      "chg": 2.08,
+      "chg": 2.67,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -73750,7 +73750,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 718.19
+            "close": 722.38
           }
         ],
         "weekly": [
@@ -73856,7 +73856,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 718.19
+            "close": 722.38
           }
         ],
         "monthly": [
@@ -73954,7 +73954,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 718.19
+            "close": 722.38
           }
         ]
       }
@@ -73962,9 +73962,9 @@
     "BABA": {
       "name": "Alibaba",
       "market": "US",
-      "price": 84.24,
+      "price": 84.185,
       "prevClose": 85.35,
-      "chg": -1.3,
+      "chg": -1.36,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -74087,7 +74087,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 84.24
+            "close": 84.18
           }
         ],
         "weekly": [
@@ -74193,7 +74193,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 84.24
+            "close": 84.18
           }
         ],
         "monthly": [
@@ -74291,7 +74291,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 84.24
+            "close": 84.18
           }
         ]
       }
@@ -74299,9 +74299,9 @@
     "NUE": {
       "name": "Nucor Corp.",
       "market": "US",
-      "price": 244.705,
+      "price": 245.01,
       "prevClose": 244.86,
-      "chg": -0.06,
+      "chg": 0.06,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -74424,7 +74424,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 244.71
+            "close": 245.01
           }
         ],
         "weekly": [
@@ -74530,7 +74530,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 244.71
+            "close": 245.01
           }
         ],
         "monthly": [
@@ -74628,7 +74628,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 244.71
+            "close": 245.01
           }
         ]
       }
@@ -75279,9 +75279,9 @@
     "NDAQ": {
       "name": "나스닥",
       "market": "US",
-      "price": 109.675,
+      "price": 109.79,
       "prevClose": 109.37,
-      "chg": 0.28,
+      "chg": 0.38,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -75417,7 +75417,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 109.68
+            "close": 109.79
           }
         ],
         "weekly": [
@@ -75523,7 +75523,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 109.68
+            "close": 109.79
           }
         ],
         "monthly": [
@@ -75621,7 +75621,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 109.68
+            "close": 109.79
           }
         ]
       }
@@ -75629,9 +75629,9 @@
     "WFC": {
       "name": "Wells Fargo",
       "market": "US",
-      "price": 72.956,
+      "price": 73.12,
       "prevClose": 73.94,
-      "chg": -1.33,
+      "chg": -1.11,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -75754,7 +75754,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 72.96
+            "close": 73.12
           }
         ],
         "weekly": [
@@ -75860,7 +75860,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 72.96
+            "close": 73.12
           }
         ],
         "monthly": [
@@ -75958,7 +75958,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 72.96
+            "close": 73.12
           }
         ]
       }
@@ -76303,9 +76303,9 @@
     "C": {
       "name": "Citigroup",
       "market": "US",
-      "price": 105.25,
+      "price": 105.2,
       "prevClose": 106.32,
-      "chg": -1.01,
+      "chg": -1.05,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -76428,7 +76428,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 105.25
+            "close": 105.2
           }
         ],
         "weekly": [
@@ -76534,7 +76534,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 105.25
+            "close": 105.2
           }
         ],
         "monthly": [
@@ -76632,7 +76632,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 105.25
+            "close": 105.2
           }
         ]
       }
@@ -76640,9 +76640,9 @@
     "LPLA": {
       "name": "LPL Financial",
       "market": "US",
-      "price": 241.46,
+      "price": 241.59,
       "prevClose": 245.52,
-      "chg": -1.65,
+      "chg": -1.6,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -76778,7 +76778,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 241.46
+            "close": 241.59
           }
         ],
         "weekly": [
@@ -76884,7 +76884,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 241.46
+            "close": 241.59
           }
         ],
         "monthly": [
@@ -76982,7 +76982,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 241.46
+            "close": 241.59
           }
         ]
       }
@@ -76990,9 +76990,9 @@
     "ARM": {
       "name": "Arm Holdings",
       "market": "US",
-      "price": 158.2,
+      "price": 160.92,
       "prevClose": 151.9,
-      "chg": 4.15,
+      "chg": 5.94,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -77128,7 +77128,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 158.2
+            "close": 160.92
           }
         ],
         "weekly": [
@@ -77234,7 +77234,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 158.2
+            "close": 160.92
           }
         ],
         "monthly": [
@@ -77332,7 +77332,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 158.2
+            "close": 160.92
           }
         ]
       }
@@ -77340,9 +77340,9 @@
     "INTC": {
       "name": "Intel",
       "market": "US",
-      "price": 51.7,
+      "price": 51.92,
       "prevClose": 51.86,
-      "chg": -0.31,
+      "chg": 0.12,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -77478,7 +77478,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 51.7
+            "close": 51.92
           }
         ],
         "weekly": [
@@ -77584,7 +77584,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 51.7
+            "close": 51.92
           }
         ],
         "monthly": [
@@ -77682,7 +77682,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 51.7
+            "close": 51.92
           }
         ]
       }
@@ -77690,9 +77690,9 @@
     "SJM": {
       "name": "J.M. Smucker",
       "market": "US",
-      "price": 127.262,
+      "price": 127.42,
       "prevClose": 127.48,
-      "chg": -0.17,
+      "chg": -0.05,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -77815,7 +77815,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 127.26
+            "close": 127.42
           }
         ],
         "weekly": [
@@ -77921,7 +77921,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 127.26
+            "close": 127.42
           }
         ],
         "monthly": [
@@ -78019,7 +78019,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 127.26
+            "close": 127.42
           }
         ]
       }
@@ -78027,9 +78027,9 @@
     "CAG": {
       "name": "Conagra Brands",
       "market": "US",
-      "price": 13.21,
+      "price": 13.19,
       "prevClose": 13.42,
-      "chg": -1.56,
+      "chg": -1.71,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -78152,7 +78152,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 13.21
+            "close": 13.19
           }
         ],
         "weekly": [
@@ -78258,7 +78258,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 13.21
+            "close": 13.19
           }
         ],
         "monthly": [
@@ -78356,7 +78356,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 13.21
+            "close": 13.19
           }
         ]
       }
@@ -78364,9 +78364,9 @@
     "ANET": {
       "name": "Arista Networks",
       "market": "US",
-      "price": 188.27,
+      "price": 190.065,
       "prevClose": 189.23,
-      "chg": -0.51,
+      "chg": 0.44,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -78489,7 +78489,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 188.27
+            "close": 190.07
           }
         ],
         "weekly": [
@@ -78595,7 +78595,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 188.27
+            "close": 190.07
           }
         ],
         "monthly": [
@@ -78693,7 +78693,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 188.27
+            "close": 190.07
           }
         ]
       }
@@ -78701,9 +78701,9 @@
     "MNDY": {
       "name": "Monday.com",
       "market": "US",
-      "price": 63.5,
+      "price": 63.705,
       "prevClose": 65.62,
-      "chg": -3.23,
+      "chg": -2.92,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -78839,7 +78839,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 63.5
+            "close": 63.71
           }
         ],
         "weekly": [
@@ -78945,7 +78945,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 63.5
+            "close": 63.71
           }
         ],
         "monthly": [
@@ -79043,7 +79043,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 63.5
+            "close": 63.71
           }
         ]
       }
@@ -79051,9 +79051,9 @@
     "BFAM": {
       "name": "Bright Horizons Family Solutions",
       "market": "US",
-      "price": 46.93,
+      "price": 46.645,
       "prevClose": 47.37,
-      "chg": -0.93,
+      "chg": -1.53,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -79176,7 +79176,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 46.93
+            "close": 46.65
           }
         ],
         "weekly": [
@@ -79282,7 +79282,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 46.93
+            "close": 46.65
           }
         ],
         "monthly": [
@@ -79380,7 +79380,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 46.93
+            "close": 46.65
           }
         ]
       }
@@ -79388,9 +79388,9 @@
     "CVLG": {
       "name": "Covenant Logistics",
       "market": "US",
-      "price": 30.715,
+      "price": 30.03,
       "prevClose": 30.34,
-      "chg": 1.24,
+      "chg": -1.02,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -79513,7 +79513,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 30.72
+            "close": 30.03
           }
         ],
         "weekly": [
@@ -79619,7 +79619,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 30.72
+            "close": 30.03
           }
         ],
         "monthly": [
@@ -79717,7 +79717,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 30.72
+            "close": 30.03
           }
         ]
       }
@@ -79725,9 +79725,9 @@
     "KRG": {
       "name": "Kite Realty",
       "market": "US",
-      "price": 24.35,
+      "price": 24.325,
       "prevClose": 24.51,
-      "chg": -0.65,
+      "chg": -0.75,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -79850,7 +79850,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 24.35
+            "close": 24.33
           }
         ],
         "weekly": [
@@ -79956,7 +79956,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 24.35
+            "close": 24.33
           }
         ],
         "monthly": [
@@ -80054,7 +80054,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 24.35
+            "close": 24.33
           }
         ]
       }
@@ -80062,9 +80062,9 @@
     "MX": {
       "name": "Methanex",
       "market": "US",
-      "price": 2.121,
+      "price": 2.115,
       "prevClose": 2.11,
-      "chg": 0.52,
+      "chg": 0.24,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -80399,9 +80399,9 @@
     "ABR": {
       "name": "Arbor Realty Trust",
       "market": "US",
-      "price": 0.647,
+      "price": 0.62,
       "prevClose": 0.67,
-      "chg": -3.43,
+      "chg": -7.46,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -80524,7 +80524,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.65
+            "close": 0.62
           }
         ],
         "weekly": [
@@ -80630,7 +80630,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.65
+            "close": 0.62
           }
         ],
         "monthly": [
@@ -80728,7 +80728,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.65
+            "close": 0.62
           }
         ]
       }
@@ -81086,9 +81086,9 @@
     "MRNA": {
       "name": "Moderna",
       "market": "US",
-      "price": 220.265,
+      "price": 222.26,
       "prevClose": 227.18,
-      "chg": -3.04,
+      "chg": -2.17,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -81224,7 +81224,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 220.26
+            "close": 222.26
           }
         ],
         "weekly": [
@@ -81330,7 +81330,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 220.26
+            "close": 222.26
           }
         ],
         "monthly": [
@@ -81428,7 +81428,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 220.26
+            "close": 222.26
           }
         ]
       }
@@ -81436,9 +81436,9 @@
     "MRK": {
       "name": "Merck",
       "market": "US",
-      "price": 135.17,
+      "price": 135.63,
       "prevClose": 138.99,
-      "chg": -2.75,
+      "chg": -2.42,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -81561,7 +81561,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 135.17
+            "close": 135.63
           }
         ],
         "weekly": [
@@ -81667,7 +81667,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 135.17
+            "close": 135.63
           }
         ],
         "monthly": [
@@ -81765,7 +81765,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 135.17
+            "close": 135.63
           }
         ]
       }
@@ -81773,9 +81773,9 @@
     "COST": {
       "name": "Costco",
       "market": "US",
-      "price": 1029.85,
+      "price": 1026.125,
       "prevClose": 1036.56,
-      "chg": -0.65,
+      "chg": -1.01,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -81911,7 +81911,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1029.85
+            "close": 1026.12
           }
         ],
         "weekly": [
@@ -82017,7 +82017,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1029.85
+            "close": 1026.12
           }
         ],
         "monthly": [
@@ -82115,7 +82115,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1029.85
+            "close": 1026.12
           }
         ]
       }
@@ -82460,9 +82460,9 @@
     "HTH": {
       "name": "Hilltop Holdings",
       "market": "US",
-      "price": 31.33,
+      "price": 31.36,
       "prevClose": 31.81,
-      "chg": -1.51,
+      "chg": -1.41,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -82585,7 +82585,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.33
+            "close": 31.36
           }
         ],
         "weekly": [
@@ -82691,7 +82691,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.33
+            "close": 31.36
           }
         ],
         "monthly": [
@@ -82789,7 +82789,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 31.33
+            "close": 31.36
           }
         ]
       }
@@ -82797,9 +82797,9 @@
     "MYFW": {
       "name": "First Western",
       "market": "US",
-      "price": 27.3,
+      "price": 27.69,
       "prevClose": 27.52,
-      "chg": -0.8,
+      "chg": 0.62,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -82935,7 +82935,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.3
+            "close": 27.69
           }
         ],
         "weekly": [
@@ -83041,7 +83041,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.3
+            "close": 27.69
           }
         ],
         "monthly": [
@@ -83139,7 +83139,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 27.3
+            "close": 27.69
           }
         ]
       }
@@ -83147,9 +83147,9 @@
     "RNG": {
       "name": "RingCentral",
       "market": "US",
-      "price": 68.4,
+      "price": 68.57,
       "prevClose": 67.8,
-      "chg": 0.88,
+      "chg": 1.14,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -83272,7 +83272,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 68.4
+            "close": 68.57
           }
         ],
         "weekly": [
@@ -83378,7 +83378,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 68.4
+            "close": 68.57
           }
         ],
         "monthly": [
@@ -83476,7 +83476,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 68.4
+            "close": 68.57
           }
         ]
       }
@@ -83484,9 +83484,9 @@
     "XOM": {
       "name": "ExxonMobil",
       "market": "US",
-      "price": 149.66,
+      "price": 149.35,
       "prevClose": 151.23,
-      "chg": -1.04,
+      "chg": -1.24,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -83609,7 +83609,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.66
+            "close": 149.35
           }
         ],
         "weekly": [
@@ -83715,7 +83715,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.66
+            "close": 149.35
           }
         ],
         "monthly": [
@@ -83813,7 +83813,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 149.66
+            "close": 149.35
           }
         ]
       }
@@ -83821,9 +83821,9 @@
     "T": {
       "name": "AT&T",
       "market": "US",
-      "price": 22.46,
+      "price": 22.39,
       "prevClose": 22.55,
-      "chg": -0.4,
+      "chg": -0.71,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -83946,7 +83946,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 22.46
+            "close": 22.39
           }
         ],
         "weekly": [
@@ -84052,7 +84052,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 22.46
+            "close": 22.39
           }
         ],
         "monthly": [
@@ -84150,7 +84150,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 22.46
+            "close": 22.39
           }
         ]
       }
@@ -84858,9 +84858,9 @@
     "AIB": {
       "name": "AIB Group",
       "market": "US",
-      "price": 0.3568,
+      "price": 0.3098,
       "prevClose": 0.31,
-      "chg": 15.1,
+      "chg": -0.06,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -84983,7 +84983,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.36
+            "close": 0.31
           }
         ],
         "weekly": [
@@ -85089,7 +85089,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.36
+            "close": 0.31
           }
         ],
         "monthly": [
@@ -85131,7 +85131,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 0.36
+            "close": 0.31
           }
         ]
       }
@@ -85139,9 +85139,9 @@
     "GLD": {
       "name": "Gold",
       "market": "US",
-      "price": 338.3,
+      "price": 337.985,
       "prevClose": 335.36,
-      "chg": 0.88,
+      "chg": 0.78,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -85264,7 +85264,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 338.3
+            "close": 337.98
           }
         ],
         "weekly": [
@@ -85370,7 +85370,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 338.3
+            "close": 337.98
           }
         ],
         "monthly": [
@@ -85468,7 +85468,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 338.3
+            "close": 337.98
           }
         ]
       }
@@ -85476,9 +85476,9 @@
     "BYD": {
       "name": "BYD Co.",
       "market": "US",
-      "price": 76.325,
+      "price": 76.055,
       "prevClose": 76.81,
-      "chg": -0.63,
+      "chg": -0.98,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -85601,7 +85601,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 76.32
+            "close": 76.06
           }
         ],
         "weekly": [
@@ -85707,7 +85707,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 76.32
+            "close": 76.06
           }
         ],
         "monthly": [
@@ -85805,7 +85805,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 76.32
+            "close": 76.06
           }
         ]
       }
@@ -85813,9 +85813,9 @@
     "SFM": {
       "name": "Sprouts Farmers Market Inc.",
       "market": "US",
-      "price": 48.425,
+      "price": 48.55,
       "prevClose": 48.58,
-      "chg": -0.32,
+      "chg": -0.06,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -85951,7 +85951,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48.42
+            "close": 48.55
           }
         ],
         "weekly": [
@@ -86057,7 +86057,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48.42
+            "close": 48.55
           }
         ],
         "monthly": [
@@ -86155,7 +86155,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 48.42
+            "close": 48.55
           }
         ]
       }
@@ -86863,9 +86863,9 @@
     "ASX": {
       "name": "ASX Ltd.",
       "market": "US",
-      "price": 28.9,
+      "price": 29.199,
       "prevClose": 30.02,
-      "chg": -3.73,
+      "chg": -2.73,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -86988,7 +86988,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 28.9
+            "close": 29.2
           }
         ],
         "weekly": [
@@ -87094,7 +87094,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 28.9
+            "close": 29.2
           }
         ],
         "monthly": [
@@ -87192,7 +87192,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 28.9
+            "close": 29.2
           }
         ]
       }
@@ -87200,7 +87200,7 @@
     "JPM": {
       "name": "JPMorgan",
       "market": "US",
-      "price": 290.75,
+      "price": 290.73,
       "prevClose": 294.09,
       "chg": -1.14,
       "currency": "USD",
@@ -87325,7 +87325,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 290.75
+            "close": 290.73
           }
         ],
         "weekly": [
@@ -87431,7 +87431,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 290.75
+            "close": 290.73
           }
         ],
         "monthly": [
@@ -87529,7 +87529,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 290.75
+            "close": 290.73
           }
         ]
       }
@@ -87537,9 +87537,9 @@
     "MS": {
       "name": "Morgan Stanley",
       "market": "US",
-      "price": 159.2,
+      "price": 159.27,
       "prevClose": 160.43,
-      "chg": -0.77,
+      "chg": -0.72,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -87662,7 +87662,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 159.2
+            "close": 159.27
           }
         ],
         "weekly": [
@@ -87768,7 +87768,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 159.2
+            "close": 159.27
           }
         ],
         "monthly": [
@@ -87866,7 +87866,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 159.2
+            "close": 159.27
           }
         ]
       }
@@ -87874,9 +87874,9 @@
     "ITA": {
       "name": "iShares U.S. Aerospace & Defense ETF",
       "market": "US",
-      "price": 72.34,
+      "price": 72.36,
       "prevClose": 72.75,
-      "chg": -0.56,
+      "chg": -0.54,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -87999,7 +87999,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 72.34
+            "close": 72.36
           }
         ],
         "weekly": [
@@ -88105,7 +88105,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 72.34
+            "close": 72.36
           }
         ],
         "monthly": [
@@ -88203,7 +88203,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 72.34
+            "close": 72.36
           }
         ]
       }
@@ -89261,9 +89261,9 @@
     "HBAN": {
       "name": "Huntington Bancshares",
       "market": "US",
-      "price": 12.73,
+      "price": 12.72,
       "prevClose": 12.83,
-      "chg": -0.78,
+      "chg": -0.86,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -89399,7 +89399,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 12.73
+            "close": 12.72
           }
         ],
         "weekly": [
@@ -89505,7 +89505,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 12.73
+            "close": 12.72
           }
         ],
         "monthly": [
@@ -89603,7 +89603,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 12.73
+            "close": 12.72
           }
         ]
       }
@@ -89611,9 +89611,9 @@
     "SCCO": {
       "name": "Southern Copper",
       "market": "US",
-      "price": 135.58,
+      "price": 135.875,
       "prevClose": 136.29,
-      "chg": -0.52,
+      "chg": -0.3,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -89736,7 +89736,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 135.58
+            "close": 135.88
           }
         ],
         "weekly": [
@@ -89842,7 +89842,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 135.58
+            "close": 135.88
           }
         ],
         "monthly": [
@@ -89940,7 +89940,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 135.58
+            "close": 135.88
           }
         ]
       }
@@ -90648,9 +90648,9 @@
     "BMY": {
       "name": "Bristol Myers Squibb",
       "market": "US",
-      "price": 53.77,
+      "price": 53.68,
       "prevClose": 54.87,
-      "chg": -2.0,
+      "chg": -2.17,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -90773,7 +90773,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.77
+            "close": 53.68
           }
         ],
         "weekly": [
@@ -90879,7 +90879,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.77
+            "close": 53.68
           }
         ],
         "monthly": [
@@ -90977,7 +90977,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 53.77
+            "close": 53.68
           }
         ]
       }
@@ -90985,9 +90985,9 @@
     "GRAB": {
       "name": "Grab",
       "market": "US",
-      "price": 2.755,
+      "price": 2.75,
       "prevClose": 2.8,
-      "chg": -1.61,
+      "chg": -1.79,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -91123,7 +91123,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 2.76
+            "close": 2.75
           }
         ],
         "weekly": [
@@ -91229,7 +91229,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 2.76
+            "close": 2.75
           }
         ],
         "monthly": [
@@ -91327,7 +91327,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 2.76
+            "close": 2.75
           }
         ]
       }
@@ -91335,9 +91335,9 @@
     "O": {
       "name": "Realty Income",
       "market": "US",
-      "price": 59.37,
+      "price": 59.185,
       "prevClose": 59.14,
-      "chg": 0.39,
+      "chg": 0.08,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -91460,7 +91460,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 59.37
+            "close": 59.19
           }
         ],
         "weekly": [
@@ -91566,7 +91566,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 59.37
+            "close": 59.19
           }
         ],
         "monthly": [
@@ -91664,7 +91664,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 59.37
+            "close": 59.19
           }
         ]
       }
@@ -91672,9 +91672,9 @@
     "TMC": {
       "name": "The Metals Company",
       "market": "US",
-      "price": 1.915,
+      "price": 1.901,
       "prevClose": 1.85,
-      "chg": 3.51,
+      "chg": 2.76,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -91810,7 +91810,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1.91
+            "close": 1.9
           }
         ],
         "weekly": [
@@ -91916,7 +91916,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1.91
+            "close": 1.9
           }
         ],
         "monthly": [
@@ -92014,7 +92014,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 1.91
+            "close": 1.9
           }
         ]
       }
@@ -92022,9 +92022,9 @@
     "ORI": {
       "name": "Old Republic International",
       "market": "US",
-      "price": 37.88,
+      "price": 37.78,
       "prevClose": 38.07,
-      "chg": -0.5,
+      "chg": -0.76,
       "currency": "USD",
       "fundamentals": {},
       "chart": {
@@ -92147,7 +92147,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.88
+            "close": 37.78
           }
         ],
         "weekly": [
@@ -92253,7 +92253,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.88
+            "close": 37.78
           }
         ],
         "monthly": [
@@ -92351,7 +92351,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 37.88
+            "close": 37.78
           }
         ]
       }
@@ -93409,9 +93409,9 @@
     "SMCI": {
       "name": "Super Micro Computer Inc.",
       "market": "US",
-      "price": 21.123,
+      "price": 21.23,
       "prevClose": 21.2,
-      "chg": -0.36,
+      "chg": 0.14,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -93547,7 +93547,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 21.12
+            "close": 21.23
           }
         ],
         "weekly": [
@@ -93653,7 +93653,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 21.12
+            "close": 21.23
           }
         ],
         "monthly": [
@@ -93751,7 +93751,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 21.12
+            "close": 21.23
           }
         ]
       }
@@ -93759,9 +93759,9 @@
     "UAL": {
       "name": "United Airlines Holdings Inc.",
       "market": "US",
-      "price": 109.45,
+      "price": 109.23,
       "prevClose": 108.84,
-      "chg": 0.56,
+      "chg": 0.36,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -93897,7 +93897,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 109.45
+            "close": 109.23
           }
         ],
         "weekly": [
@@ -94003,7 +94003,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 109.45
+            "close": 109.23
           }
         ],
         "monthly": [
@@ -94101,7 +94101,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 109.45
+            "close": 109.23
           }
         ]
       }
@@ -95173,9 +95173,9 @@
     "NXT": {
       "name": "Nextdc",
       "market": "US",
-      "price": 70.83,
+      "price": 70.82,
       "prevClose": 72.31,
-      "chg": -2.05,
+      "chg": -2.06,
       "currency": "USD",
       "fundamentals": {
         "per": null,
@@ -95311,7 +95311,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 70.83
+            "close": 70.82
           }
         ],
         "weekly": [
@@ -95417,7 +95417,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 70.83
+            "close": 70.82
           }
         ],
         "monthly": [
@@ -95515,7 +95515,7 @@
           },
           {
             "date": "2026-12-15",
-            "close": 70.83
+            "close": 70.82
           }
         ]
       }
