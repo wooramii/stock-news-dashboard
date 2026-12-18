@@ -1,0 +1,166 @@
+[
+  {
+    "id": "ecf7646ae9",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "누보, 상장 후 첫 현금배당…“주당 75원·비과세 혜택”",
+    "link": "https://www.mk.co.kr/news/stock/12237444",
+    "time": "08:37",
+    "summary": "글로벌 그린바이오 기업 누보가 2022년 상장 이후 처음으로 주당 75원의 현금배당을 실시한다. 비과세 혜택이 적용되며, 실적 성장 성과를 주주들과 공유하고 주주가치를 높이기 위한 조치다.",
+    "stocks": [
+      {
+        "code": "332290",
+        "name": "누보",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "dca23756c4",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
+    "link": "https://www.mk.co.kr/news/stock/12237441",
+    "time": "08:33",
+    "summary": "하나증권이 삼성전자의 반도체 공장 증설에 따른 수주 확대를 배경으로 삼성E&A의 목표주가를 7만3000원에서 8만1000원으로 상향 조정했다. 투자의견은 '매수'를 유지하고 있다.",
+    "stocks": [
+      {
+        "code": "028050",
+        "name": "삼성E&A",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "d9cde58909",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
+    "link": "https://www.mk.co.kr/news/stock/12237353",
+    "time": "06:17",
+    "summary": "외국인 투자자들이 11월에 국내 주식시장에서 약 20조원을 순매도하며 3개월 연속 매도세를 지속했다. 외국인의 국내 주식 보유 비중이 33%로 하락하여 지난 6월의 역대 최고치보다 감소했다.",
+    "stocks": []
+  },
+  {
+    "id": "28580f73f9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 18",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+    "time": "08:01",
+    "summary": "유가가 3개월 이상 만에 최대 2일 상승률을 기록했으며, 중동 지역의 공격으로 인한 석유 공급 차질이 주요 원인이다. 중동 정세 불안이 에너지 시장에 영향을 미치고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "af9ec969cf",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+    "time": "08:47",
+    "summary": "일본은행의 금리 인상 전망으로 인해 도쿄 중심부 고급 콘도미니엄 가격이 하락하고 있다. 2024년부터 시작된 부동산 붐이 꺾이고 있으며, 금리 인상 가능성이 부동산 시장에 부정적인 영향을 미치고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "49f9bf6757",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+    "time": "08:33",
+    "summary": "일본의 소비자 물가가 전기료 인상으로 인해 1년 만에 최고 속도로 상승했다. 이는 일본중앙은행(BOJ)이 기준금리 인상을 추진하는 근거를 더욱 뒷받침하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "73246ee371",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+    "time": "07:19",
+    "summary": "미국 기술주의 강세장으로 인공지능 관련 거래 부활이 예상되면서 아시아 주식이 상승할 것으로 보인다. 다만 반도체업체 마이크론의 수익 가이던스가 일부 예상을 하회했다. 채권은 하락세를 보이고 있다.",
+    "stocks": [
+      {
+        "code": "MU",
+        "name": "Micron Technology Inc.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "1e97b80b8b",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+    "time": "08:00",
+    "summary": "홍콩금융관리국(HKMA)이 출시 예정인 오프쇼어 위안화 유동성 공급 도구가 높은 차입비용과 복잡한 설정 절차로 인해 출시 초기 수요가 제한될 것으로 예상된다. 시장 참여자들은 이러한 요인들이 은행들의 관심을 떨어뜨릴 것으로 보고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "3e3d65ba26",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Japan’s Listed Companies Set for Biggest Decline Since 2013",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013",
+    "time": "07:50",
+    "summary": "일본의 상장 기업 수가 주주 행동주의와 자본 효율성 개선 압력에 따른 대규모 인수합병 물결로 인해 3년 연속 감소할 것으로 예상된다. 이는 2013년 이후 최대 규모의 감소로, 일본 주식시장의 구조적 변화를 나타낸다.",
+    "stocks": []
+  },
+  {
+    "id": "566233a50e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "New York or Nowhere Co-Founder on Growth Strategy",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/new-york-or-nowhere-co-founder-on-growth-strategy-video",
+    "time": "07:11",
+    "summary": "New York or Nowhere의 공동 창립자 Quincy Moore가 Bloomberg에 출연하여 회사의 창립 배경, 뉴욕 닉스 등 팀과의 협업, 그리고 향후 성장 계획에 대해 논의했다. 이 인터뷰는 회사의 비즈니스 전략과 확장 방향에 대한 인사이트를 제공한다.",
+    "stocks": []
+  },
+  {
+    "id": "8740ccf770",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
+    "time": "07:10",
+    "summary": "호주달러가 예상을 뛰어넘는 고용 데이터와 위험자산 선호 현상에 힘입어 7월 이후 최대 낙폭을 기록했다. 글로벌 주식시장의 상승세가 호주 경제 지표와 함께 호주달러 강세를 견인했다.",
+    "stocks": []
+  },
+  {
+    "id": "be5f399f5d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
+    "time": "06:29",
+    "summary": "마이크론이 기록적인 실적에도 불구하고 주가가 하락했다. 칩 업종이 사상 최고의 랠리를 펼치는 가운데 개별 종목의 호재가 주가에 반영되지 못하는 모습을 보이고 있다.",
+    "stocks": [
+      {
+        "code": "MU",
+        "name": "Micron Technology",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6ebfbadd83",
+    "market": "us",
+    "source": "CNBC",
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "time": "04:40",
+    "summary": "시카고 연방준비제도 이사장 굴즈비가 AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고했습니다. 한편 에너지와 관세로 인한 물가 상승이 약해지는 징후가 나타나고 있다고 덧붙였습니다.",
+    "stocks": []
+  }
+]
