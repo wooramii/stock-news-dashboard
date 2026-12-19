@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:39+09:00",
+  "updatedAt": "2026-12-20T08:37+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -1265,6 +1265,11 @@
     {
       "code": "340360",
       "name": "다보링크",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "0012G0",
+      "name": "다비오",
       "market": "KOSDAQ"
     },
     {

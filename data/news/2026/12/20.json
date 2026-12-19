@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1d0355a8b8",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
+    "link": "https://www.hankyung.com/article/2026121896566",
+    "time": "07:26",
+    "summary": "코스피가 '산타랠리'라 불리는 연말 상승장에 돌입하고 있습니다. 증권가에서는 코스피가 5800선까지 도달할 것으로 전망하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "84257dd239",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+    "time": "05:00",
+    "summary": "헤지펀드가 AI 관련 기업채 매입에서 더 큰 역할을 하고 있습니다. 월스트리트가 사상 최대 규모의 AI 관련 채권 발행 물량을 빠르게 흡수할 수 있는 투자자들에게 의존하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "49b39f5032",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+    "time": "03:06",
+    "summary": "Bloomberg가 제공하는 'Pointed'는 뉴스 퀴즈 형식에 전략적 요소를 더한 프로그램으로, 단순한 뉴스 지식뿐 아니라 답변에 대한 확신도를 테스트한다. Bloomberg 진행자들과 함께 플레이할 수 있으며 Bloomberg.com에서 직접 참여 가능하다.",
+    "stocks": []
+  },
+  {
+    "id": "bacfd38284",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+    "time": "02:20",
+    "summary": "트럼프의 아시아 정책, 루이지 망지오네의 선고, '던즈 데이' 도래 등 주말의 주요 뉴스를 다룬다. 뉴욕에서 생중계되는 프로그램으로 국가안보 전문가들이 참여해 시장 종료 후 주요 뉴스에 대한 명확한 해석과 맥락을 제시한다.",
+    "stocks": []
+  },
+  {
+    "id": "1274be8a95",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+    "time": "00:00",
+    "summary": "12월 초 암호화폐 주식이 수년 만에 최저치로 하락했으며, 비트코인은 2024년 선거 이후 얻었던 모든 수익을 잃었다. 암호화폐 산업이 해킹, AI 우려, 정치적 영향 등 여러 도전에 직면해 있다.",
+    "stocks": [
+      {
+        "code": "BIT",
+        "name": "Bitcoin",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
