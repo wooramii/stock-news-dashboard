@@ -1,0 +1,224 @@
+[
+  {
+    "id": "98db6d4c0d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마켓라이브] 12월 21일 증시",
+    "link": "https://www.hankyung.com/article/202612211742i",
+    "time": "08:17",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "237a7c58ee",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"큐로셀, '림카토' 본격 상업화…매출 잠재력 주목\"-상상인",
+    "link": "https://www.hankyung.com/article/2026122116586",
+    "time": "07:55",
+    "summary": "큐로셀이 'RIM4CAT(림카토)'의 본격적인 상업화를 추진하고 있으며, 이 제품의 매출 잠재력이 주목받고 있다. 상상인이 큐로셀의 림카토 사업화를 긍정적으로 평가하고 있다.",
+    "stocks": [
+      {
+        "code": "372320",
+        "name": "큐로셀",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "97da8adf94",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "미국 AI·광통신·반도체 ETF 수익률 '쑥'…자금은 지수형·파킹 상품으로",
+    "link": "https://www.hankyung.com/article/202612189348i",
+    "time": "07:31",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "01079f9338",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
+    "link": "https://www.hankyung.com/article/2026122116236",
+    "time": "07:12",
+    "summary": "텐센트가 YG 엔터테인먼트의 주식을 전량 매각했다고 보도되었으나, 증권가에서는 반전 분석을 내놓고 있다. 이는 YG의 주가와 경영에 미칠 영향에 대한 시장의 엇갈린 평가를 반영하고 있다.",
+    "stocks": [
+      {
+        "code": "037270",
+        "name": "YG PLUS",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "cb7a872368",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "AI 공포에도 \"코스피 지금이 싸다\"…전문가 주목한 종목 보니 [2027 증시를 묻다]",
+    "link": "https://www.hankyung.com/article/2026121140016",
+    "time": "06:30",
+    "summary": "AI에 대한 우려에도 불구하고 현물 코스피는 현재 저평가되어 있다는 전문가 의견이 제시되고 있습니다. 2027년 증시 전망을 분석하며 투자 기회가 있는 종목들에 주목하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "0f7a6f63a8",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“이달 9조 팔아치운 외국인 돌아올까”…코스피 산타랠리, 이번주 분수령",
+    "link": "https://www.mk.co.kr/news/stock/12238888",
+    "time": "08:08",
+    "summary": "외국인이 11거래일 연속 매도하며 이달 9.5조원을 순매도했으나, AI 거품론에도 불구하고 코스피가 5100선을 회복했다. 증권가는 이번주를 코스피 방향성을 결정할 분수령으로 보고 있으며, 4800~5800 범위의 변동성을 예상하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "14b87bbdf2",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“램프 팔고 로봇에 힘 싣는다”…현대모비스 목표가 55만원 유지",
+    "link": "https://www.mk.co.kr/news/stock/12238870",
+    "time": "07:34",
+    "summary": "하나증권이 현대모비스의 목표가를 55만원으로 유지하기로 했다. 현대모비스는 1조6000억원의 주식매수청구권 행사 부담에도 불구하고 램프 사업 매각을 예정대로 추진하여 미래 성장 사업 중심으로 사업 구조를 재편할 계획이다.",
+    "stocks": [
+      {
+        "code": "012330",
+        "name": "현대모비스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "a968aa7da2",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "올해 34% 급락한 현대차 저가 매수 기회일까 … CES에서 따져볼 체크 포인트",
+    "link": "https://www.mk.co.kr/news/stock/12238577",
+    "time": "06:30",
+    "summary": "현대차 주가가 올해 34% 급락하며 저가 매수 기회 여부에 대한 관심이 높아지고 있다. 1월 40만6000원에서 12월 26만6000원으로 하락한 현대차의 실적을 CES 발표와 연결해 분석할 필요가 있다.",
+    "stocks": [
+      {
+        "code": "005380",
+        "name": "현대자동차",
+        "market": "kr",
+        "chg": -34.0
+      }
+    ]
+  },
+  {
+    "id": "74b0ae42cd",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+    "link": "https://www.mk.co.kr/news/stock/12238855",
+    "time": "06:06",
+    "summary": "연말 산타랠리의 성사 여부가 미국의 물가 발표와 같은 경제 이벤트에 달려있다는 내용의 뉴스이다. 나스닥100과 앤트로픽이 언급되며, 이번주 주요 경제 지표 발표가 시장에 미칠 영향에 주목하고 있다.",
+    "stocks": [
+      {
+        "code": "QQQ",
+        "name": "나스닥100",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "5e166a9ce6",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“노후자금 5억, 반토막 될 뻔”…증시 폭락해도 연금 지켜준다는 이 펀드",
+    "link": "https://www.mk.co.kr/news/stock/12238854",
+    "time": "05:49",
+    "summary": "증시 폭락 시에도 노후자금을 보호할 수 있는 TDF(Target Date Fund)와 주식형 ETF 활용 전략을 소개하는 기사입니다. 한투운용 연금담당자는 2030세대를 위해 AI 밸류체인 투자를 추천하며, 은퇴 후에도 20년 이상의 장기 관점이 필요하다고 강조합니다.",
+    "stocks": []
+  },
+  {
+    "id": "3f97a8877c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 21",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+    "time": "08:05",
+    "summary": "이란이 중동 해상 운송에 대한 공격을 강화하고 이란 지원 후티 반군이 사우디아라비아 항구를 공격함에 따라 유가가 상승했다. 중동 지역의 지정학적 긴장이 석유 시장에 직접적인 영향을 미치고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "172d1aca69",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Futures Advance as Chip Curbs Cloud AI Rally: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+    "time": "07:04",
+    "summary": "미국 선물지수가 소폭 상승했으나, 중국의 AI 기술 접근을 제한하려는 새로운 법안이 아시아 주식의 랠리를 억제할 것으로 우려되고 있습니다. 칩 관련 규제가 AI 주도의 주가 상승을 제한할 가능성이 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "50dff6380d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+    "time": "05:00",
+    "summary": "미국 채권 시장이 연말 휴장 이후 1월의 물가와 고용 지표를 주목하고 있으며, 이 데이터가 10년물 수익률이 5% 수준을 유지할지 결정할 것으로 예상된다. 연방준비제도의 2027년 금리 인하 전망이 이번 경제 지표에 따라 달라질 것으로 보인다.",
+    "stocks": []
+  },
+  {
+    "id": "369b9593b3",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
+    "time": "02:00",
+    "summary": "JD Vance가 중간선거 패배로 비판을 받고 있으며, 시장은 2027년을 향해 전망하고 있다. 주말의 주요 뉴스를 명확한 맥락과 함께 분석하는 시간이 진행되었다.",
+    "stocks": []
+  },
+  {
+    "id": "8eb90da597",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
+    "time": "01:41",
+    "summary": "민주당의 글렌 아이비 하원의원은 하워드 루트닉 상무장관의 사임을 촉구하며, AI 칩 수출 규제 강화와 엔비디아 논란과 관련된 기업 책임성 강화를 요구했습니다. 또한 미국의 카리브해 보트 군사 공격에 대한 의회 감시 필요성을 주장했습니다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "fc4c396d9f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+    "time": "00:48",
+    "summary": "PIMCO의 토니 크레센치 임원은 2027년 채권에 대한 긍정적 전망을 제시했으며, 경제성장 둔화, 인플레이션 완화, 연준의 케빈 워시 의장의 통화정책에 대한 신뢰를 근거로 들었다. AI 인프라 채무에 대해서도 긍정적인 견해를 나타냈다.",
+    "stocks": []
+  },
+  {
+    "id": "8f4bd9b885",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Jeeves of New York on the Hidden Cost of Luxury Fashion",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/jeeves-of-new-york-on-the-hidden-cost-of-luxury-fashion-video",
+    "time": "00:30",
+    "summary": "뉴욕의 고급 의류 관리 전문업체 Jeeves of New York의 경영진들이 럭셔리 패션의 숨겨진 비용에 대해 논의했다. 고급 의류의 내구성 저하, 복잡한 세탁 과제, 높은 가격이 반드시 우수한 품질을 보장하지 않는다는 점을 지적했다.",
+    "stocks": []
+  },
+  {
+    "id": "672b47b265",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "What We Learned About AI in 2026",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+    "time": "00:04",
+    "summary": "2026년은 AI 분야에서 사상 최대 규모의 투자와 시장 변동성이 함께 나타났고, 버블에 대한 우려가 커지는 불안정한 해였다. 하버드 경제학 교수는 미국 일자리 시장에 대해 우려를 표하고 있으며, 시장에서는 AI를 둘러싼 치열한 경쟁이 벌어지고 있다.",
+    "stocks": []
+  }
+]
