@@ -1,0 +1,249 @@
+[
+  {
+    "id": "c314279797",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"美 핵심광물 공급망으로 고려아연 부각, 주가 120만원 목표\"",
+    "link": "https://www.hankyung.com/article/202612224767i",
+    "time": "10:30",
+    "summary": "미국의 핵심광물 공급망 확보 움직임 속에서 고려아연이 주목받고 있다. 고려아연은 미국의 전략적 광물 수급 파트너로서 가치가 높아지고 있으며, 주가 목표가 120만원으로 제시되고 있다.",
+    "stocks": [
+      {
+        "code": "010130",
+        "name": "고려아연",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "b8e344e3ea",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "내년 신흥국 증시, 다시 전고점 찍을까…JP모건이 찍은 '이 국가들'",
+    "link": "https://www.hankyung.com/article/202612176468i",
+    "time": "10:00",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "74f596491b",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"바이오톡스텍, 3분기 흑자전환…주주보호 과제\"-독립리서치R",
+    "link": "https://www.hankyung.com/article/2026122246366",
+    "time": "09:51",
+    "summary": "바이오톡스텍이 3분기에 흑자전환을 달성했다. 다만 주주보호가 과제로 지적되고 있다.",
+    "stocks": [
+      {
+        "code": "086040",
+        "name": "바이오톡스텍",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "f065c37d46",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
+    "link": "https://www.hankyung.com/article/2026122246096",
+    "time": "09:46",
+    "summary": "미국이 중국에 대한 반도체 수출규제를 강화하면서 삼성전자와 SK하이닉스가 함께 약세를 보이고 있다. 미국의 규제 강화가 한국 반도체 기업들의 중국 시장 진출에 부정적 영향을 미치고 있는 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "855f94365c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장시황] 美 대중 반도체 수출 통제 여파...코스피 1%대 하락",
+    "link": "https://www.hankyung.com/article/202612224589i",
+    "time": "09:40",
+    "summary": "미국의 중국에 대한 반도체 수출 통제 조치가 영향을 미치면서 코스피가 1%대 하락했다. 반도체 업계의 불확실성이 증가하고 있는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "03a1ed0181",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"비트코인 다 팔았다\" 결단에…주가 30% 폭등한 '이 종목'",
+    "link": "https://www.hankyung.com/article/2026122244556",
+    "time": "09:27",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "78d09fafa4",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
+    "link": "https://www.hankyung.com/article/2026122244816",
+    "time": "09:17",
+    "summary": "미국의 반도체 수출통제 강화로 코스피가 약세를 보였으며, 코스닥도 1%대 하락했다. 한국 증시 전반이 미국의 대중국 반도체 규제 강화에 영향을 받았다.",
+    "stocks": []
+  },
+  {
+    "id": "f392ac2582",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "데스틴파워, 코스닥 상장 첫날 공모가 대비 183% 급등",
+    "link": "https://www.hankyung.com/article/2026122244496",
+    "time": "09:08",
+    "summary": "데스틴파워가 코스닥 상장 첫날 공모가 대비 183% 급등했다. 이는 상장 초기 강한 수급 관심을 반영한 결과다.",
+    "stocks": []
+  },
+  {
+    "id": "ff4db8ed4f",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "같은 'TDF2030'인데 주식 비중 40%P 차…3분기 손실 폭 가른 건 '주식'",
+    "link": "https://www.hankyung.com/article/202612176903i",
+    "time": "09:00",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "dc7df38224",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "IFRS18 착시효과 커질수록…지주사 체력 보려면 '숨은 배당수익' 봐야",
+    "link": "https://www.hankyung.com/article/202612224393i",
+    "time": "08:56",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "a0bed52f1d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Chip Stocks Fall as AI Trade Doubts Remain: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+    "time": "07:06",
+    "summary": "미국 반도체 주가의 하락으로 아시아 반도체 기업들의 주가도 연쇄 하락했다. AI 반도체 호황의 지속성에 대한 의문이 시장에 대두되고 있다. 달러화는 주요 통화 대비 소폭 상승했다.",
+    "stocks": []
+  },
+  {
+    "id": "34ee828a96",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 22",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+    "time": "08:02",
+    "summary": "유가가 상승세를 유지하고 있으며, 중동 선박 공격과 이스라엘 신임 지도자와 트럼프 대통령의 회담이 주요 관심사다. 지정학적 긴장이 에너지 시장에 영향을 미치고 있는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "c514f09dcd",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+    "time": "10:00",
+    "summary": "인도의 최신 항공사 Akasa Air는 향후 2년 내 항공기 추가 주문을 계획하고 있으며, 2030년까지 기업공개(IPO)를 목표로 하고 있다. IndiGo와 Air India의 지배력에 도전하기 위해 인도 국내선 시장 확대에 나서고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "b6455fa174",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+    "time": "08:45",
+    "summary": "에너지 가격 상승으로 인한 인플레이션 우려가 증가하면서 금값이 하락세를 유지하고 있습니다. 미국 국채 수익률이 상승하고 연방준비제도의 추가 금리 인상 가능성이 높아지면서 금에 대한 약세 압력이 계속되고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "ea7cb11ba9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+    "time": "08:00",
+    "summary": "한국 정부가 주식시장 활성화를 위해 메리츠금융그룹의 CEO를 주목하고 있다. 메리츠금융은 1,800% 이상의 주가 상승률을 기록했으며, CEO는 소수 주주의 주식 가치가 대주주와 동등하다는 경영 철학을 강조하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "0fd93972c8",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+    "time": "08:00",
+    "summary": "중동 전쟁으로 인한 액화천연가스(LNG) 수급 긴축 속에서도 업계가 3,000억 달러 규모의 새로운 공급 투자를 진행하고 있다. 이러한 대규모 투자로 인해 현재의 공급 부족이 과잉 공급 상태로 바뀔 위험이 커지고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "35499d8557",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+    "time": "04:58",
+    "summary": "일론 머스크와 SpaceX가 트럼프 계좌를 통해 미국 어린이들에게 주식을 배분하기 시작했다. 이는 200억 달러를 초과할 수 있는 약속 이행으로, 역사상 최대 규모의 자선 기부 중 하나가 될 것으로 예상된다.",
+    "stocks": [
+      {
+        "code": "TSLA",
+        "name": "Tesla",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "RKLB",
+        "name": "Rocket Lab USA",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "632ea4944f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+    "time": "00:30",
+    "summary": "Anthropic의 주가가 월요일에 하락했다. 이는 나스닥 100 지수 편입을 앞두고 6일간 33% 상승한 랠리 이후 투자자들이 익절하면서 발생한 것이다.",
+    "stocks": [
+      {
+        "code": "ANTHROPIC",
+        "name": "Anthropic",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "79b7b31407",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
+    "time": "05:50",
+    "summary": "뉴스질랜드 준중앙은행(RBNZ)의 총재 Anna Breman은 약세를 보이는 뉴질랜드 달러(키위달러)가 인플레이션 퇴치에 방해가 되고 있다고 지적했습니다. 키위달러는 지난주 17년래 최저치를 기록했으며, 이는 중앙은행의 통화정책 운영을 복잡하게 만들고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "787f61e799",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Odd Lots: Why the T-34 Tank Is So Important in World History",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/odd-lots-why-t-34-tank-is-so-important-in-world-history-video",
+    "time": "05:49",
+    "summary": "역사학자 애덤 투즈가 조 와이젠탈과 트레이시 앨러웨이와 함께 블룸버그의 '오드 롯츠' 팟캐스트에 출연하여 나치 전시 경제와 T-34 탱크의 역사적 중요성에 대해 논의했다. 이 대담은 뉴욕의 시티 위너리에서 실시간으로 녹화되었다.",
+    "stocks": []
+  }
+]
