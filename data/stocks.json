@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:28+09:00",
+  "updatedAt": "2026-12-23T09:51+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -5270,6 +5270,11 @@
     {
       "code": "226590",
       "name": "엠디바이스",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "0159M0",
+      "name": "엠디에스코리아",
       "market": "KOSDAQ"
     },
     {

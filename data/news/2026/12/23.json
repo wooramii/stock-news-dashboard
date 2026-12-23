@@ -1,0 +1,282 @@
+[
+  {
+    "id": "f19bfe9728",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美반도체주 급락에도 코스피 상승 출발…삼성전자·하이닉스 강세",
+    "link": "https://www.hankyung.com/article/2026122369476",
+    "time": "09:18",
+    "summary": "미국 반도체주가 급락했지만 코스피는 상승 출발했다. 삼성전자와 하이닉스 등 한국 반도체주들이 강세를 보였다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "eb7810f392",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "엠디에스코리아, 상장 첫날 장 초반 100%대 '급등'",
+    "link": "https://www.hankyung.com/article/2026122369416",
+    "time": "09:12",
+    "summary": "엠디에스코리아가 상장 첫날 장 초반에 100%대의 급등을 기록했다. 신규 상장 종목으로서 강한 수급 관심을 받으며 큰 폭의 상승률을 보였다.",
+    "stocks": [
+      {
+        "code": "338100",
+        "name": "NH프라임리츠",
+        "market": "kr",
+        "chg": 100.0
+      }
+    ]
+  },
+  {
+    "id": "975c617071",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "초고수들, LG전자·SK하이닉스 '콕'…코스피 곱버스 발빠르게 차익실현",
+    "link": "https://www.hankyung.com/article/202612236803i",
+    "time": "08:53",
+    "summary": "초고수 투자자들이 LG전자와SK하이닉스 등 대형주에 집중 투자하고 있다. 코스피 고점 돌파 이후 차익실현 움직임이 활발해지고 있다.",
+    "stocks": [
+      {
+        "code": "066570",
+        "name": "LG전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "62b298116b",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "올해 많이 울었던 한국 증시에 산타는 올까…\"온다면 코스피보단 코스닥\"",
+    "link": "https://www.hankyung.com/article/202612236786i",
+    "time": "08:35",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "eb2e48d5f7",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오늘의 증권가 콜] 대한항공·한국타이어, 유가 하락과 원가 절감 기대에 목표주가 상향",
+    "link": "https://www.hankyung.com/article/202612236754i",
+    "time": "08:21",
+    "summary": "유가 하락으로 인한 원가 절감 기대감이 높아지면서 대한항공과 한국타이어의 목표주가가 상향 조정되었다. 두 종목 모두 에너지 비용 감소의 긍정적 영향을 받을 것으로 예상된다.",
+    "stocks": [
+      {
+        "code": "003490",
+        "name": "대한항공",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "161390",
+        "name": "한국타이어앤테크놀로지",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "b044518883",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마켓라이브] 12월 23일 증시",
+    "link": "https://www.hankyung.com/article/202612236747i",
+    "time": "08:17",
+    "summary": "뉴스 원문이 제공되지 않았습니다.",
+    "stocks": []
+  },
+  {
+    "id": "1c0eb3e6b3",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"수급 풀리면 상승랠리 재개…주주환원이 외국인 매도 이겨낼 것\"",
+    "link": "https://www.hankyung.com/article/202612224817i",
+    "time": "08:16",
+    "summary": "원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "aeb79628c4",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"대한항공, 합병·유가하락에 내년 호실적 기대…목표가↑\"-하나",
+    "link": "https://www.hankyung.com/article/2026122366786",
+    "time": "07:46",
+    "summary": "하나금융투자가 대한항공에 대해 내년 호실적을 기대하며 목표가를 상향조정했다. 합병과 유가하락이 긍정적 요인으로 작용할 것으로 예상된다.",
+    "stocks": [
+      {
+        "code": "003490",
+        "name": "대한항공",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "31ba092de9",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
+    "link": "https://www.hankyung.com/article/2026122366606",
+    "time": "07:37",
+    "summary": "미국의 반도체통제법으로 인해 엔비디아의 신용등급이 강등되었다. 이에 따라 나스닥지수가 1.08% 하락했다.",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "엔비디아",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "CCMP",
+        "name": "나스닥",
+        "market": "us",
+        "chg": -1.08
+      }
+    ]
+  },
+  {
+    "id": "6c8c12e0bc",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'AI 투자'가 바꾸는 산업지도…다음 수혜 산업 분석해보니",
+    "link": "https://www.hankyung.com/article/202612225692i",
+    "time": "07:00",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "e970369230",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "More Australians Selling Homes at Loss",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+    "time": "09:36",
+    "summary": "호주의 부동산 시장이 급락하면서 주택을 손실 가격에 팔아야 하는 호주인들이 증가하고 있다. 지난 9월까지 3개월간 거래의 5% 이상이 매입 가격보다 낮은 가격에 이루어진 것으로 나타났다.",
+    "stocks": []
+  },
+  {
+    "id": "b57817ff40",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+    "time": "07:05",
+    "summary": "도널드 트럼프 미국 대통령이 반도체 수출 규제를 강화하는 의회 법안에 회의적 입장을 보이면서 아시아 주식이 상승하고 미국 선물도 올랐다. 칩 수출 통제 완화 신호에 시장이 긍정 반응을 보였다.",
+    "stocks": []
+  },
+  {
+    "id": "decd6774b2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 23",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+    "time": "08:02",
+    "summary": "유가가 화요일 3% 이상 급등한 후 안정세를 보이고 있습니다. 중동 해역의 해운 공격 증가로 인한 공급 차질 우려가 유가를 지탱하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "2df46e2fa2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+    "time": "08:55",
+    "summary": "금(Gold)이 3일 연속 하락세를 이어가고 있으며, 유가 상승과 연방준비제도의 추가 금리 인상 우려가 금값 하락의 주요 요인이다. 유가 상승으로 인한 인플레이션 위험이 심화되면서 금에 대한 수요가 감소하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "dd1f565e76",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+    "time": "07:39",
+    "summary": "KB Home이 2027년 첫 분기에 높은 차입 비용과 약한 수요로 인해 매출이 감소할 것으로 예상되며 기대치를 하회할 것으로 보인다. 모기지 금리가 높은 수준을 유지하면서 주택 건설 업체의 실적 부진이 예상된다.",
+    "stocks": [
+      {
+        "code": "KBH",
+        "name": "KB Home",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "66d4935149",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
+    "time": "07:38",
+    "summary": "Tanger의 CEO Stephen Yalof는 인플레이션, 높은 유가, 관세 영향에도 불구하고 소비자들이 계속해서 Tanger 매장을 방문하고 휴일 시즌에 지출하고 있다고 밝혔습니다. Nordstrom Rack의 매력적인 가격대의 인기 브랜드들이 Tanger의 주요 성장 전략이며, 최근 여러 Nordstrom Rack 매장을 추가했습니다.",
+    "stocks": [
+      {
+        "code": "SKT",
+        "name": "Tanger Factory Outlet Centers",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "67c2fb34a9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "What China Is Doing to Save Its Stock Market",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+    "time": "07:00",
+    "summary": "중국 정부가 AI 야심을 추진하기 위한 주요 자금 조달 수단인 주식시장을 지원하기 위해 노력을 강화하고 있습니다. '국가대팀'이라 불리는 정부 주도 세력이 투자자 신뢰를 회복할 수 있을지가 관심사입니다.",
+    "stocks": []
+  },
+  {
+    "id": "52a04d537f",
+    "market": "us",
+    "source": "CNBC",
+    "title": "Christmas tree indicator points to cautious consumer spending",
+    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+    "time": "00:27",
+    "summary": "크리스마스 트리 구매 지표에서 연말 소비심리가 위축되는 신호가 감지되었다. 초반 부진했던 트리 판매가 후반 급증으로 회복되었으나, 소비자들의 신중한 소비 태도가 나타나고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "80e900f2c2",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'공포에 던지지 마라'…코스피 7500 전망한 전문가의 조언 [2027 증시를 묻다]",
+    "link": "https://www.hankyung.com/article/2026121506776",
+    "time": "06:30",
+    "summary": "전문가는 2027년 코스피가 7500 수준까지 오를 수 있다고 전망했습니다. 시장 변동성에 공포심을 갖지 말고 장기 관점에서 투자할 것을 조언하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "e5a45c4967",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피 잔치에 소외됐는데…증권가서 나온 '역발상 매수론' [종목+]",
+    "link": "https://www.hankyung.com/article/2026122257106",
+    "time": "06:30",
+    "summary": "",
+    "stocks": []
+  }
+]
