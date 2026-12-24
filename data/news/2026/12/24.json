@@ -1,0 +1,236 @@
+[
+  {
+    "id": "de42b4467c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장시황] 미중 무역 휴전 연장…코스피, 이틀 연속 반등",
+    "link": "https://www.hankyung.com/article/202612249790i",
+    "time": "09:28",
+    "summary": "미중 무역 휴전이 연장되면서 긍정적 시장 심리가 조성되었다. 코스피가 이틀 연속 반등하며 상승세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "2658086149",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "애플·삼성에 부품 팔더니…로봇 타고 주가 19% 껑충 뛴 회사",
+    "link": "https://www.hankyung.com/article/2026122498386",
+    "time": "09:23",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "bbc016fcde",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "제논, 코스닥 상장 첫날 장 초반 170% 급등",
+    "link": "https://www.hankyung.com/article/2026122498306",
+    "time": "09:19",
+    "summary": "제논이 코스닥에 상장한 첫날 장 초반에 170% 급등했다. 상장 초반 강한 수급세를 보여주고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "f9bb634a21",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 장 초반 1% 가까이 상승…5270선",
+    "link": "https://www.hankyung.com/article/2026122497936",
+    "time": "09:13",
+    "summary": "코스피가 장 초반 1% 가까이 상승하며 5270선을 기록했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "10ae44c98e",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "삼성물산 등 5개 배당주 208억 담았다…여의도 '큰손'의 선택",
+    "link": "https://www.hankyung.com/article/202612249667i",
+    "time": "09:02",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "947e3c055f",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'1290조' 역대급 전망에 들썩…개미들 다시 몰려드는 종목 [피지컬AI 증시 밸류체인 대해부 上]",
+    "link": "https://www.hankyung.com/article/2026122373086",
+    "time": "09:00",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 내용이 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "db08699785",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'美·中 휴전 연장'이 살린 연말 랠리…반도체·사이버보안株 오름세",
+    "link": "https://www.hankyung.com/article/202612249633i",
+    "time": "08:48",
+    "summary": "미국과 중국의 휴전 연장으로 시장 심리가 개선되면서 연말 랠리가 나타나고 있습니다. 이러한 호재 속에서 반도체와 사이버보안 관련 주식들이 상승세를 보이고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "5ee7407c63",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오늘의 증권가 콜] 하나마이크론 '매수' 하라면서 목표주가는 '뚝'",
+    "link": "https://www.hankyung.com/article/202612249547i",
+    "time": "08:28",
+    "summary": "증권가가 하나마이크론에 대해 매수 의견을 제시하면서도 목표주가를 인하했다. 이는 단기적 약세 가능성을 반영한 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "067310",
+        "name": "하나마이크론",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2ef1d41f47",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "올해 40% 하락한 K-방산, 내년 반등 키워드는 '중동'",
+    "link": "https://www.hankyung.com/article/202612249529i",
+    "time": "08:20",
+    "summary": "올해 K-방산 업종이 40% 하락한 가운데, 내년 반등의 주요 키워드로 중동이 주목받고 있다. 중동 지역의 지정학적 긴장과 방위력 강화 수요가 한국 방산업체들의 성장 기회가 될 것으로 예상된다.",
+    "stocks": []
+  },
+  {
+    "id": "9d6a74e24e",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마켓라이브]12월 24일 증시",
+    "link": "https://www.hankyung.com/article/202612249536i",
+    "time": "08:10",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "e8fecdcf39",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+    "time": "07:23",
+    "summary": "아시아 주식시장이 미국 기술주 랠리와 미중 무역협상 6개월 연장으로 상승했습니다. 반도체 수출 규제 강화 우려에도 불구하고 긍정적 뉴스가 시장을 주도했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "abd7635375",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+    "time": "09:06",
+    "summary": "금은 11월 미국 소비지출 증가로 인한 연방준비제도(Fed)의 금리 인상 경로 평가에 따라 소폭 상승을 유지하고 있다. 인플레이션 데이터는 향후 Fed의 정책 방향을 판단하는 중요한 단서로 작용하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "2c51972775",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 24",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+    "time": "08:10",
+    "summary": "유가가 수요일 약 4% 하락 이후 안정세를 보이고 있습니다. 중동 해운 위협을 둘러싼 거래자들의 평가가 진행 중입니다.",
+    "stocks": []
+  },
+  {
+    "id": "e1739ec8fc",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+    "time": "07:16",
+    "summary": "모건스탠리의 개인자산관리 담당자 캐시 엔트위슬은 현재 주식시장이 재정렬되고 있으며, S&P 500 지수가 2027년 말 8,700에 도달할 것으로 예측했다. 이는 향후 몇 년간 주식시장이 상당한 상승을 보일 것임을 시사한다.",
+    "stocks": [
+      {
+        "code": "^GSPC",
+        "name": "S&P 500",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "42fbce7b75",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
+    "time": "06:25",
+    "summary": "매사추세츠 주지사 모라 힐리가 트럼프 대통령의 연방 학교 선택 프로그램에 참여하기로 동의했다. 다만 주의 참여 시점을 2028년으로 연기하기로 결정했다.",
+    "stocks": []
+  },
+  {
+    "id": "dc90e1583d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+    "time": "05:19",
+    "summary": "MUFG(미쓰비시UFJ금융그룹)는 연방준비제도(Fed)의 금리 인하로 인해 2027년 말 미국 2년물 국채 수익률이 3.75%까지 하락할 것으로 예측했다. 이는 Fed의 금리 인하 정책이 채권 수익률에 직접적인 영향을 미칠 것임을 시사한다.",
+    "stocks": [
+      {
+        "code": "MTU",
+        "name": "Mitsubishi UFJ Financial Group",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "2bb9644d6f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
+    "time": "05:00",
+    "summary": "호주의 주요 연금펀드 투자 담당자들이 글로벌 사이버공격 급증으로 인해 기업들이 디지털 방어 비용 증가로 수익성이 악화될 것으로 경고했다. 사이버보안 지출 증가가 기업 수익에 부정적 영향을 미칠 수 있다는 우려가 제기되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "11e1cee9f9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
+    "time": "02:53",
+    "summary": "Pepper International의 CEO Carol Pepper는 2027년을 앞두고 금리 경로의 불확실성이 투자자들이 직면한 가장 큰 위험 중 하나라고 지적했습니다. 추가 금리 인상 가능성과 기술주의 조정 위험이 시장에 거친 흐름을 가져올 수 있다는 우려를 제시했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "352e5e20e7",
+    "market": "us",
+    "source": "CNBC",
+    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+    "time": "00:56",
+    "summary": "피ム코의 제롬 슈나이더는 고수익 채권 ETF가 변동성이 큰 주식시장을 헤쳐나가기 위한 전략적 도구라고 평가했습니다. 고정수익 ETF는 투자자들이 시장 변동성에 대응할 수 있는 핵심 수단으로 제시되고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "6c77e3323a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"자사주 소각도 배당세 혜택 기준에 포함\"…삼전닉스 재평가 기대",
+    "link": "https://www.hankyung.com/article/2026122494536",
+    "time": "07:42",
+    "summary": "자사주 소각이 배당세 혜택 기준에 포함될 것으로 예상되면서 삼성전자와 SK하이닉스 등 자사주 소각을 추진 중인 반도체 기업들의 재평가가 기대되고 있다. 이는 주주환원 정책이 더욱 유리해질 수 있음을 의미한다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  }
+]

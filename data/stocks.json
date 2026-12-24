@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:51+09:00",
+  "updatedAt": "2026-12-24T09:59+09:00",
   "source": "KRX KIND",
   "stocks": [
     {
@@ -5514,7 +5514,7 @@
     },
     {
       "code": "342870",
-      "name": "오아",
+      "name": "오아투엑스",
       "market": "KOSDAQ"
     },
     {
@@ -5710,6 +5710,11 @@
     {
       "code": "079000",
       "name": "와토스코리아",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "114630",
+      "name": "우노머티리얼즈",
       "market": "KOSDAQ"
     },
     {
@@ -6710,6 +6715,11 @@
     {
       "code": "361390",
       "name": "제노코",
+      "market": "KOSDAQ"
+    },
+    {
+      "code": "0158J0",
+      "name": "제논",
       "market": "KOSDAQ"
     },
     {
@@ -8315,11 +8325,6 @@
     {
       "code": "041020",
       "name": "폴라리스오피스",
-      "market": "KOSDAQ"
-    },
-    {
-      "code": "114630",
-      "name": "폴라리스우노",
       "market": "KOSDAQ"
     },
     {
