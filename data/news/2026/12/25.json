@@ -1,0 +1,229 @@
+[
+  {
+    "id": "c9e87d4999",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+    "link": "https://www.hankyung.com/article/202612241223i",
+    "time": "09:04",
+    "summary": "삼성전자와 SK하이닉스가 반도체 시장 전망에 따라 상반된 투자 전략을 펼치고 있습니다. 삼성전자는 주식을 매도하는 반면 SK하이닉스는 매수하고 있어 두 반도체 업계 리더의 경영 방침이 엇갈리고 있습니다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "3db22a3de9",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
+    "link": "https://www.hankyung.com/article/202612241217i",
+    "time": "09:01",
+    "summary": "5월에 주식을 매수한 임원의 90%가 손실을 기록한 반면, 11월 시장 공포 속에 주식을 사들인 임원의 75%는 수익을 올렸다. 이는 타이밍에 따른 투자 수익률의 큰 차이를 보여주는 사례다.",
+    "stocks": []
+  },
+  {
+    "id": "71a9cb06eb",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?",
+    "link": "https://www.hankyung.com/article/202612240972i",
+    "time": "08:30",
+    "summary": "현대건설이 성탄절에 '디에이치 반포124' 프로젝트를 공개했다. 이 프로젝트는 대형 주거 단지로 내년 시장 반응이 주목되고 있다.",
+    "stocks": [
+      {
+        "code": "000720",
+        "name": "현대건설",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "15bb36009e",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+    "link": "https://www.hankyung.com/article/202612251783i",
+    "time": "07:41",
+    "summary": "트럼프 대통령이 수출통제법에 서명하면서 반도체 업종이 약세를 보였으나, 전반적인 산타 랠리 현상은 지속되고 있다. 수출통제 정책이 반도체 산업에 단기적 부담을 주고 있지만, 시장의 상승 흐름은 계속되는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "d05676c6a2",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
+    "link": "https://www.hankyung.com/article/2026122517667",
+    "time": "07:22",
+    "summary": "미국 증시가 '산타랠리'에 대한 기대감으로 상승세를 보이고 있으나, 반도체주는 약세를 나타내고 있다. 연말 시즌 긍정적 전망이 시장을 견인하는 가운데 반도체 섹터만 예외적으로 약세를 기록했다.",
+    "stocks": []
+  },
+  {
+    "id": "5d934de5eb",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+    "link": "https://www.hankyung.com/article/202612251685i",
+    "time": "03:20",
+    "summary": "트럼프 대통령의 수출 규제 법안 서명 발언으로 반도체 산업에 대한 우려가 증가하고 있습니다. 이러한 정책 변화는 반도체주의 상승을 제약하는 요인으로 작용하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "c4d9ae0c9d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
+    "link": "https://www.hankyung.com/article/202612251663i",
+    "time": "00:01",
+    "summary": "AI 관련 주식의 반등으로 S&P500이 석 달 만에 2주 연속 상승을 앞두고 있으며, 연말 '산타랠리' 현상이 나타나고 있다. 월가에서 긍정적 평가를 받는 종목들이 상승세를 이어가고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "0f5e60cc1e",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+    "link": "https://www.mk.co.kr/news/stock/12242729",
+    "time": "09:46",
+    "summary": "월가의 주요 투자은행들이 코스피 목표치를 대폭 하향 조정했다. JP모건은 1만2500에서 7200으로, 골드만삭스와 씨티도 7500을 제시하며 약세 전망을 내놨다. AI 투자 수익성 논란과 반도체 업황 부진, 올해 외국인의 232조 순매도로 투자심리가 위축된 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "1fe9cf89e5",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로",
+    "link": "https://www.mk.co.kr/news/society/12242713",
+    "time": "08:54",
+    "summary": "KB증권이 투자은행(IB) 부문을 기존 3개 그룹에서 2개 그룹으로 조직을 재편했다. 동시에 인공지능(AI)과 모험자본 투자 조직을 대표이사 직속으로 배치하여 디지털 전환과 신성장 사업에 집중하는 구조로 개편했다.",
+    "stocks": []
+  },
+  {
+    "id": "09b66df340",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+    "time": "08:31",
+    "summary": "외국인 투자자들이 2013년 이후 13년 만에 최고 수준으로 일본 주식을 매입하고 있다. 글로벌 AI 랠리의 모멘텀이 약해지면서 일부 전략가들은 이러한 추세가 2026년에도 계속될 것으로 예상하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "39e5df8775",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+    "time": "07:48",
+    "summary": "멕시코의 국영 전력회사 연방전기위원회(CFE)가 공공-민간 파트너십 계획 하에 46개의 재생에너지 프로젝트를 승인했다. 이를 통해 멕시코의 전력망에 더 많은 청정 에너지가 추가될 수 있게 되었다.",
+    "stocks": []
+  },
+  {
+    "id": "a810276ebf",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+    "time": "03:14",
+    "summary": "월스트리트는 수개월간의 시장 충격 이후 이번 주 휴일 시즌 동안 약간의 긍정적 신호를 받았다. 그러나 2027년이 더 예측 가능할 것으로 기대하는 투자자들은 기대를 낮춰야 한다.",
+    "stocks": []
+  },
+  {
+    "id": "df5491ee8f",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
+    "time": "00:18",
+    "summary": "런던금속거래소(LME)가 알루미늄 시장의 공급 부족 현상을 완화하기 위해 네 번째 거래 개입을 단행했다. 지속되는 시장 압박으로 인해 생산자와 거래자들이 잠재적 손실에 노출되어 있다.",
+    "stocks": []
+  },
+  {
+    "id": "76dbc5b7c8",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stocks edge higher following US-China trade truce extension",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+    "time": "01:16",
+    "summary": "미국-중국 무역 휴전 연장에 따라 주식시장이 소폭 상승했다. Bloomberg Surveillance 프로그램에서 월스트릿과 워싱턴의 주요 인사들과 시장 동향을 논의했다.",
+    "stocks": []
+  },
+  {
+    "id": "62dc5f8260",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
+    "time": "00:54",
+    "summary": "Chelsea Clock Company는 100년 이상 운영해온 시계 제조사로, 스마트워치와 AI 시대에도 미국 정부 및 군부를 포함한 프리미엄 시계 시장이 존재한다고 주장하고 있습니다. 회사는 차세대 시계 제작자 양성을 통해 헤리티지 제품의 시장 지속성에 베팅하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "c558adb137",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
+    "time": "00:41",
+    "summary": "Ares Infrastructure Equity 펀드가 XPLR Infrastructure를 주당 11달러에 인수하기로 합의하여 주가가 장전 95% 급등했다. SK Hynix는 AI 및 반도체 산업의 장기 성장을 위해 134억 원(100억 달러)을 투자펀드에 약정했다.",
+    "stocks": [
+      {
+        "code": "XIFR",
+        "name": "XPLR Infrastructure",
+        "market": "us",
+        "chg": 95.0
+      }
+    ]
+  },
+  {
+    "id": "d684d61b92",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+    "time": "00:28",
+    "summary": "칼라일 그룹의 지원을 받는 Quest Global이 인도 IPO를 통해 약 1.27조 원(12억 달러) 규모의 자금 조달을 추진 중이다. 이는 인도 기술 기업의 성장과 글로벌 투자자의 관심을 보여주는 사례다.",
+    "stocks": [
+      {
+        "code": "CG",
+        "name": "Carlyle Group",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "cb39b879bf",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+    "time": "00:00",
+    "summary": "미쓰비시UFJ파이낸셜그룹(MUFG)이 모건스탠리와의 제휴를 활용하여 일본 증권사의 수익을 향후 3년간 40% 이상 증대시킬 계획이다. MUFG는 모건스탠리와의 협력 강화를 통해 주요 중개 사업부의 성장을 목표로 하고 있다.",
+    "stocks": [
+      {
+        "code": "8306",
+        "name": "MUFG",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "MS",
+        "name": "Morgan Stanley",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
