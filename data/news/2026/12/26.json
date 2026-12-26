@@ -1,0 +1,59 @@
+[
+  {
+    "id": "8d90434cb2",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
+    "link": "https://www.hankyung.com/article/202612252526i",
+    "time": "09:00",
+    "summary": "트럼프 대통령이 반도체 수출 통제를 강화하는 '칩 통제법'에 서명하면서 반도체 산업에 영향을 미칠 것으로 예상된다. 삼성전자는 배당락을 앞두고 있으며, 이는 다음주 주요 시장변수로 작용할 것으로 보인다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "73955b1983",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "2027 글로벌 증시 전망…AI 랠리 다음은?〔뱅가드 분석〕",
+    "link": "https://www.hankyung.com/article/202612241204i",
+    "time": "07:00",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "db40071d19",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+    "link": "https://www.mk.co.kr/news/stock/12243092",
+    "time": "07:02",
+    "summary": "과거 20년간 연말·연초 산타랠리에서 코스닥이 코스피보다 17번 앞섰으며, 코스닥 산타랠리의 평균 수익률은 2.5%로 집계되었다. 올해 코스닥의 강한 흐름은 수급과 반도체 투자가 관건이 될 것으로 보인다.",
+    "stocks": []
+  },
+  {
+    "id": "f5d3824be2",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+    "link": "https://www.mk.co.kr/news/stock/12243088",
+    "time": "06:35",
+    "summary": "올해 코스닥이 20% 하락하면서 코스피 24% 상승과의 격차가 심화되고 있다. 승강제 시행 지연과 연기금 순매수 감소로 혁신기업의 자금조달이 위축되는 등 코스닥 부진이 지속되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "7d63aad161",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+    "time": "09:01",
+    "summary": "생활비 압박으로 인해 영국 소비자들이 크리스마스 이후 박싱 데이 세일에서 고가 상품보다는 일상 필수용품을 구매하는 추세로 변화하고 있다. 이는 인플레이션으로 인한 경제적 어려움이 주요 쇼핑 행사의 소비 패턴까지 변화시키고 있음을 보여준다.",
+    "stocks": []
+  }
+]
