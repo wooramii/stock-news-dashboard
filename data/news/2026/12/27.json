@@ -1,0 +1,85 @@
+[
+  {
+    "id": "6933b141df",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+    "link": "https://www.hankyung.com/article/2026122402796",
+    "time": "09:00",
+    "summary": "배당락 이후 기관과 외국인 등 큰손들의 자금 이동이 연말 증시에 영향을 미칠 것으로 예상된다. 배당금 수령 후 주식 매도 타이밍이 맞춰지면서 주가 변동성이 커질 수 있다.",
+    "stocks": []
+  },
+  {
+    "id": "4ad2210438",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "“돈 되는 기업만 생존”…2027년 전망과 투자전략〔JP모간 분석〕",
+    "link": "https://www.hankyung.com/article/202612251936i",
+    "time": "07:00",
+    "summary": "JP모건이 2027년 경제 전망을 분석하며 수익성 있는 기업만 생존할 것으로 예측했습니다. 이는 경제 구조의 양극화와 기업의 실적 중심 평가가 심화될 것을 의미합니다.",
+    "stocks": []
+  },
+  {
+    "id": "edbe5c6303",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
+    "link": "https://www.mk.co.kr/news/stock/12243437",
+    "time": "08:07",
+    "summary": "개인 투자자들이 매수한 상위 10개 종목 중 8개가 고점 대비 58% 하락했으며, 원금 회복을 위해서는 두 배 이상의 상승이 필요한 상황이다. 삼성전자는 107%, 하이닉스는 154% 상승해야 본전을 맞출 수 있을 정도로 손실이 심각하다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 107.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 154.0
+      }
+    ]
+  },
+  {
+    "id": "58f27039d0",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+    "link": "https://www.mk.co.kr/news/economy/12242938",
+    "time": "07:30",
+    "summary": "삼성전자와 SK하이닉스가 2026년 최고점 대비 50% 이상 하락했다. 투자자들은 주가 변동성으로 인한 손실을 보전하기 위해 고배당 예금 상품으로 눈을 돌리고 있으며, 배당 포함 총수익률로 올해 약 10%의 수익을 거두고 있다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": -50.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": -50.0
+      }
+    ]
+  },
+  {
+    "id": "d74dff47b3",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Christmas Saturday Special",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+    "time": "02:51",
+    "summary": "NBC의 주말 뉴스 프로그램 'Christmas Saturday Special'에서 David Gura, Christina Ruffini, Lisa Mateo 진행자들이 주요 뉴스를 분석한다. NPR 호스트 Scott Detrow, 노벨 경제학상 수상자 Paul Krugman, Swarovski CEO Alexis Nasard 등 전문가들이 참여해 시장 폐장 후 주말의 주요 헤드라인에 대한 해석을 제공한다.",
+    "stocks": [
+      {
+        "code": "SWRA",
+        "name": "Swarovski",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  }
+]
