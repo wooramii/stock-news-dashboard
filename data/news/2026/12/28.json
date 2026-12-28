@@ -1,0 +1,313 @@
+[
+  {
+    "id": "d8f8929184",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"현대차·기아, 하이브리드 인기에 로봇 상용화…내년부터 실적 회복 기대\"",
+    "link": "https://www.hankyung.com/article/202612284782i",
+    "time": "08:42",
+    "summary": "현대차와 기아가 하이브리드 차량의 인기에 힘입어 내년부터 실적 회복을 기대하고 있다. 두 회사는 로봇 상용화를 통해 사업 다각화를 추진하고 있다.",
+    "stocks": [
+      {
+        "code": "005380",
+        "name": "현대자동차",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000270",
+        "name": "기아",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7e4029cc96",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오늘의 증권가 콜]증권가, 반도체·원전 종목 눈높이 낮춰…삼성전자·한전기술 목표주가 하향",
+    "link": "https://www.hankyung.com/article/202612284757i",
+    "time": "08:37",
+    "summary": "증권가가 반도체와 원전 관련 종목들에 대한 목표주가를 하향 조정했습니다. 삼성전자와 한전기술 등 주요 종목의 투자 의견이 조정되었습니다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "052690",
+        "name": "한전기술",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "3b2a74a2fb",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마켓라이브]12월 28일 증시",
+    "link": "https://www.hankyung.com/article/202612284749i",
+    "time": "08:27",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "a2ae008d53",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"글로벌 증시 낙관론에 경고등\"…2027년 전망과 투자전략 [BNP파리바 분]",
+    "link": "https://www.hankyung.com/article/202612251912i",
+    "time": "07:00",
+    "summary": "BNP파리바는 글로벌 증시의 낙관론에 경고를 제시하고 있습니다. 2027년 전망을 바탕으로 투자전략을 제시하고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "6b575797f5",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "17만원대 주식이 26만원 간다고?…증권가 주목한 종목 [투자톡]",
+    "link": "https://www.hankyung.com/article/2026122496596",
+    "time": "06:30",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "83d8cbed96",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "“자동차 매출 줄어도 걱정 없다?”…현대차·기아 목표가 유지된 이유 [오늘 나온 보고서]",
+    "link": "https://www.mk.co.kr/news/stock/12243880",
+    "time": "09:12",
+    "summary": "현대차와 기아의 4분기 영업이익이 시장 기대치에 미치지 못할 것으로 예상되지만, 휴머노이드와 SDV(소프트웨어 정의 자동차) 등 미래 사업의 상용화 여부가 주가에 더 큰 영향을 미칠 것으로 보인다. 원자재 가격 상승과 원화 강세로 인한 단기 실적 부진에도 불구하고 투자자들의 관심은 장기 성장성에 집중되고 있다.",
+    "stocks": [
+      {
+        "code": "005380",
+        "name": "현대자동차",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000270",
+        "name": "기아",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6c59163613",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "[인기검색TOP5] 비에이치, 한텍, 현대오토에버, 씨메스로보틱스, LG전자",
+    "link": "https://www.mk.co.kr/news/stock/12243876",
+    "time": "08:52",
+    "summary": "주식 AI 라씨 매매비서가 분석한 오늘의 인기검색종목은 비에이치, 한텍, 현대오토에버, 씨메스로보틱스, LG전자이다. 비에이치는 22.58% 상승, 한텍은 15.16% 상승하며 강세를 보이고 있다.",
+    "stocks": [
+      {
+        "code": "090460",
+        "name": "비에이치",
+        "market": "kr",
+        "chg": 22.58
+      },
+      {
+        "code": "098070",
+        "name": "한텍",
+        "market": "kr",
+        "chg": 15.16
+      },
+      {
+        "code": "307950",
+        "name": "현대오토에버",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "475400",
+        "name": "씨메스로보틱스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "9ec9955a61",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "큐라클, JPM 주간 바이오 파트너링 참가…주요 파이프라인 기술이전 논의",
+    "link": "https://www.mk.co.kr/news/stock/12243854",
+    "time": "08:13",
+    "summary": "난치성·노인성 혈관질환 치료제 개발 기업인 큐라클이 내년 1월 미국 샌프란시스코에서 개최되는 'BIO 파트너링 @ JPM 위크'에 참가한다. 이 행사에서 주요 파이프라인 기술이전을 논의할 예정이다.",
+    "stocks": [
+      {
+        "code": "365270",
+        "name": "큐라클",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "4eeff3cdef",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”",
+    "link": "https://www.mk.co.kr/news/stock/12243837",
+    "time": "07:35",
+    "summary": "하나증권이 SK하이닉스에 대해 투자의견 '매수'와 목표주가 280만원을 유지했다. 업황 둔화 우려가 이미 주가에 반영되었으며, 주주환원 기대감이 여전히 유효하다고 평가했다.",
+    "stocks": [
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "86b4dc9d57",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "모더나 751%·블랙베리 245% … 내년에도 소리없이 질주할 ‘닌자 4인방’",
+    "link": "https://www.mk.co.kr/news/business/12243548",
+    "time": "07:30",
+    "summary": "AI 시대에 주목받는 '닌자 4인방'이라 불리는 종목들이 내년에도 강세를 이어갈 것으로 예상된다. 모더나는 751%, 블랙베리는 245% 등 큰 폭의 상승률을 기록했으며, 이들은 AI 시장에서 조연 역할을 하면서도 주가가 2배 이상 올랐다.",
+    "stocks": [
+      {
+        "code": "MRNA",
+        "name": "모더나",
+        "market": "us",
+        "chg": 751.0
+      },
+      {
+        "code": "BB",
+        "name": "블랙베리",
+        "market": "us",
+        "chg": 245.0
+      }
+    ]
+  },
+  {
+    "id": "caf5eaea29",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 28",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+    "time": "08:05",
+    "summary": "미국-이란 전쟁이 11개월째 접어들면서 유가가 하락했습니다. 트럼프 대통령은 분쟁으로 인한 경제적 영향에 초점을 맞추고 있으며, 유조선 공격은 계속되고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "443436abbd",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+    "time": "07:04",
+    "summary": "트럼프 대통령이 미국 반도체 수출을 제한하는 법안을 발효하도록 허용하겠다고 발표하면서 미국 주가지수 선물이 하락 출발했다. 반도체 산업 우려와 함께 유가도 하락세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "b81b3e9177",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+    "time": "08:27",
+    "summary": "일본의 SBI가 2026년 IPO 언더라이팅 시장에서 월스트리트 대형사들을 제치고 2위로 급부상했다. 대형 거래 시장의 부진 속에서 종전 소규모 플레이어가 골드만삭스, 모건스탠리 등을 능가하며 입지를 확대했다.",
+    "stocks": [
+      {
+        "code": "GS",
+        "name": "Goldman Sachs Group Inc.",
+        "market": "us",
+        "chg": 0.0
+      },
+      {
+        "code": "MS",
+        "name": "Morgan Stanley",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "fc0de0e061",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+    "time": "08:00",
+    "summary": "말레이시아 총리 아와르 이브라힘과 전 동맹 자히드 하미디 간 관계가 악화되면서 여당 연립이 흔들리고 있다. 자히드가 조기 총선을 추진하면서 정치적 불확실성이 심화되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "25fc0099b7",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+    "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+    "time": "06:00",
+    "summary": "2026년 글로벌 시장의 격동적인 해를 다루는 기사로, 기록적인 IPO와 장기 국채 약세, 그리고 예측 시장을 통한 개인 투자자의 수익 창출이 주요 내용이다. 이란 전쟁 베팅, AI 관련 수익, 그리고 Polymarket 같은 예측 시장의 성장이 2026년 시장의 주요 트레이딩 테마로 지목되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "031b69d6a2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Japan Life Insurers Revamp Products in Battle for Savings",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
+    "time": "06:00",
+    "summary": "일본의 생명보험사들이 금리 인상과 세제 우대 투자 계좌의 인기 증가로 인한 가계 저축 경쟁에 대응하여 상품 포트폴리오를 개편하고 있다. 이는 금융 환경 변화에 따른 보험업계의 전략적 대응이다.",
+    "stocks": []
+  },
+  {
+    "id": "023b8e5bc6",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+    "time": "05:00",
+    "summary": "미국 채권 시장이 연말 마지막 주에 연방준비제도의 최근 정책회의 의사록에 주목하고 있습니다. 휴장으로 단축된 거래주간 동안 시장의 초점이 Fed 의사록으로 옮겨가고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "fe77702d9c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
+    "time": "04:38",
+    "summary": "가이아나의 이르판 알리 대통령은 쿠바와의 외교 관계 격하 여부를 결정하기 위해 화요일 플로리다주 팜비치의 도널드 트럼프 대통령 별장인 마르-라고에서 지역 지도자들과 만난 후 결정할 것이라고 발표했다. 이는 카리브 지역의 외교적 긴장이 고조되고 있음을 시사한다.",
+    "stocks": []
+  },
+  {
+    "id": "976d2655a9",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Christmas Sunday Special",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+    "time": "01:44",
+    "summary": "Bloomberg의 크리스마스 선데이 스페셜 프로그램으로 David Gura, Christina Ruffini, Lisa Mateo가 주말의 주요 뉴스를 뉴욕에서 생중계한다. '금수조치(Embargo)' 저자 겸 기자 Philip Delves Broughton과 Banana Ball Championship League 소유자 Jesse Cole이 출연해 뉴스와 통찰을 제공한다.",
+    "stocks": []
+  },
+  {
+    "id": "6c43cce2d0",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "1000만원 넣었으면 3.7억 됐다…트럼프가 끌어올린 ETF 뭐길래",
+    "link": "https://www.mk.co.kr/news/stock/12243822",
+    "time": "06:13",
+    "summary": "미국 상장 ETF 시장에서 유조선운임 관련 ETF(BWET)가 올해 3630% 급등하며 최고 수익률을 기록했다. 트럼프 정부와 이란 간 긴장으로 인한 에너지 및 원자재 수요 증가가 에너지 기업들을 크게 부양했다.",
+    "stocks": [
+      {
+        "code": "BWET",
+        "name": "유조선운임 ETF",
+        "market": "us",
+        "chg": 3630.0
+      }
+    ]
+  }
+]
