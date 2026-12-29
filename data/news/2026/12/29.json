@@ -1,0 +1,236 @@
+[
+  {
+    "id": "9087529ccb",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오전시황]개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
+    "link": "https://www.hankyung.com/article/202612298141i",
+    "time": "12:09",
+    "summary": "코스피가 개미 투자자들의 '줍줍' 매수와 반도체·바이오 주도로 배당락을 극복하며 5200선을 회복했다. 주요 지수가 상승세를 보이고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "ca3121ef2c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "마이클 버리 \"AI 거품 이미 터졌다…내년 설비투자 정점 찍을 수도\"",
+    "link": "https://www.hankyung.com/article/202612297809i",
+    "time": "11:13",
+    "summary": "마이클 버리는 AI 거품이 이미 터졌다고 주장하며, AI 관련 설비투자가 내년에 정점을 찍을 수 있다고 경고했다. 그는 과도한 AI 투자가 조정 국면에 접어들 가능성을 제시했다.",
+    "stocks": []
+  },
+  {
+    "id": "8fd0221d9d",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 개인 매수에 강세…5200선 등락",
+    "link": "https://www.hankyung.com/article/2026122979866",
+    "time": "10:56",
+    "summary": "코스피가 개인 투자자들의 매수세에 힘입어 5200선을 중심으로 등락을 보이고 있다. 시장이 개인의 순매수 흐름에 의해 주도되고 있는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "fe54748f6c",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "2년간 배당금 '0원'이었는데…주주들 기대감 커졌다 [종목+]",
+    "link": "https://www.hankyung.com/article/2026122976876",
+    "time": "10:01",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "132300715a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "웹툰 주인공이 답장하자 영업이익 두 배…'덕심' 파는 AI 수혜주",
+    "link": "https://www.hankyung.com/article/202612286032i",
+    "time": "10:00",
+    "summary": "",
+    "stocks": []
+  },
+  {
+    "id": "faff6f0742",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "올해 코스닥 신규상장 65곳…2014년 이후 최소",
+    "link": "https://www.hankyung.com/article/2026122976266",
+    "time": "09:39",
+    "summary": "올해 코스닥 신규상장 기업이 65곳으로 집계되어 2014년 이후 가장 적은 수치를 기록했다. 이는 경기 부진과 금리 인상 등의 영향으로 인한 IPO 시장의 위축을 반영한 결과이다.",
+    "stocks": []
+  },
+  {
+    "id": "c94fd27c85",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
+    "link": "https://www.hankyung.com/article/202612297532i",
+    "time": "09:32",
+    "summary": "배당락에도 불구하고 코스피가 1% 상승했다. SK하이닉스는 미국 반도체주 상승에 힘입어 3% 올랐다.",
+    "stocks": [
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 3.0
+      }
+    ]
+  },
+  {
+    "id": "afd9591c55",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "美 쿠바 공습에 뉴욕증시 '출렁'…직격탄 맞은 종목은?",
+    "link": "https://www.hankyung.com/article/202612297501i",
+    "time": "09:14",
+    "summary": "원문이 제공되지 않아 뉴스의 구체적인 내용을 분석할 수 없습니다. 미국의 쿠바 공습이 뉴욕증시에 영향을 미친 것으로 보이나, 직격탄을 맞은 구체적 종목과 등락률 정보가 필요합니다.",
+    "stocks": []
+  },
+  {
+    "id": "438072bff2",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "코스피, 배당락에도 반등…외국인 매수에 SK닉스 3%대↑",
+    "link": "https://www.hankyung.com/article/2026122975406",
+    "time": "09:14",
+    "summary": "코스피가 배당락에도 불구하고 외국인의 매수세에 힘입어 반등했다. SK닉스가 3%대 상승률을 기록하며 주요 상승 종목으로 나타났다.",
+    "stocks": [
+      {
+        "code": "000810",
+        "name": "삼성화재해상보험",
+        "market": "kr",
+        "chg": 3.0
+      }
+    ]
+  },
+  {
+    "id": "ff32906a52",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "초고수들, 삼성전자 사고 LG전자 팔아…코스피 상승·하락 동시 베팅",
+    "link": "https://www.hankyung.com/article/202612297366i",
+    "time": "08:49",
+    "summary": "투자 고수들이 삼성전자는 매수하고 LG전자는 매도하는 쏠림 현상을 보이고 있다. 이는 동일한 시장 환경에서도 개별 종목에 대한 선택적 투자가 이루어지고 있음을 보여준다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "066570",
+        "name": "LG전자",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "518cd9e3e2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+    "time": "07:17",
+    "summary": "아시아 주식이 기술주의 랠리와 미국의 쿠바 공습으로 인한 우려 완화로 3거래일 만에 상승했다. 달러와 미국 국채는 안전자산 선호 심화가 약해지면서 하락했다.",
+    "stocks": []
+  },
+  {
+    "id": "e1315d101b",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+    "time": "11:37",
+    "summary": "홍콩의 철도운영사 MTR이 중국 채권시장에서 약 22억 달러(150억 위안) 규모의 판다본드를 발행할 것으로 보인다. 이는 MTR의 첫 판다본드 발행으로, 해외 차입자들이 더 저렴한 자금 조달을 위해 중국 채권시장에 진출하는 추세에 동참하는 것이다.",
+    "stocks": []
+  },
+  {
+    "id": "f8e643388e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+    "time": "11:14",
+    "summary": "일본 당국은 엔화가 더 약세를 보일 때까지 기다린 후 개입할 가능성이 높다고 전략가들이 분석했다. 월요일의 엔화 약세에도 불구하고 여름철 일본과 미국의 개입 수준에 가까워졌지만, 즉각적인 조치는 취해질 것 같지 않다.",
+    "stocks": []
+  },
+  {
+    "id": "52c38179ad",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 29",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+    "time": "08:08",
+    "summary": "미국-이란 외교가 교착 상태에 있는 가운데 중동 해역의 해운 공격이 계속되면서 석유 가격이 상승했다. 지정학적 긴장과 해상 안보 위협이 유가 상승을 견인하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "d49bee4d7d",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "World is in a transitional moment: NASDAQ’s Friedman",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+    "time": "05:39",
+    "summary": "NASDAQ의 CEO 애드나 프리드먼이 10년 리더십 기념으로 거래소의 성장 전략과 인수합병 사례를 소개했다. 그녀는 변화의 시대에 NASDAQ을 이끌어온 경험과 AI 대응 계획, 향후 비전에 대해 논의했다.",
+    "stocks": [
+      {
+        "code": "NDAQ",
+        "name": "NASDAQ",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "72346a0180",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
+    "time": "03:58",
+    "summary": "Bokeh Capital Partners의 Kim Forrest는 2027년이 2026년 하반기와 유사하게 변동성이 큰 해가 될 것으로 예상했습니다. 다만, 장기 투자 관점에서는 매수 기회가 있을 수 있다고 평가했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "791b5a82e2",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
+    "time": "03:34",
+    "summary": "팟캐스트 'Odd Lots'의 오랜 출연진이었던 경제학자이자 역사가인 페리 메를링 교수가 10월에 예기치 않게 별세했다. 이 에피소드는 돈의 본질과 세계 경제에서의 역할에 대한 통찰을 제공했던 메를링의 삶과 업적을 추모하고 기념하는 헌정 방송이다.",
+    "stocks": []
+  },
+  {
+    "id": "9e7c27a4bc",
+    "market": "us",
+    "source": "CNBC",
+    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+    "time": "02:31",
+    "summary": "2026년은 기록적인 주식 랠리, AI 거래의 변동성, 유가 변동, 금리 정책 역전으로 특징지어진 한 해였다. 투자자들의 위험 선호도를 시험한 복잡한 시장 환경이 조성되었다.",
+    "stocks": []
+  },
+  {
+    "id": "82e208d3db",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오늘의 증권가 콜] \"너무 따뜻한 겨울 때문에\"… 증권가, 유통주 목표주가 줄하향",
+    "link": "https://www.hankyung.com/article/202612297206i",
+    "time": "07:57",
+    "summary": "따뜻한 겨울 날씨로 인한 소비 부진이 예상되면서 증권가에서 유통주들의 목표주가를 하향 조정하고 있다. 계절 상품 수요 감소가 유통업체들의 실적에 부정적 영향을 미칠 것으로 우려되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "6f768c2872",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마켓라이브]개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
+    "link": "https://www.hankyung.com/article/202612297199i",
+    "time": "07:50",
+    "summary": "개미들의 매수세와 배당락에도 불구하고 코스피가 5200선을 회복했다. 반도체와 바이오 섹터가 양대 주축이 되어 시장을 주도했다.",
+    "stocks": []
+  }
+]
