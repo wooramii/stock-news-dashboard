@@ -1,0 +1,255 @@
+[
+  {
+    "id": "cb95306b05",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[개장시황] 올해 마지막 거래일…반도체 업황 우려에 코스피 1.5% 하락",
+    "link": "https://www.hankyung.com/article/202612300073i",
+    "time": "09:29",
+    "summary": "올해 마지막 거래일에 반도체 업황 우려로 코스피가 1.5% 하락했다. 시장이 반도체 산업의 부진 가능성에 대한 우려를 반영하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "24e0a29889",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'마지막 거래일' 코스피, 1%대 하락…삼전닉스 동반 약세",
+    "link": "https://www.hankyung.com/article/2026123000366",
+    "time": "09:13",
+    "summary": "연말 마지막 거래일인 코스피가 1%대 하락세를 보였다. 삼성전자와 SK하이닉스 등 주요 종목들이 동반 약세를 나타냈다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "073bba39ad",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "초고수들, 삼전닉스 대거 차익실현…반도체주 하락에 베팅",
+    "link": "https://www.hankyung.com/article/202612309888i",
+    "time": "09:05",
+    "summary": "초고수 투자자들이 삼성전자와 SK하이닉스 등 반도체주에서 차익실현을 단행하고 있습니다. 이는 반도체 업종의 약세에 베팅하는 움직임으로 해석됩니다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": 0.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "335f120936",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "새해에는 美 반도체법 발효… K배터리 업계가 긴장하는 이유는?",
+    "link": "https://www.hankyung.com/article/202612297957i",
+    "time": "08:30",
+    "summary": "새해 발효되는 미국 반도체법이 K배터리 업계에 긴장을 주고 있다. 미국의 반도체 산업 지원 정책이 배터리 분야까지 영향을 미칠 수 있기 때문이다.",
+    "stocks": []
+  },
+  {
+    "id": "e41dbca871",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "포스코인터, 인니 바다 밑 가스전 확보…\"주가 두 배 뛸 것\"",
+    "link": "https://www.hankyung.com/article/202612298801i",
+    "time": "08:30",
+    "summary": "포스코인터가 인도네시아 해역의 가스전 개발 사업을 확보했다. 회사는 이번 사업이 주가를 현재 대비 두 배로 상승시킬 것으로 예상하고 있다.",
+    "stocks": [
+      {
+        "code": "047050",
+        "name": "포스코인터내셔널",
+        "market": "kr",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "be641ae85e",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "\"에이피알, 4분기 실적 기대치 웃돌 듯\"-한국",
+    "link": "https://www.hankyung.com/article/2026123098986",
+    "time": "08:25",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "f76e43892a",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
+    "link": "https://www.hankyung.com/article/202612309814i",
+    "time": "08:13",
+    "summary": "증권가가 삼성전자와 SK하이닉스의 목표주가를 대폭 하향 조정했다. 삼성전자는 29% 하락, SK하이닉스는 37% 하락한 목표주가를 받았다.",
+    "stocks": [
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "market": "kr",
+        "chg": -29.0
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스",
+        "market": "kr",
+        "chg": -37.0
+      }
+    ]
+  },
+  {
+    "id": "42ddb13631",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "한여름 꿈처럼 사라진 구천피…천당과 지옥 오간 개미들 [2026 증시 결산]",
+    "link": "https://www.hankyung.com/article/2026122990726",
+    "time": "08:00",
+    "summary": "뉴스의 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "57cddb55f5",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "증권가 앞다퉈 뛰어들더니…80% 추락에 개미들은 울었다 [2026 증시 결산]",
+    "link": "https://www.hankyung.com/article/2026122992196",
+    "time": "08:00",
+    "summary": "증권가의 강세 전망에도 불구하고 2026년 증시에서 개별 종목들이 80% 가량 급락하는 현상이 발생했다. 소매투자자들이 큰 손실을 입으면서 시장 전망과 실제 결과 간의 괴리가 드러났다.",
+    "stocks": []
+  },
+  {
+    "id": "1fb9850b08",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "[마켓라이브]12월 30일 증시",
+    "link": "https://www.hankyung.com/article/202612309798i",
+    "time": "07:57",
+    "summary": "뉴스 원문이 제공되지 않아 분석할 수 없습니다.",
+    "stocks": []
+  },
+  {
+    "id": "6660995043",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+    "time": "07:20",
+    "summary": "미국의 AI 모델 개발자에 대한 규제 추진 소식으로 사이버보안 우려가 커지면서 아시아 주식이 하락했습니다. AI 거래에 대한 의심이 재점화되고 있으며, 이는 올해 주식시장 랠리를 주도해온 AI 관련 종목들에 부정적 영향을 미치고 있습니다.",
+    "stocks": []
+  },
+  {
+    "id": "5ae949cab8",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Latest Oil Market News and Analysis for Dec. 30",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+    "time": "08:13",
+    "summary": "미국 석유 재고가 대폭 증가했다는 보도가 중동 긴장 우려를 상쇄하면서 유가가 안정세를 유지했다. 석유 시장은 공급 증가 신호와 지정학적 리스크 사이의 균형을 맞추고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "f4f371bcbd",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+    "time": "08:57",
+    "summary": "달러화가 2024년 이후 최고의 성과를 기록하고 있으며, 투자자들은 연방준비제도의 강경한 기조와 경제 성장에 대한 기대 속에서 추가 상승을 예상하고 있다. 현재 시장은 달러화의 추가 상승 가능성에 베팅하고 있는 상황이다.",
+    "stocks": []
+  },
+  {
+    "id": "540c576a84",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+    "time": "08:32",
+    "summary": "미국의 쿠바 공습에 따른 재정 및 인플레이션 우려로 미국 국채 수익률이 상승하면서 금값이 하락세를 유지하고 있다. 인플레이션 리스크에 대한 우려가 채권 시장에 영향을 미치고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "99256c5cfd",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+    "time": "05:47",
+    "summary": "피델리티의 글로벌 거시경제 담당자 유리안 팀머는 인플레이션이 연방준비제도의 2% 목표를 지속적으로 상회하며 3% 부근에 고착되어 있다고 지적했습니다. 그는 추가 인상이 2회 있어도 기준금리가 중립 수준에만 도달할 뿐 긴축 수준에는 미치지 못할 것으로 예상했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "70818afa58",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+    "time": "02:58",
+    "summary": "뉴욕 연방법원이 Kalshi, Coinbase, Bitnomial의 단일주식 무기한 선물 거래를 일시적으로 중단시켰다. 이는 규제 당국과 거래소 간의 법적 분쟁으로 인한 조치이다.",
+    "stocks": [
+      {
+        "code": "COIN",
+        "name": "Coinbase Global Inc.",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "6bf752697e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+    "time": "02:42",
+    "summary": "미국 채권시장에서 10년물 국채선물에 대한 강세 베팅이 증가하고 있습니다. 1월 만기 옵션을 통한 랠리 베팅에 대한 수요가 강해지고 있으며, 화요일에만 약 940만 달러 규모의 거래가 발생했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "efa3efe2dc",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
+    "time": "02:11",
+    "summary": "기술주 옵션 거래자들이 2027년 초반 랠리를 기대하며 콜�션을 대량 매입하고 있습니다. 연말의 약세장 이후 기술주 반등을 예상한 포지셔닝으로 보입니다.",
+    "stocks": []
+  },
+  {
+    "id": "1bf0cd3f75",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+    "time": "02:10",
+    "summary": "쿠바와 관련된 소규모 상품 회사들의 주가가 미국의 쿠바 공격 이후 급등했다. 투자자들은 이러한 군사 행동이 해당 기업들의 쿠바 사업 재개 가능성을 높일 것으로 기대하고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "06eb45c5ed",
+    "market": "kr",
+    "source": "한국경제",
+    "title": "'84%, 1년 후엔 54% 뛰었다'…1월마다 주가 폭등한 종목",
+    "link": "https://www.hankyung.com/article/2026123097936",
+    "time": "07:52",
+    "summary": "뉴스 내용이 제공되지 않았습니다. 분석할 원문이 없어 요약과 종목 정보를 추출할 수 없습니다.",
+    "stocks": []
+  }
+]
