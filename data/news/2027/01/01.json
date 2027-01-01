@@ -1,0 +1,136 @@
+[
+  {
+    "id": "c654ed749f",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
+    "link": "https://www.mk.co.kr/news/stock/12247622",
+    "time": "08:59",
+    "summary": "HD현대에너지솔루션이 사흘새 36% 급등하며 코스피 상승률 1위를 기록했다. 중국의 태양광 모듈 생산량 감소로 저가공세가 완화되면서 국내 태양광 종목들이 동반 상승하고 있으며, 정부의 보급 확대 정책도 호재로 작용하고 있다.",
+    "stocks": [
+      {
+        "code": "322000",
+        "name": "HD현대에너지솔루션",
+        "market": "kr",
+        "chg": 36.0
+      }
+    ]
+  },
+  {
+    "id": "a40022cb7b",
+    "market": "kr",
+    "source": "매일경제",
+    "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
+    "link": "https://www.mk.co.kr/news/stock/12247586",
+    "time": "06:51",
+    "summary": "1년간 1조 원 이상의 순자산을 보유한 대장 ETF가 66개에서 85개로 19개 증가했습니다. 반도체 관련 ETF가 수익률 1위를 기록하며 주목받고 있으며, 기존의 조선·방산·중국 전기차 등 섹터 ETF는 인기가 감소했습니다.",
+    "stocks": []
+  },
+  {
+    "id": "cd4dcd6557",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+    "time": "08:00",
+    "summary": "1987년 주식시장 붕괴 당시의 경험을 회상한 수석 경제학자 루 크랜달이 그날의 사건이 어떻게 자신의 결혼 제안으로 이어졌는지에 대해 이야기한다. 블룸버그의 '오드 로츠' 팟캐스트에서 트레이시 앨러웨이와 조 위젠탈과의 전체 대화를 들을 수 있다.",
+    "stocks": []
+  },
+  {
+    "id": "4a4cdf2a7e",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+    "time": "06:44",
+    "summary": "다양한 포트폴리오로 투자하는 분산 투자 전략이 변동성이 큰 올해도 개별 주식 투자에 비해 수익률이 낮은 상황이 계속되고 있다. '분산 투자의 약세장'이라 불리는 현상이 지속되고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "cfb01790e1",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+    "time": "06:42",
+    "summary": "연말 마지막 날 중동 긴장, 기술주 약세, 연방준비제도의 금리 인상 우려 등으로 인해 미국 주식과 채권이 급락했다. S&P 500은 0.9% 하락하여 4개월 연속 낙장을 기록했고, 나스닥 100도 1.1% 하락했다. 유가는 전쟁 우려로 상승했다.",
+    "stocks": [
+      {
+        "code": "SPX",
+        "name": "S&P 500 Index",
+        "market": "us",
+        "chg": -0.9
+      },
+      {
+        "code": "NDX",
+        "name": "Nasdaq 100",
+        "market": "us",
+        "chg": -1.1
+      }
+    ]
+  },
+  {
+    "id": "9ee9e8dfee",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+    "time": "05:43",
+    "summary": "S&P 500이 역사적으로 약한 연말을 기록하고 있으며, 월중 약 1.5% 하락했습니다. 9월, 10월, 11월, 12월에 연속으로 하락하는 것은 1941년 이후 처음입니다. 관세 발표와 상승하는 수익률로 인해 주식시장에서 위험회피 심화가 예상됩니다.",
+    "stocks": [
+      {
+        "code": "^GSPC",
+        "name": "S&P 500",
+        "market": "us",
+        "chg": -1.5
+      }
+    ]
+  },
+  {
+    "id": "ef8ec6f69c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+    "time": "00:57",
+    "summary": "S&P 500이 목요일 하락으로 옵션 만기일에 만료되는 대규모 옵션 포지션 수준까지 내려갔다. 연말 거래량이 적은 시기에 변동성이 증가할 가능성이 있다.",
+    "stocks": [
+      {
+        "code": "^GSPC",
+        "name": "S&P 500",
+        "market": "us",
+        "chg": 0.0
+      }
+    ]
+  },
+  {
+    "id": "7622fb2e4c",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
+    "time": "04:02",
+    "summary": "헤지펀드가 미국 국채시장에서 점점 더 큰 역할을 하고 있지만, 위험 관리 개선이 금융시스템을 더 안전하게 만드는지에 대한 의문이 제기되고 있다. 전문가들은 위험을 이전하는 것이 위험을 줄이는 것과는 다르며, 2008년 글로벌 금융위기의 교훈을 되짚어보고 있다.",
+    "stocks": []
+  },
+  {
+    "id": "29117ce258",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+    "time": "03:54",
+    "summary": "달러화가 연말 마지막 날 2025년 3월 이후 최고 수준까지 상승했습니다. 유가 급등으로 인플레이션 우려가 증가하면서 연방준비제도의 추가 금리 인상 기대감이 강해졌습니다.",
+    "stocks": []
+  },
+  {
+    "id": "fbc31f22ac",
+    "market": "us",
+    "source": "Bloomberg",
+    "title": "The CEO Job Is Being Rewritten",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
+    "time": "03:31",
+    "summary": "기업 CEO의 역할이 단순한 비즈니스 성과 달성을 넘어 더 광범위한 책임을 요구하도록 변화하고 있다. Ivanhoe Electric의 Robert Friedland, HealthEquity의 Scott Cutler, BHS의 Bess Freedman 등 경영진들이 현대 기업 리더에게 요구되는 증가하는 수요와 리더십의 필수 요소에 대해 논의했다.",
+    "stocks": []
+  }
+]
