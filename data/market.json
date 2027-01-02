@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:49+09:00",
+  "updatedAt": "2027-01-02T11:01+09:00",
   "source": "Yahoo Finance",
   "stocks": {
     "005930": {
@@ -3132,7 +3132,7 @@
       "price": 786.79,
       "prevClose": null,
       "chg": 0,
-      "currency": null,
+      "currency": "KRW",
       "fundamentals": {},
       "chart": {
         "daily": [
@@ -4843,7 +4843,7 @@
     "SHANGHAI": {
       "name": "상하이종합",
       "market": "INDEX",
-      "price": 3610.972,
+      "price": 3610.9717,
       "prevClose": 3583.57,
       "chg": 0.76,
       "currency": "CNY",
